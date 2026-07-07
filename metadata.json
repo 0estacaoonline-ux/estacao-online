@@ -1,0 +1,6 @@
+{
+  "name": "Estação Online",
+  "description": "Aplicativo oficial Estação Online, carregamento rápido e responsivo com notificações push e Google login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

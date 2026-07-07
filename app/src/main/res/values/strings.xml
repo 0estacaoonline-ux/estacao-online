@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Estação Online</string>
+    <string name="default_notification_channel_id" translatable="false">estacao_notifications</string>
+</resources>
