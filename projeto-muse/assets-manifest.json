@@ -1,0 +1,239 @@
+{
+  "instrucao": "Rode python3 decode_assets.py nesta pasta para reconstruir assets/ a partir de assets_b64/ e conferir os sha256.",
+  "arquivos": [
+    {
+      "arquivo": "fala_boca/01_fechada_sorriso_confirmacao.webp",
+      "codificado": "assets_b64/fala_boca/01_fechada_sorriso_confirmacao.webp.b64",
+      "bytes": 68796,
+      "sha256": "c684a8a0959b52dbcdb5869db20863e4830be8ca3507cd9aecb55a1fe469e8ef"
+    },
+    {
+      "arquivo": "fala_boca/02_entreaberta_suave.webp",
+      "codificado": "assets_b64/fala_boca/02_entreaberta_suave.webp.b64",
+      "bytes": 70062,
+      "sha256": "c932b6c1a219649f45b7d8e5e4826f7c029cc5c042729f5ef9eab55905198fda"
+    },
+    {
+      "arquivo": "fala_boca/03_vogal_curta_o.webp",
+      "codificado": "assets_b64/fala_boca/03_vogal_curta_o.webp.b64",
+      "bytes": 70160,
+      "sha256": "011e413581e407cf6c11853be14abf8423adb4fbc48d7365fdf63a327e1ce5a4"
+    },
+    {
+      "arquivo": "fala_boca/04_aberta_media_a.webp",
+      "codificado": "assets_b64/fala_boca/04_aberta_media_a.webp.b64",
+      "bytes": 71474,
+      "sha256": "70659ab39c3dec034ebaf426315bc4b2e4f038e16432eaaeb6fe26e39ea5e7ac"
+    },
+    {
+      "arquivo": "fala_boca/fala_previa.webp",
+      "codificado": "assets_b64/fala_boca/fala_previa.webp.b64",
+      "bytes": 114522,
+      "sha256": "7ecb667e151e8c6ef33a4a3398f73ff22008f00c5f0c6d069640d86afff8ad6d"
+    },
+    {
+      "arquivo": "olhos_piscada/01_piscada_meio_fechado.webp",
+      "codificado": "assets_b64/olhos_piscada/01_piscada_meio_fechado.webp.b64",
+      "bytes": 66840,
+      "sha256": "5b540390661ec110ad8b6e696b37cd7d1888b0b3a14b8f3ecfed3c77526938ad"
+    },
+    {
+      "arquivo": "olhos_piscada/02_piscada_fechado.webp",
+      "codificado": "assets_b64/olhos_piscada/02_piscada_fechado.webp.b64",
+      "bytes": 66226,
+      "sha256": "da20b9395c3230754078133bdc1ac674b302af3d9ceae38289557c23e292c1b0"
+    },
+    {
+      "arquivo": "olhos_piscada/03_piscada_abrindo.webp",
+      "codificado": "assets_b64/olhos_piscada/03_piscada_abrindo.webp.b64",
+      "bytes": 68208,
+      "sha256": "e73486eb67a7746dc5e931d931afce09abfa894a303da6000fee0e7739eb678d"
+    },
+    {
+      "arquivo": "olhos_piscada/04_olhar_lateral_atencao.webp",
+      "codificado": "assets_b64/olhos_piscada/04_olhar_lateral_atencao.webp.b64",
+      "bytes": 69184,
+      "sha256": "4b0c87e45d41a1d81133e5f2e5086b0c550393bda17f5be8f5ef025c1af8e0ca"
+    },
+    {
+      "arquivo": "olhos_piscada/piscada.webp",
+      "codificado": "assets_b64/olhos_piscada/piscada.webp.b64",
+      "bytes": 66374,
+      "sha256": "3a7ed6218b578dcf901ce6ada301e219e48c00d978fe0f3e16ac36d7327f681b"
+    },
+    {
+      "arquivo": "cabelo_vento/01_vento_0_parado.webp",
+      "codificado": "assets_b64/cabelo_vento/01_vento_0_parado.webp.b64",
+      "bytes": 69338,
+      "sha256": "48e94aaae4f7837d0c36bd3b6557299b9ffb8791ef397c469c15417d166d68dd"
+    },
+    {
+      "arquivo": "cabelo_vento/02_vento_1_pontinhas.webp",
+      "codificado": "assets_b64/cabelo_vento/02_vento_1_pontinhas.webp.b64",
+      "bytes": 72290,
+      "sha256": "47877db28208228649906c5f9dffbd43fd45e8184d890faa2cdbfb56e91ce6b6"
+    },
+    {
+      "arquivo": "cabelo_vento/03_vento_2_ondinhas.webp",
+      "codificado": "assets_b64/cabelo_vento/03_vento_2_ondinhas.webp.b64",
+      "bytes": 80340,
+      "sha256": "84ea2d0c298309a2ebbdc050a1e176cf580fef3166fc6a099f7fa0108369cede"
+    },
+    {
+      "arquivo": "cabelo_vento/04_vento_3_brisa.webp",
+      "codificado": "assets_b64/cabelo_vento/04_vento_3_brisa.webp.b64",
+      "bytes": 90516,
+      "sha256": "ba9fd694b9c47a0e6425ff62d89e9231e19c652cca6a1f1fc220f551a73c24bf"
+    },
+    {
+      "arquivo": "cabelo_vento/brisa_continua.webp",
+      "codificado": "assets_b64/cabelo_vento/brisa_continua.webp.b64",
+      "bytes": 155194,
+      "sha256": "6c00414a2271b3c355268b32928d460d95c49b01c446414a7efeb49ec0979295"
+    },
+    {
+      "arquivo": "gestos_mao/01_maos_neutras.webp",
+      "codificado": "assets_b64/gestos_mao/01_maos_neutras.webp.b64",
+      "bytes": 75286,
+      "sha256": "3201229c2fa4bdc8a707a0288617c06727e7a0e1a6b04500c21dac76bec49ac3"
+    },
+    {
+      "arquivo": "gestos_mao/02_palma_aberta_explicando.webp",
+      "codificado": "assets_b64/gestos_mao/02_palma_aberta_explicando.webp.b64",
+      "bytes": 81866,
+      "sha256": "8e2d91e61a7d7f9090d024f24bd1f86d7c48bdce6312c4f9d2ee1456916f34eb"
+    },
+    {
+      "arquivo": "gestos_mao/03_apontar_discreto.webp",
+      "codificado": "assets_b64/gestos_mao/03_apontar_discreto.webp.b64",
+      "bytes": 77192,
+      "sha256": "143c7cf8f8a6fd839d6ed10e67a744cf9da6da3312e813174af8e228ee49500d"
+    },
+    {
+      "arquivo": "gestos_mao/04_pausa_sorriso.webp",
+      "codificado": "assets_b64/gestos_mao/04_pausa_sorriso.webp.b64",
+      "bytes": 76658,
+      "sha256": "2fa5fba6ca0ddcd7b736b8030a38a8f7c1cfeb371165b021eef3f0ffd569442c"
+    },
+    {
+      "arquivo": "escuta_idle/01_base_ouvindo.webp",
+      "codificado": "assets_b64/escuta_idle/01_base_ouvindo.webp.b64",
+      "bytes": 88050,
+      "sha256": "fcb45b8e29f5da02513636a58a3b4239854bff66c00067e47a9aca81714d5d26"
+    },
+    {
+      "arquivo": "escuta_idle/02_sorriso_confirmacao.webp",
+      "codificado": "assets_b64/escuta_idle/02_sorriso_confirmacao.webp.b64",
+      "bytes": 68796,
+      "sha256": "c684a8a0959b52dbcdb5869db20863e4830be8ca3507cd9aecb55a1fe469e8ef"
+    },
+    {
+      "arquivo": "escuta_idle/03_olhar_lateral_atencao.webp",
+      "codificado": "assets_b64/escuta_idle/03_olhar_lateral_atencao.webp.b64",
+      "bytes": 69184,
+      "sha256": "4b0c87e45d41a1d81133e5f2e5086b0c550393bda17f5be8f5ef025c1af8e0ca"
+    },
+    {
+      "arquivo": "escuta_idle/04_piscada_serena.webp",
+      "codificado": "assets_b64/escuta_idle/04_piscada_serena.webp.b64",
+      "bytes": 66226,
+      "sha256": "da20b9395c3230754078133bdc1ac674b302af3d9ceae38289557c23e292c1b0"
+    },
+    {
+      "arquivo": "referencias_notebook/01_digitando_tela.webp",
+      "codificado": "assets_b64/referencias_notebook/01_digitando_tela.webp.b64",
+      "bytes": 91258,
+      "sha256": "547c308fdf0ad5736a1250127e9a0072283eae10d2054b9b5be0c1ae492951df"
+    },
+    {
+      "arquivo": "referencias_notebook/02_pegando_agua.webp",
+      "codificado": "assets_b64/referencias_notebook/02_pegando_agua.webp.b64",
+      "bytes": 93636,
+      "sha256": "7a8778c248100bec7a562a85c0bd1a8b57d7fd0bdbcff9a4d212a6240dbb940a"
+    },
+    {
+      "arquivo": "referencias_notebook/03_bebendo_agua.webp",
+      "codificado": "assets_b64/referencias_notebook/03_bebendo_agua.webp.b64",
+      "bytes": 93442,
+      "sha256": "9192ef25c81b0a329b55371997029db612ae9b6cca49a08b2a40feb88d7f2662"
+    },
+    {
+      "arquivo": "referencias_notebook/04_voltando_digitar.webp",
+      "codificado": "assets_b64/referencias_notebook/04_voltando_digitar.webp.b64",
+      "bytes": 89580,
+      "sha256": "d532d80e1c1e6124c827713ca30c99587a24538bf4acf0f27f6bdfaea23f4a8a"
+    },
+    {
+      "arquivo": "referencias_notebook/05_espera_olhar_lado.webp",
+      "codificado": "assets_b64/referencias_notebook/05_espera_olhar_lado.webp.b64",
+      "bytes": 98798,
+      "sha256": "439951bcb0b797f3407657d971c8430438026696bdaa2060a476cdbe188ebbae"
+    },
+    {
+      "arquivo": "referencias_notebook/06_espera_piscando.webp",
+      "codificado": "assets_b64/referencias_notebook/06_espera_piscando.webp.b64",
+      "bytes": 97698,
+      "sha256": "8d5c858bcc6bbc6554e0cf7b6c9fc0001f8a1026f30955a69563056f1986c149"
+    },
+    {
+      "arquivo": "camadas_alinhadas/camada-boca-aberta.webp",
+      "codificado": "assets_b64/camadas_alinhadas/camada-boca-aberta.webp.b64",
+      "bytes": 7262,
+      "sha256": "9579bb78a1c0c52b5107919f7189c6981aba5eb9245fbb3fe9aebef00116df98"
+    },
+    {
+      "arquivo": "camadas_alinhadas/camada-boca-entreaberta.webp",
+      "codificado": "assets_b64/camadas_alinhadas/camada-boca-entreaberta.webp.b64",
+      "bytes": 7044,
+      "sha256": "3efc7d147e69605f3c708bbb2ace67cf58d72d97e45cad4d1e1025a24f6f0d63"
+    },
+    {
+      "arquivo": "camadas_alinhadas/camada-boca-o.webp",
+      "codificado": "assets_b64/camadas_alinhadas/camada-boca-o.webp.b64",
+      "bytes": 7014,
+      "sha256": "10c9ce2492486655e9a65c5eaecbc134c7883d77eb8005c8a64e5e8848562df3"
+    },
+    {
+      "arquivo": "camadas_alinhadas/camada-olhos-piscada.webp",
+      "codificado": "assets_b64/camadas_alinhadas/camada-olhos-piscada.webp.b64",
+      "bytes": 9394,
+      "sha256": "6c2d847b1abc3231e02ca186b77edf556e500ba2e4afa922eebfa3f3e7e53112"
+    },
+    {
+      "arquivo": "camadas_alinhadas/prova-falando-piscando.gif",
+      "codificado": "assets_b64/camadas_alinhadas/prova-falando-piscando.gif.b64",
+      "bytes": 855503,
+      "sha256": "d64b788f5ec38ed8c715f9dc63474b3003b1b6fa550ec6cb49354129a7d96cb1"
+    },
+    {
+      "arquivo": "camadas_alinhadas/very-01-base-ouvindo.webp",
+      "codificado": "assets_b64/camadas_alinhadas/very-01-base-ouvindo.webp.b64",
+      "bytes": 81684,
+      "sha256": "104430f8c7122f5887372c7b93c6b1cd4a59d0b1c4244d6a709c3e7d28cb7e05"
+    },
+    {
+      "arquivo": "camadas_alinhadas/very-02-boca-entreaberta-alinhada.webp",
+      "codificado": "assets_b64/camadas_alinhadas/very-02-boca-entreaberta-alinhada.webp.b64",
+      "bytes": 48864,
+      "sha256": "f125aba4356e9d05b14946d13954310200045206d0a93d6ef83c74b938258447"
+    },
+    {
+      "arquivo": "camadas_alinhadas/very-03-boca-aberta-alinhada.webp",
+      "codificado": "assets_b64/camadas_alinhadas/very-03-boca-aberta-alinhada.webp.b64",
+      "bytes": 49536,
+      "sha256": "5d014b1e7eae33ba02568327e1b27a9868725a3dfdf19df1812e51080a124bb7"
+    },
+    {
+      "arquivo": "camadas_alinhadas/very-04-boca-o-alinhada.webp",
+      "codificado": "assets_b64/camadas_alinhadas/very-04-boca-o-alinhada.webp.b64",
+      "bytes": 47120,
+      "sha256": "e89aeff8ca0ea5c7abdeec2186f2d73637c2ae47d6026d082a3353820c1f94cf"
+    },
+    {
+      "arquivo": "camadas_alinhadas/very-05-piscada-alinhada.webp",
+      "codificado": "assets_b64/camadas_alinhadas/very-05-piscada-alinhada.webp.b64",
+      "bytes": 46920,
+      "sha256": "4ee8d12cc111938c63a948686a202c983fcd51fc82ea02cff43a6191fc48af3b"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "personagem": "Very (Verificados / Macfy Tecnologia Ltda)",
+  "foco": "conversa/falando",
+  "tema_fundo_referencia": "#09090B",
+  "nota_ancora": "ancoras normalizadas aproximadas por categoria; calibrar no Android com overlay",
+  "nota_alpha": "alpha derivado do fundo branco por flood-fill de borda com feather; conferir halo sobre #09090B",
+  "nota_resolucao": "canvas 1024x1024; paineis gerados em 512x512 e ampliados com sharpen suave",
+  "arquivos": [
+    {
+      "arquivo": "fala_boca/01_fechada_sorriso_confirmacao.png",
+      "categoria": "fala_boca",
+      "duracao_sugerida_ms": 180,
+      "peso_sugerido": 0.3,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "fala_boca/02_entreaberta_suave.png",
+      "categoria": "fala_boca",
+      "duracao_sugerida_ms": 120,
+      "peso_sugerido": 0.3,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "fala_boca/03_vogal_curta_o.png",
+      "categoria": "fala_boca",
+      "duracao_sugerida_ms": 110,
+      "peso_sugerido": 0.18,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "fala_boca/04_aberta_media_a.png",
+      "categoria": "fala_boca",
+      "duracao_sugerida_ms": 140,
+      "peso_sugerido": 0.22,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "olhos_piscada/01_piscada_meio_fechado.png",
+      "categoria": "olhos_piscada",
+      "duracao_sugerida_ms": 70,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "olhos_piscada/02_piscada_fechado.png",
+      "categoria": "olhos_piscada",
+      "duracao_sugerida_ms": 110,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "olhos_piscada/03_piscada_abrindo.png",
+      "categoria": "olhos_piscada",
+      "duracao_sugerida_ms": 70,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "olhos_piscada/04_olhar_lateral_atencao.png",
+      "categoria": "olhos_piscada",
+      "duracao_sugerida_ms": 900,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "cabelo_vento/01_vento_0_parado.png",
+      "categoria": "cabelo_vento",
+      "duracao_sugerida_ms": 700,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.36,
+        "queixo_y": 0.52,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "cabelo_vento/02_vento_1_pontinhas.png",
+      "categoria": "cabelo_vento",
+      "duracao_sugerida_ms": 700,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.36,
+        "queixo_y": 0.52,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "cabelo_vento/03_vento_2_ondinhas.png",
+      "categoria": "cabelo_vento",
+      "duracao_sugerida_ms": 700,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.36,
+        "queixo_y": 0.52,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "cabelo_vento/04_vento_3_brisa.png",
+      "categoria": "cabelo_vento",
+      "duracao_sugerida_ms": 700,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.36,
+        "queixo_y": 0.52,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "gestos_mao/01_maos_neutras.png",
+      "categoria": "gestos_mao",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.4,
+      "ancora": {
+        "olhos_y": 0.33,
+        "queixo_y": 0.48,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "gestos_mao/02_palma_aberta_explicando.png",
+      "categoria": "gestos_mao",
+      "duracao_sugerida_ms": 900,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.33,
+        "queixo_y": 0.48,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "gestos_mao/03_apontar_discreto.png",
+      "categoria": "gestos_mao",
+      "duracao_sugerida_ms": 700,
+      "peso_sugerido": 0.15,
+      "ancora": {
+        "olhos_y": 0.33,
+        "queixo_y": 0.48,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "gestos_mao/04_pausa_sorriso.png",
+      "categoria": "gestos_mao",
+      "duracao_sugerida_ms": 1000,
+      "peso_sugerido": 0.2,
+      "ancora": {
+        "olhos_y": 0.33,
+        "queixo_y": 0.48,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "escuta_idle/01_base_ouvindo.png",
+      "categoria": "escuta_idle",
+      "duracao_sugerida_ms": 2400,
+      "peso_sugerido": 0.45,
+      "ancora": {
+        "olhos_y": 0.38,
+        "queixo_y": 0.56,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "escuta_idle/02_sorriso_confirmacao.png",
+      "categoria": "escuta_idle",
+      "duracao_sugerida_ms": 1600,
+      "peso_sugerido": 0.25,
+      "ancora": {
+        "olhos_y": 0.38,
+        "queixo_y": 0.56,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "escuta_idle/03_olhar_lateral_atencao.png",
+      "categoria": "escuta_idle",
+      "duracao_sugerida_ms": 1100,
+      "peso_sugerido": 0.2,
+      "ancora": {
+        "olhos_y": 0.38,
+        "queixo_y": 0.56,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "escuta_idle/04_piscada_serena.png",
+      "categoria": "escuta_idle",
+      "duracao_sugerida_ms": 140,
+      "peso_sugerido": 0.1,
+      "ancora": {
+        "olhos_y": 0.38,
+        "queixo_y": 0.56,
+        "centro_x": 0.5
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/01_digitando_tela.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/02_pegando_agua.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/03_bebendo_agua.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/04_voltando_digitar.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/05_espera_olhar_lado.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "referencias_notebook/06_espera_piscando.png",
+      "categoria": "referencias_notebook",
+      "duracao_sugerida_ms": 1200,
+      "peso_sugerido": 0.05,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.48,
+        "centro_x": 0.42
+      },
+      "dimensoes": "1024x1024",
+      "alpha": true
+    },
+    {
+      "arquivo": "olhos_piscada/piscada.webp",
+      "categoria": "olhos_piscada",
+      "duracao_sugerida_ms": 280,
+      "peso_sugerido": 0.0,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "512x512",
+      "alpha": true,
+      "animado": true
+    },
+    {
+      "arquivo": "cabelo_vento/brisa_continua.webp",
+      "categoria": "cabelo_vento",
+      "duracao_sugerida_ms": 3900,
+      "peso_sugerido": 0.0,
+      "ancora": {
+        "olhos_y": 0.36,
+        "queixo_y": 0.52,
+        "centro_x": 0.5
+      },
+      "dimensoes": "512x512",
+      "alpha": true,
+      "animado": true
+    },
+    {
+      "arquivo": "fala_boca/fala_previa.webp",
+      "categoria": "fala_boca",
+      "duracao_sugerida_ms": 790,
+      "peso_sugerido": 0.0,
+      "ancora": {
+        "olhos_y": 0.34,
+        "queixo_y": 0.5,
+        "centro_x": 0.5
+      },
+      "dimensoes": "512x512",
+      "alpha": true,
+      "animado": true
+    }
+  ]
+}
