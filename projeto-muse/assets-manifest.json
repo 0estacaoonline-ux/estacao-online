@@ -234,6 +234,42 @@
       "codificado": "assets_b64/camadas_alinhadas/very-05-piscada-alinhada.webp.b64",
       "bytes": 46920,
       "sha256": "4ee8d12cc111938c63a948686a202c983fcd51fc82ea02cff43a6191fc48af3b"
+    },
+    {
+      "arquivo": "gifs/very-digitando.webp",
+      "codificado": "assets_b64/gifs/very-digitando.webp.b64",
+      "bytes": 2052640,
+      "sha256": "173c0ac179b09dd5cfe9aade031015417cca3be4123cb14a1fb58b8848194d13"
+    },
+    {
+      "arquivo": "gifs/very-respirando.webp",
+      "codificado": "assets_b64/gifs/very-respirando.webp.b64",
+      "bytes": 1709884,
+      "sha256": "f13c030d8a505c0a444001250acff29842050023b1f0b4e67295d18f284b7c5e"
+    },
+    {
+      "arquivo": "gifs/very-fala-base.webp",
+      "codificado": "assets_b64/gifs/very-fala-base.webp.b64",
+      "bytes": 1675296,
+      "sha256": "d57e022e3fd8e7ecfb259082a2b8159255b61508fb058b30916a63e31a670c0b"
+    },
+    {
+      "arquivo": "gifs/very-fala-mao-esquerda.webp",
+      "codificado": "assets_b64/gifs/very-fala-mao-esquerda.webp.b64",
+      "bytes": 1767920,
+      "sha256": "e9f3e94c35c28f2216eef99a6f558dce4895121d045e6ba2548cef85e855868f"
+    },
+    {
+      "arquivo": "gifs/very-fala-duas-maos.webp",
+      "codificado": "assets_b64/gifs/very-fala-duas-maos.webp.b64",
+      "bytes": 1733076,
+      "sha256": "bd460bbd50994c5600b19d71e4d0f76ec43de17b686bee88f1f3d8f2b024a11e"
+    },
+    {
+      "arquivo": "gifs/very-fala-apontando.webp",
+      "codificado": "assets_b64/gifs/very-fala-apontando.webp.b64",
+      "bytes": 1748580,
+      "sha256": "41ac4a8055916de6c9b7f285033273ff0ecab9f4c53d26d28a163b4657417c4a"
     }
   ]
 }

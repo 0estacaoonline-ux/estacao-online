@@ -13,3 +13,7 @@ repositorio. O Antigravity deve ler tudo daqui.
 
 Conteudo atual: pacote da Very viva (conversa/falando, piscada, cabelo ao
 vento, gestos, escuta, referencias de notebook e camadas alinhadas).
+
+Atualizacao 2026-12-21: GIFs/WebP animados da Very (digitando,
+respirando e 4 bases de fala com maos diferentes) em `assets/gifs/`
+depois do decode. Leia `INSTRUCOES-GIF-VERY.md` antes de montar.
