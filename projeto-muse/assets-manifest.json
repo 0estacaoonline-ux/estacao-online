@@ -270,6 +270,12 @@
       "codificado": "assets_b64/gifs/very-fala-apontando.webp.b64",
       "bytes": 1748580,
       "sha256": "41ac4a8055916de6c9b7f285033273ff0ecab9f4c53d26d28a163b4657417c4a"
+    },
+    {
+      "arquivo": "gifs/very-digitando-frenetico.webp",
+      "codificado": "assets_b64/gifs/very-digitando-frenetico.webp.b64",
+      "bytes": 2333728,
+      "sha256": "dca8bc451af67bcbf8e867d4b0f50b07c153fb835591c712deb154801fde1295"
     }
   ]
 }
