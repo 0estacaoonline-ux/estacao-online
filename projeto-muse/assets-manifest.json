@@ -276,6 +276,24 @@
       "codificado": "assets_b64/gifs/very-digitando-frenetico.webp.b64",
       "bytes": 2333728,
       "sha256": "dca8bc451af67bcbf8e867d4b0f50b07c153fb835591c712deb154801fde1295"
+    },
+    {
+      "arquivo": "gifs/very-digitando-lata.webp",
+      "codificado": "assets_b64/gifs/very-digitando-lata.webp.b64",
+      "bytes": 2096476,
+      "sha256": "837d46d615e4658ffde1434ef417259ea85d493717d3cdbd69657b994abc1f58"
+    },
+    {
+      "arquivo": "gifs/very-gole-lata.webp",
+      "codificado": "assets_b64/gifs/very-gole-lata.webp.b64",
+      "bytes": 1832896,
+      "sha256": "3c349b46b672a3a99e2bc08624645853b17158a946d99658f2020630f5297ebd"
+    },
+    {
+      "arquivo": "gifs/very-digitando-rapido-relaxada.webp",
+      "codificado": "assets_b64/gifs/very-digitando-rapido-relaxada.webp.b64",
+      "bytes": 1959376,
+      "sha256": "4e142b5292714f540866137d69f73985aea7b29ccf967e2bf62edf495ace215c"
     }
   ]
 }

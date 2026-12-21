@@ -8,9 +8,11 @@ zip: nao ha zip neste fluxo. Todos os caminhos sao relativos a
 ## Estados e arquivos (assets/gifs/, WebP animado com alpha, loop vai-e-volta)
 - Processando/buscando: `very-digitando.webp` — dedos digitando, piscando,
   cabelo no ventinho. Substitui a foto parada no notebook.
-- Processamento intenso/urgente: `very-digitando-frenetico.webp` —
-  digitando freneticamente. Alternar com o digitando normal para nao
-  cansar: frenetico so em tarefa pesada ou espera longa.
+- Processamento intenso/urgente: `very-digitando-rapido-relaxada.webp` — digitando rapido
+  mas relaxada e confiante (substitui o frenetico duro/nerd). Usar em
+  tarefa pesada ou espera longa, alternando com o digitando normal.
+- Digitando com lata preta na mesa: `very-digitando-lata.webp` — mesmo
+  cenario do gole, para a lata nao aparecer do nada.
 - Ouvindo/esperando: `very-respirando.webp` — respiracao leve, piscada,
   cabelo suave. Nao muda de posicao.
 - Falando: alternar entre `very-fala-base.webp`,
@@ -38,9 +40,9 @@ zip: nao ha zip neste fluxo. Todos os caminhos sao relativos a
 - Transicao entre estados por zoom/crossfade curto, sem fantasma de duas
   poses sobrepostas.
 - Gole de energetico: evento isolado, a cada 5 mensagens dela, nunca em
-  todo processamento. Asset ainda nao entregue; quando chegar nesta
-  pasta, tocar uma vez (digita, gole, olhadinha pra camera, volta a
-  digitar) e retornar ao estado anterior.
+  todo processamento. Asset: `very-gole-lata.webp` (lata preta sem marca). Tocar uma vez
+  (digita, gole, olhadinha pra camera, volta a digitar) e retornar ao
+  estado anterior, de preferencia `very-digitando-lata.webp`.
 
 ## Entrega
 Monte no aplicativo demo separado que voce criou para testar a Very (sem
