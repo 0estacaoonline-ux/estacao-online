@@ -49,3 +49,11 @@ Monte no aplicativo demo separado que voce criou para testar a Very (sem
 compilar o app grande), compile e solte o link de download do APK demo no
 chat para o Mauro baixar e testar no moto g05. Junto do link, diga o que
 foi implementado e o que ficou pendente, sem fingir conclusao.
+
+## Pendencia de estilo (2026-12-21)
+Os assets `very-digitando-lata.webp` e `very-gole-lata.webp` ficaram
+fotorrealistas demais e foram REPROVADOS pelo Mauro. Nao usar no demo.
+A referencia de estilo aprovada e `very-digitando-rapido-relaxada.webp`:
+avatar 3D estilizado, personalidade da foto original da Very. As versoes
+corrigidas da lata e do gole serao entregues nesta pasta depois; ate la,
+manter digitando/respirando/fala aprovados.
