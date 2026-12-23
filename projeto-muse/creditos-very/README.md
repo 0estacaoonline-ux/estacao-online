@@ -1,2 +1,2 @@
-# Creditos da Very aprovado
-Verde-mata somente no cabecalho. Corpo minimalista preto e branco. Percentual em bolinha, nunca tokens na interface. Cards baixos, dois planos visiveis.
+# Recarga Very aprovada
+Cabecalho fino verde-mata, pilula voltar branca padrao, Recarga fonte fina, bolinha percentual. Corpo preto e branco, dois planos, Comprar saldo avulso, botao Pix preto. Nunca tokens na interface.
