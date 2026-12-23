@@ -39,14 +39,14 @@
     {
       "arquivo": "04-navegador-fundo.jpg",
       "codificado": "assets_b64/04-navegador-fundo.jpg.b64",
-      "sha256": "9961d13d010dac647a1d4baaa92cc1e2ccd8b54f9d3d829fd3a51291238e549f",
-      "bytes": 395968
+      "sha256": "c7abceb996af30ff281178900721f2fcdbe6ddd0e9b68dfc5bc495111571cb03",
+      "bytes": 297254
     },
     {
       "arquivo": "04-navegador-referencia-aprovada.jpg",
       "codificado": "assets_b64/04-navegador-referencia-aprovada.jpg.b64",
-      "sha256": "282feea2b9a1ddaff423d8cd61d4d468edebdeb45faafd3a524934fd78015b5e",
-      "bytes": 429584
+      "sha256": "c95bd5ed808f6220d324a4a356699749ab7b2a4a6693747bf02d254eba856ced",
+      "bytes": 383638
     }
   ]
 }
