@@ -35,3 +35,18 @@ Usar acentuacao correta em portugues no aplicativo.
   sempre visiveis nas 4 telas. Quem ja tem conta nao ve onboarding.
 - Testar em tela alta, baixa, fina e larga, fonte grande do sistema e
   aparelho fraco. Nada pode cortar, sobrepor ou empurrar os botoes.
+
+## Correcao obrigatoria de Mauro em 23/12/2026 18:37
+A primeira implementacao ficou vazia e nao esta igual a referencia aprovada.
+Faltaram os cards de vidro flutuantes que contam a historia. Eles sao parte
+obrigatoria da comunicacao, construidos nativamente em vidro fosco, nao
+gravados na foto:
+1. Circulo: card de feed em vidro com foto pequena, coracao e comentario, e
+   card de chat em vidro com avatar e bolhas, flutuando sobre a foto.
+2. Descoberta: card de vidro com selo verificado, nota e botao Agendar.
+3. Very: tres pilulas/cards de vidro: Ligacao em andamento, Agendamento
+   Amanha as 10h com check verde, Reserva feita Hoje as 20h 2 pessoas com
+   check verde.
+4. Navegador: escudo de vidro com check verde e card de alerta em vidro.
+Sem esses elementos a tela esta reprovada. Comparar lado a lado com as
+imagens *-referencia-aprovada.jpg antes de entregar.
