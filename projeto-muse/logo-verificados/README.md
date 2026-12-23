@@ -50,3 +50,6 @@ splash seguem somente o pombo transparente, sem quadrado nem cantos.
 
 ## Splash limpa aprovada para substituicao
 Usar logo-pombo-limpo-splash-2048.png na tela inicial. Nao usar o splash antigo com pixels bugados.
+
+## Splash verde-mata aprovada
+Fundo verde-mata, pombo claro branco/menta menor e discreto, arquivo logo-pombo-claro-splash-verde-2048.png, from Orun branco embaixo. Nao usar pombo grande exagerado nem asas verde-mata sobre fundo verde.

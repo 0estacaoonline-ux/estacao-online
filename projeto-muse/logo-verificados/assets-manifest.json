@@ -209,6 +209,12 @@
       "codificado": "assets_b64/logo-pombo-limpo-splash-2048.png.b64",
       "sha256": "4080acdac07c863d8eebcbbb257a8c1c59b3e30e8e51246906e49cfce901de69",
       "bytes": 343192
+    },
+    {
+      "arquivo": "logo-pombo-claro-splash-verde-2048.png",
+      "codificado": "assets_b64/logo-pombo-claro-splash-verde-2048.png.b64",
+      "sha256": "51996b3b2fd53c76ca5f1a3f9b6f099cc40a6cbf072adc7a0dcc927e32225008",
+      "bytes": 152013
     }
   ]
 }
