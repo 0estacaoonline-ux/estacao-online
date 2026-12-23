@@ -53,3 +53,6 @@ imagens *-referencia-aprovada.jpg antes de entregar.
 
 ## Tela Very atualizada por Mauro
 Usar a Very original avatar 3D mexendo no celular e sorrindo. Pilula: Very, sua assistente de IA. Deixar claro que ela e inteligencia artificial, nao atendente humana.
+
+## Tela navegador atualizada por Mauro
+Titulo: Clicou no link? A gente confere. Subtexto: Site oficial ou alerta de reclamacoes, antes de voce pagar. Cards de vidro: Site oficial verificado e Tem reclamacoes.
