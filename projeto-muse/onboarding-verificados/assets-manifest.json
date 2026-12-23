@@ -3,14 +3,14 @@
     {
       "arquivo": "01-circulo-fundo.jpg",
       "codificado": "assets_b64/01-circulo-fundo.jpg.b64",
-      "sha256": "6febe53990e61b92d7560ce80ad47caa89bb8891ad3da49b5e29c6e4f3877900",
-      "bytes": 498369
+      "sha256": "4eb9dbd300c6f996b7497215e7707c54960dbaeee8ae8ca6df59dfb0942eab88",
+      "bytes": 505793
     },
     {
       "arquivo": "01-circulo-referencia-aprovada.jpg",
       "codificado": "assets_b64/01-circulo-referencia-aprovada.jpg.b64",
-      "sha256": "ec4e0887075cb7b862fd4b377fe1098f153d3d7e70f6fbd26c2d564a1cc3532e",
-      "bytes": 554280
+      "sha256": "9152d276bbeeb708546ed7b143aa9713c54d50d549a1398c56615f83a5494bff",
+      "bytes": 534517
     },
     {
       "arquivo": "02-descoberta-fundo.jpg",

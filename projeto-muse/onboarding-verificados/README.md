@@ -61,3 +61,8 @@ Tela navegador: trocar o homem pela Very original avatar 3D clicando no link.
 
 ## Quinta tela Very Coin
 Progresso passa a 5 segmentos em todas as telas. Pilula: Very Coin token oficial. Titulo: Ganhe 2.700 Very Coin por indicacao. Subtexto: A criptomoeda oficial do Verificados, a cada profissional, comercio ou restaurante que se cadastrar pelo seu link e verificar o perfil. Card: +2.700 Very Coin, Perfil verificado. Sem promessa de preco ou lucro.
+
+## Tela Circulo e Descoberta aprovada por Mauro
+Substituir a tela antiga. Pilula Circulo e Descoberta. Titulo Sua vida, so pra quem voce quer. Subtexto Poste, converse e descubra, sem exposicao. Cards vidro: Poste suas fotos / So seu circulo ve; Chat privado / So quem voce deixa entrar; Descoberta com mapa e pinos / Restaurantes, pousadas, hoteis e profissionais qualificados no mapa. Descoberta nao acha pessoas.
+
+Versao final Circulo: Poste suas fotos, So seu circulo ve, com seu codigo unico. Chat secreto, So quem tem seu codigo entra, com pontinhos de codigo no card.
