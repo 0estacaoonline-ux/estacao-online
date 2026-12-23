@@ -1,0 +1,16 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "login-referencia-aprovada.jpg",
+      "codificado": "assets_b64/login-referencia-aprovada.jpg.b64",
+      "sha256": "4b804ec081fc1b0abaa9adaca6c5f7db670f598dc7df0dd32645bc814cd95c3e",
+      "bytes": 279328
+    },
+    {
+      "arquivo": "recuperar-senha-referencia-aprovada.jpg",
+      "codificado": "assets_b64/recuperar-senha-referencia-aprovada.jpg.b64",
+      "sha256": "bc43c81df607b6f443cbeb82314a3a93b7b4263afe4d46ea9d57fe3d22798589",
+      "bytes": 265675
+    }
+  ]
+}
