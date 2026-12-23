@@ -11,6 +11,12 @@
       "codificado": "assets_b64/recuperar-senha-referencia-aprovada.jpg.b64",
       "sha256": "bc43c81df607b6f443cbeb82314a3a93b7b4263afe4d46ea9d57fe3d22798589",
       "bytes": 265675
+    },
+    {
+      "arquivo": "entrar-opcoes-referencia-aprovada.jpg",
+      "codificado": "assets_b64/entrar-opcoes-referencia-aprovada.jpg.b64",
+      "sha256": "a86e8db73dc0eb23f116b3c75d938d357918d48bb7b6d959a5a763602da91d2e",
+      "bytes": 261141
     }
   ]
 }
