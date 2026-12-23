@@ -50,3 +50,6 @@ gravados na foto:
 4. Navegador: escudo de vidro com check verde e card de alerta em vidro.
 Sem esses elementos a tela esta reprovada. Comparar lado a lado com as
 imagens *-referencia-aprovada.jpg antes de entregar.
+
+## Tela Very atualizada por Mauro
+Usar a Very original avatar 3D mexendo no celular e sorrindo. Pilula: Very, sua assistente de IA. Deixar claro que ela e inteligencia artificial, nao atendente humana.

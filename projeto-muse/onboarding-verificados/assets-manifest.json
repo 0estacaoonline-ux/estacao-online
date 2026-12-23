@@ -27,14 +27,14 @@
     {
       "arquivo": "03-very-fundo.jpg",
       "codificado": "assets_b64/03-very-fundo.jpg.b64",
-      "sha256": "5f2ac18d24900b7a1d69dd86bdbfa4b36d8553424ddc3574253f68325feb76b7",
-      "bytes": 367912
+      "sha256": "53216b51f77413e407d02859a3fd22802ac06417417d1d2747a7da651873a362",
+      "bytes": 364031
     },
     {
       "arquivo": "03-very-referencia-aprovada.jpg",
       "codificado": "assets_b64/03-very-referencia-aprovada.jpg.b64",
-      "sha256": "ac30233ed4e69c7a782a73290aca83e6c16d1f61d39fc6b63a8288eba1b1f277",
-      "bytes": 460072
+      "sha256": "fa0d905deef7ab9cb6e7d2b2fe2c3b9cc37fe02ef202cf46f015f96306ccc494",
+      "bytes": 447288
     },
     {
       "arquivo": "04-navegador-fundo.jpg",
