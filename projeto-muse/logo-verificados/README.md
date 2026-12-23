@@ -42,3 +42,8 @@ Até lá, usar somente os PNGs fiéis listados acima.
 
 ## Tela inicial / splash
 Usar logo-pombo-invertido-splash-2048.png, transparente, sem esticar e sem ampliar além do tamanho de exibição. Nunca usar arquivo pequeno ampliado na splash.
+
+## Decisao de Mauro em 23/12/2026 18:16
+Icone do aplicativo: fundo verde-mata como principal. Versao invertida de
+fundo branco continua no pacote apenas para reversao/teste. Dentro do app e
+splash seguem somente o pombo transparente, sem quadrado nem cantos.
