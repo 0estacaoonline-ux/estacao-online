@@ -1,0 +1,52 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "01-circulo-fundo.jpg",
+      "codificado": "assets_b64/01-circulo-fundo.jpg.b64",
+      "sha256": "6febe53990e61b92d7560ce80ad47caa89bb8891ad3da49b5e29c6e4f3877900",
+      "bytes": 498369
+    },
+    {
+      "arquivo": "01-circulo-referencia-aprovada.jpg",
+      "codificado": "assets_b64/01-circulo-referencia-aprovada.jpg.b64",
+      "sha256": "ec4e0887075cb7b862fd4b377fe1098f153d3d7e70f6fbd26c2d564a1cc3532e",
+      "bytes": 554280
+    },
+    {
+      "arquivo": "02-descoberta-fundo.jpg",
+      "codificado": "assets_b64/02-descoberta-fundo.jpg.b64",
+      "sha256": "d1cc59af1008b9ebcb4b485f262e005aad09ebb607f67f335929a5608a3c1685",
+      "bytes": 677915
+    },
+    {
+      "arquivo": "02-descoberta-referencia-aprovada.jpg",
+      "codificado": "assets_b64/02-descoberta-referencia-aprovada.jpg.b64",
+      "sha256": "01680a426130eda06e50722309a62dc26ca4e700ea610062aead4ff2c2fd558b",
+      "bytes": 534651
+    },
+    {
+      "arquivo": "03-very-fundo.jpg",
+      "codificado": "assets_b64/03-very-fundo.jpg.b64",
+      "sha256": "5f2ac18d24900b7a1d69dd86bdbfa4b36d8553424ddc3574253f68325feb76b7",
+      "bytes": 367912
+    },
+    {
+      "arquivo": "03-very-referencia-aprovada.jpg",
+      "codificado": "assets_b64/03-very-referencia-aprovada.jpg.b64",
+      "sha256": "ac30233ed4e69c7a782a73290aca83e6c16d1f61d39fc6b63a8288eba1b1f277",
+      "bytes": 460072
+    },
+    {
+      "arquivo": "04-navegador-fundo.jpg",
+      "codificado": "assets_b64/04-navegador-fundo.jpg.b64",
+      "sha256": "6ae9dbcb46fb0837e12e5f4f0956dcfeb277767e4214c1af14cfabc6fb82da73",
+      "bytes": 344503
+    },
+    {
+      "arquivo": "04-navegador-referencia-aprovada.jpg",
+      "codificado": "assets_b64/04-navegador-referencia-aprovada.jpg.b64",
+      "sha256": "1e5cb9efc1dc0818c2b71f1064b77460d3b579d02fb0342cc42ca795069c38dc",
+      "bytes": 391786
+    }
+  ]
+}

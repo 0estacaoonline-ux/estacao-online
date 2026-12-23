@@ -1,0 +1,37 @@
+# Onboarding Verificados aprovado por Mauro em 23/12/2026
+
+As imagens de referencia aprovada mostram o resultado visual final. Nao usar
+a referencia como tela pronta, porque texto e botoes gravados na imagem
+quebram em telas altas, baixas, finas ou largas. Usar somente os arquivos
+*-fundo.jpg como fotografia de fundo e construir texto, pilulas, progresso
+e botoes nativamente no codigo, responsivos a qualquer aparelho.
+
+## Telas e comunicacao exata
+1. Pilula: Circulo privado. Titulo: Seu feed, seu chat, so seu circulo.
+   Subtexto: Ninguem te acha. So quem voce deixa entrar.
+2. Pilula: Restaurantes e profissionais. Titulo: Descubra, agende e feche
+   no Pix. Subtexto: Perto de voce, com selo e reputacao real.
+3. Pilula: Very, sua assistente. Titulo: Ela agenda e reserva por voce.
+   Subtexto: Voce fala. A Very resolve e manda o card.
+4. Pilula: Navegador verificado. Titulo: Link real ou alerta na hora.
+   Subtexto: Veja se o site e oficial e se tem reclamacoes.
+
+Usar acentuacao correta em portugues no aplicativo.
+
+## Segredo do layout dinamico
+- Foto em tela cheia com crop central inteligente, preservando rostos e
+  assunto principal; nunca esticar a imagem.
+- Gradiente verde-mata escuro por cima da foto, mais forte embaixo e no
+  topo, para texto branco ler em qualquer aparelho.
+- Barra de progresso de 4 segmentos no topo, dentro da area segura.
+- Pilula de vidro fosco: fundo branco translucido, blur quando disponivel,
+  borda clara fina, icone verde e texto branco.
+- Titulo nativo grande, fonte do aplicativo, peso forte, tamanho adaptativo
+  com limite minimo e maximo; subtexto menor e leve.
+- Botoes fixos na base dentro da area segura: Criar conta gratis em vidro
+  claro/menta com texto verde-mata; Entrar em vidro escuro translucido com
+  texto branco. Sem Explorar sem conta.
+- Carrossel com gesto, passagem automatica suave, pausa ao tocar e botoes
+  sempre visiveis nas 4 telas. Quem ja tem conta nao ve onboarding.
+- Testar em tela alta, baixa, fina e larga, fonte grande do sistema e
+  aparelho fraco. Nada pode cortar, sobrepor ou empurrar os botoes.
