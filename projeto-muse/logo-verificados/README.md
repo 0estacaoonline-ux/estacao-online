@@ -1,0 +1,31 @@
+# Logo Verificados — pacote final (22/12/2026)
+
+REGRA ABSOLUTA: este logo está fechado e aprovado por Mauro. NÃO redesenhar,
+NÃO gerar variação nova, NÃO mudar cor, proporção, faceta nem o check.
+Usar somente os arquivos deste pacote, apenas redimensionando quando um
+tamanho não existir aqui. Se faltar um tamanho, gerar a partir do
+logo-verificados-1024.png por redimensionamento, nunca por redesenho.
+
+## Como reconstruir os arquivos
+Os binários vão codificados em base64 (limite do conector). Rode:
+
+    python3 decode_logo.py
+
+Isso recria a pasta assets/ com todos os arquivos, conferindo sha256.
+
+## Qual arquivo usar
+- Ícone do app / Play Store: logo-verificados-512.png (e 1024 como fonte)
+- Ícone adaptativo Android: logo-foreground-transparente-1024.png sobre
+  logo-fundo-verde-mata-1024.png (fundo #1B4633)
+- Favicon web: favicon.ico (16/32/48/64) ou logo-verificados-32.png
+- PWA / atalhos: logo-verificados-192.png e logo-verificados-512.png
+- Apple touch icon: logo-verificados-180.png
+- Topo do app ao lado do nome "Verificados": logo-pombo-transparente.png
+- Selo / marca d'água / fundo escuro: logo-pombo-branco-transparente.png
+- Tamanhos pequenos prontos: 144, 96, 72, 64, 48, 32, 16
+
+## Identidade
+Pombo-correio geométrico origami de frente, asas abertas formando o V de
+Verificados, branco e verde-menta com reflexo de luz, check verde vivo no
+bico (a prova), fundo verde-mata #1B4633 a #132A22. O fundo verde-mata é a
+mesma cor dos topos do app: ícone e aplicativo são uma identidade só.

@@ -1,0 +1,100 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "favicon.ico",
+      "codificado": "assets_b64/favicon.ico.b64",
+      "sha256": "4903c51d4efe9035d6d9744db0a54802ac8f8cbefaed8750eb94dbf3a5684c1b",
+      "bytes": 14611
+    },
+    {
+      "arquivo": "logo-foreground-transparente-1024.png",
+      "codificado": "assets_b64/logo-foreground-transparente-1024.png.b64",
+      "sha256": "aed8c2e91e22afd53b4c0f8c09a5cc8882e2980a6d645a0bd1c2c6f0b11fad24",
+      "bytes": 143179
+    },
+    {
+      "arquivo": "logo-fundo-verde-mata-1024.png",
+      "codificado": "assets_b64/logo-fundo-verde-mata-1024.png.b64",
+      "sha256": "cabb3e6a122148a781820ecd7afba1f411e4ffdea536ce5fb000f5982e6e5f3a",
+      "bytes": 5338
+    },
+    {
+      "arquivo": "logo-pombo-branco-transparente.png",
+      "codificado": "assets_b64/logo-pombo-branco-transparente.png.b64",
+      "sha256": "af1745a57c98b212878a1e5386944fc31569274542ebc0171d35245adce95d95",
+      "bytes": 12994
+    },
+    {
+      "arquivo": "logo-pombo-transparente.png",
+      "codificado": "assets_b64/logo-pombo-transparente.png.b64",
+      "sha256": "ce26affd459683fc77b6c3db95934922925f341ba370c78f3e0c4dd33a2a0859",
+      "bytes": 387465
+    },
+    {
+      "arquivo": "logo-verificados-1024.png",
+      "codificado": "assets_b64/logo-verificados-1024.png.b64",
+      "sha256": "3646b5ba543c14710c925b8aa0926fdf6f719132e0b6f840af23b41a25bc421a",
+      "bytes": 347184
+    },
+    {
+      "arquivo": "logo-verificados-144.png",
+      "codificado": "assets_b64/logo-verificados-144.png.b64",
+      "sha256": "2d3f5e3f713a3ecea950233ad2c04cb724747ef67c05355191ea8f0d59e8636f",
+      "bytes": 22699
+    },
+    {
+      "arquivo": "logo-verificados-16.png",
+      "codificado": "assets_b64/logo-verificados-16.png.b64",
+      "sha256": "61e861373195dce21340dfe30bc5efd9d96be327630ea60adfb48b19397db0e1",
+      "bytes": 1026
+    },
+    {
+      "arquivo": "logo-verificados-180.png",
+      "codificado": "assets_b64/logo-verificados-180.png.b64",
+      "sha256": "7b8eff3f88a512c0f829329c52bfccc8e6575adcad6d5f3c6d74ccf838eabfde",
+      "bytes": 31265
+    },
+    {
+      "arquivo": "logo-verificados-192.png",
+      "codificado": "assets_b64/logo-verificados-192.png.b64",
+      "sha256": "752fb7293e4cd9091c8b2167ee508c327e144a49601b94e47bfc03192d854561",
+      "bytes": 34642
+    },
+    {
+      "arquivo": "logo-verificados-32.png",
+      "codificado": "assets_b64/logo-verificados-32.png.b64",
+      "sha256": "46b3ffe30472c1babcac6d719c5a7ab762bef856c7195473b6f9f9de7a34cafd",
+      "bytes": 2441
+    },
+    {
+      "arquivo": "logo-verificados-48.png",
+      "codificado": "assets_b64/logo-verificados-48.png.b64",
+      "sha256": "630425d56d8aa12e7a681498be615f5c96a4aac2bf2fa313b9508f1e656e5bed",
+      "bytes": 4372
+    },
+    {
+      "arquivo": "logo-verificados-512.png",
+      "codificado": "assets_b64/logo-verificados-512.png.b64",
+      "sha256": "6c2839bd29553a5b53c2dcd3effcf1bd3a0289527b84942383dacd402399c716",
+      "bytes": 139912
+    },
+    {
+      "arquivo": "logo-verificados-64.png",
+      "codificado": "assets_b64/logo-verificados-64.png.b64",
+      "sha256": "4d201baa23d86a3fd5474a02e7179843b5d4e39f87e4c3d5ab90226d7a164287",
+      "bytes": 6704
+    },
+    {
+      "arquivo": "logo-verificados-72.png",
+      "codificado": "assets_b64/logo-verificados-72.png.b64",
+      "sha256": "fea9ec2b2e614149705496992c1a60dec6b7b0e7e0c5ec8b9f49f4b1a912f3a2",
+      "bytes": 7989
+    },
+    {
+      "arquivo": "logo-verificados-96.png",
+      "codificado": "assets_b64/logo-verificados-96.png.b64",
+      "sha256": "f61a783fe0735b4d8b5c096c9e257503d67ab80053e00f75032ab854978274fc",
+      "bytes": 12336
+    }
+  ]
+}
