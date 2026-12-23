@@ -58,3 +58,6 @@ Usar a Very original avatar 3D mexendo no celular e sorrindo. Pilula: Very, sua 
 Titulo: Clicou no link? A gente confere. Subtexto: Site oficial ou alerta de reclamacoes, antes de voce pagar. Cards de vidro: Site oficial verificado e Tem reclamacoes.
 
 Tela navegador: trocar o homem pela Very original avatar 3D clicando no link.
+
+## Quinta tela Very Coin
+Progresso passa a 5 segmentos em todas as telas. Pilula: Very Coin token oficial. Titulo: Ganhe 2.700 Very Coin por indicacao. Subtexto: A criptomoeda oficial do Verificados, a cada profissional, comercio ou restaurante que se cadastrar pelo seu link e verificar o perfil. Card: +2.700 Very Coin, Perfil verificado. Sem promessa de preco ou lucro.

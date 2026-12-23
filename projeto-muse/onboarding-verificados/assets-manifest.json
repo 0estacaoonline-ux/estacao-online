@@ -47,6 +47,18 @@
       "codificado": "assets_b64/04-navegador-referencia-aprovada.jpg.b64",
       "sha256": "c95bd5ed808f6220d324a4a356699749ab7b2a4a6693747bf02d254eba856ced",
       "bytes": 383638
+    },
+    {
+      "arquivo": "05-very-coin-fundo.jpg",
+      "codificado": "assets_b64/05-very-coin-fundo.jpg.b64",
+      "sha256": "660d2fd662f94e8b6a694331e2d787482b18d8a96b092d0532e75d16b42cf75f",
+      "bytes": 295351
+    },
+    {
+      "arquivo": "05-very-coin-referencia-aprovada.jpg",
+      "codificado": "assets_b64/05-very-coin-referencia-aprovada.jpg.b64",
+      "sha256": "08edbdde7dad0b7918c1b34df9c9c21972c761ec82a7b94c2830ed90d115176d",
+      "bytes": 405509
     }
   ]
 }
