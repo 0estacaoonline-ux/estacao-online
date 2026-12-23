@@ -173,6 +173,24 @@
       "codificado": "assets_b64/favicon-invertido.ico.b64",
       "sha256": "92e4de299df30b8284f8e2921bf1949ae4bf74a76ab2441f6662c533853377f2",
       "bytes": 8328
+    },
+    {
+      "arquivo": "logo-fundo-branco-1024.png",
+      "codificado": "assets_b64/logo-fundo-branco-1024.png.b64",
+      "sha256": "d9bd147ced77bca4a875af12714949cd17ddd3c11cc47218b4de30185bc0b4e9",
+      "bytes": 5334
+    },
+    {
+      "arquivo": "logo-fundo-verde-mata-cheio-1024.png",
+      "codificado": "assets_b64/logo-fundo-verde-mata-cheio-1024.png.b64",
+      "sha256": "cabb3e6a122148a781820ecd7afba1f411e4ffdea536ce5fb000f5982e6e5f3a",
+      "bytes": 5338
+    },
+    {
+      "arquivo": "logo-foreground-invertido-adaptativo-1024.png",
+      "codificado": "assets_b64/logo-foreground-invertido-adaptativo-1024.png.b64",
+      "sha256": "230800fd9394bc912068c3843c9eec9f6a8f3f70384611db06428717e4b0a055",
+      "bytes": 96570
     }
   ]
 }

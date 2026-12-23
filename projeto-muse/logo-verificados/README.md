@@ -46,3 +46,11 @@ favicon-invertido.ico e logo-pombo-invertido-transparente.png.
 A versão verde-mata anterior continua no pacote para reversão com um clique.
 Dentro do aplicativo, usar somente o pombo transparente, sem quadrado, sem
 cantos e sem moldura tipo QR Code aparecendo ao redor do logo.
+
+## Ícone adaptativo e modo gota
+Para qualquer máscara do Android, inclusive modo gota, círculo, quadrado
+arredondado ou squircle, a camada de fundo precisa preencher 100% da área,
+de ponta a ponta, sem sobra branca. Na versão invertida, fundo branco cheio
+com logo-foreground-invertido-adaptativo-1024.png. Na versão verde-mata,
+fundo verde-mata cheio até a pontinha da gota, nunca branco aparecendo na
+ponta. O pombo fica dentro da zona segura central para não cortar asa nem bico.
