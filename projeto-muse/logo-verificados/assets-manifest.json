@@ -203,6 +203,12 @@
       "codificado": "assets_b64/logo-invertido-splash-fundo-branco-2048.png.b64",
       "sha256": "43859671e23bfba08371f90688e903a3e6847ec06100cc7c895c49c5e6d3a4f7",
       "bytes": 167218
+    },
+    {
+      "arquivo": "logo-pombo-limpo-splash-2048.png",
+      "codificado": "assets_b64/logo-pombo-limpo-splash-2048.png.b64",
+      "sha256": "4080acdac07c863d8eebcbbb257a8c1c59b3e30e8e51246906e49cfce901de69",
+      "bytes": 343192
     }
   ]
 }

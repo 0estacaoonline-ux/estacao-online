@@ -47,3 +47,6 @@ Usar logo-pombo-invertido-splash-2048.png, transparente, sem esticar e sem ampli
 Icone do aplicativo: fundo verde-mata como principal. Versao invertida de
 fundo branco continua no pacote apenas para reversao/teste. Dentro do app e
 splash seguem somente o pombo transparente, sem quadrado nem cantos.
+
+## Splash limpa aprovada para substituicao
+Usar logo-pombo-limpo-splash-2048.png na tela inicial. Nao usar o splash antigo com pixels bugados.
