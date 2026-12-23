@@ -191,6 +191,18 @@
       "codificado": "assets_b64/logo-foreground-invertido-adaptativo-1024.png.b64",
       "sha256": "230800fd9394bc912068c3843c9eec9f6a8f3f70384611db06428717e4b0a055",
       "bytes": 96570
+    },
+    {
+      "arquivo": "logo-pombo-invertido-splash-2048.png",
+      "codificado": "assets_b64/logo-pombo-invertido-splash-2048.png.b64",
+      "sha256": "05b9f9af271632b601d56309bb4d20c999ad2bf82ac8c64aae5d3707898b7a2d",
+      "bytes": 156313
+    },
+    {
+      "arquivo": "logo-invertido-splash-fundo-branco-2048.png",
+      "codificado": "assets_b64/logo-invertido-splash-fundo-branco-2048.png.b64",
+      "sha256": "43859671e23bfba08371f90688e903a3e6847ec06100cc7c895c49c5e6d3a4f7",
+      "bytes": 167218
     }
   ]
 }
