@@ -29,3 +29,10 @@ Pombo-correio geométrico origami de frente, asas abertas formando o V de
 Verificados, branco e verde-menta com reflexo de luz, check verde vivo no
 bico (a prova), fundo verde-mata #1B4633 a #132A22. O fundo verde-mata é a
 mesma cor dos topos do app: ícone e aplicativo são uma identidade só.
+
+## Vetor (qualidade infinita)
+- logo-verificados.svg — logo completo vetorizado, escala sem perder qualidade
+- logo-pombo-transparente.svg — só o pombo, fundo transparente
+- logo-pombo-branco.svg — silhueta branca para selo e marca d'água
+Usar o vetor sempre que o destino aceitar SVG (web, topo do app, impressão).
+PNG fica para ícone de app, Play Store e favicon.
