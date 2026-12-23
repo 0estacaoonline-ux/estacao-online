@@ -36,3 +36,13 @@ mesma cor dos topos do app: ícone e aplicativo são uma identidade só.
 - logo-pombo-branco.svg — silhueta branca para selo e marca d'água
 Usar o vetor sempre que o destino aceitar SVG (web, topo do app, impressão).
 PNG fica para ícone de app, Play Store e favicon.
+
+## Atualização aprovada por Mauro em 23/12/2026 — versão invertida
+Mauro aprovou testar como principal a versão invertida: onde era branco vira
+verde-menta, onde era verde-menta vira verde-mata, fundo do ícone branco e
+check no bico no mesmo verde vivo. Arquivos: logo-invertido-1024.png e
+tamanhos 512, 192, 180, 144, 96, 72, 64, 48, 32, 16,
+favicon-invertido.ico e logo-pombo-invertido-transparente.png.
+A versão verde-mata anterior continua no pacote para reversão com um clique.
+Dentro do aplicativo, usar somente o pombo transparente, sem quadrado, sem
+cantos e sem moldura tipo QR Code aparecendo ao redor do logo.

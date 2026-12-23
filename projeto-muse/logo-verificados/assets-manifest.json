@@ -95,6 +95,84 @@
       "codificado": "assets_b64/logo-verificados-96.png.b64",
       "sha256": "f61a783fe0735b4d8b5c096c9e257503d67ab80053e00f75032ab854978274fc",
       "bytes": 12336
+    },
+    {
+      "arquivo": "logo-invertido-1024.png",
+      "codificado": "assets_b64/logo-invertido-1024.png.b64",
+      "sha256": "0e3f4724ae8cd4768fe76370087dfa589669a484af26ba6f2a6644227bd32725",
+      "bytes": 112652
+    },
+    {
+      "arquivo": "logo-invertido-512.png",
+      "codificado": "assets_b64/logo-invertido-512.png.b64",
+      "sha256": "cbac87f05fda1a9cfbcc97d6e656bcad0c7afe17668cb1b7b5cfaed5c47318ae",
+      "bytes": 49724
+    },
+    {
+      "arquivo": "logo-invertido-192.png",
+      "codificado": "assets_b64/logo-invertido-192.png.b64",
+      "sha256": "4b2633436173eae54e5e149d7a39f5ac379c14e169b7ab29ced5535d244c786f",
+      "bytes": 14520
+    },
+    {
+      "arquivo": "logo-invertido-180.png",
+      "codificado": "assets_b64/logo-invertido-180.png.b64",
+      "sha256": "2c37d60f16f6115256e21387ceb7493eba136ad382df46ab36989ab5764c8f20",
+      "bytes": 13416
+    },
+    {
+      "arquivo": "logo-invertido-144.png",
+      "codificado": "assets_b64/logo-invertido-144.png.b64",
+      "sha256": "ee436a8f108a7090d848c59dbf4a48914169793e9ee04b0a14e37fae3491c497",
+      "bytes": 10204
+    },
+    {
+      "arquivo": "logo-invertido-96.png",
+      "codificado": "assets_b64/logo-invertido-96.png.b64",
+      "sha256": "50361d56f2831e3def0f9b1cbb15bcde9e59ef8bed35d509c542c655b30ae850",
+      "bytes": 6230
+    },
+    {
+      "arquivo": "logo-invertido-72.png",
+      "codificado": "assets_b64/logo-invertido-72.png.b64",
+      "sha256": "9081bb7f9869ee02b5926348935fdef6562af3d6a11795c08484cc3c6e76f156",
+      "bytes": 4286
+    },
+    {
+      "arquivo": "logo-invertido-64.png",
+      "codificado": "assets_b64/logo-invertido-64.png.b64",
+      "sha256": "0cc3ef0c92c77bfe677522279278b17ba7347faaf275e00d71e4b2ef6fbdf2ee",
+      "bytes": 3605
+    },
+    {
+      "arquivo": "logo-invertido-48.png",
+      "codificado": "assets_b64/logo-invertido-48.png.b64",
+      "sha256": "fa47c1deca8546b4c7801bd24374a2fdd594b3b79ea1bc2f7744d6d2480d675d",
+      "bytes": 2571
+    },
+    {
+      "arquivo": "logo-invertido-32.png",
+      "codificado": "assets_b64/logo-invertido-32.png.b64",
+      "sha256": "ef0bb08ef23f27eb10bcc2eaecbe99d9da2f2c58e8697379d7b780d4b1c53446",
+      "bytes": 1485
+    },
+    {
+      "arquivo": "logo-invertido-16.png",
+      "codificado": "assets_b64/logo-invertido-16.png.b64",
+      "sha256": "66d265999ecff99e6bca65ab50b3399cb2fa8f4f6250834764b53d25441beda3",
+      "bytes": 597
+    },
+    {
+      "arquivo": "logo-pombo-invertido-transparente.png",
+      "codificado": "assets_b64/logo-pombo-invertido-transparente.png.b64",
+      "sha256": "af572352a7997c2dc6301a2c676c90b9a5f854b5346d7b349de61ef11f8bf554",
+      "bytes": 57942
+    },
+    {
+      "arquivo": "favicon-invertido.ico",
+      "codificado": "assets_b64/favicon-invertido.ico.b64",
+      "sha256": "92e4de299df30b8284f8e2921bf1949ae4bf74a76ab2441f6662c533853377f2",
+      "bytes": 8328
     }
   ]
 }
