@@ -1,0 +1,28 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "logo-oficial-1024.png",
+      "codificado": "assets_b64/logo-oficial-1024.png.b64",
+      "sha256": "1f6aacc0ff51bc5f6d368109d066eb1b45d97fedc56d7284a4c7a178ad89b1ec",
+      "bytes": 167459
+    },
+    {
+      "arquivo": "logo-oficial-512.png",
+      "codificado": "assets_b64/logo-oficial-512.png.b64",
+      "sha256": "c866b2f5f0e25ce25b53cdbef6b2e6b0ebbb7a0cb074c5949450e60db5611cff",
+      "bytes": 71264
+    },
+    {
+      "arquivo": "logo-oficial-192.png",
+      "codificado": "assets_b64/logo-oficial-192.png.b64",
+      "sha256": "cf031bdddbbb47326abfc1f01f7745f7b2d6b8bc989b2cba18890c6a10acf1ba",
+      "bytes": 20604
+    },
+    {
+      "arquivo": "logo-pombo-oficial-transparente-2048.png",
+      "codificado": "assets_b64/logo-pombo-oficial-transparente-2048.png.b64",
+      "sha256": "1a22618560874c4b58e69e146c3509c99b0baa501013252ddd6e4bd5eb3e4c3a",
+      "bytes": 527643
+    }
+  ]
+}
