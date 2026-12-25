@@ -405,3 +405,8 @@ Pedido saiu para entrega com cancelamento em andamento: remover botão quebrado 
 Observação: se observação é por produto, mostrar embaixo de cada produto correspondente; se é do pedido todo, mostrar um campo só no final. Nunca repetir mesma observação em cima e embaixo.
 Prova: vídeo solicitação cancelamento com alerta igual pedido, print card dinâmico e observação sem repetição.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 047 — Atividade sem scroll automático no filtro
+Remover scroll automático ao clicar Atividade e marcar filtro. Atividade agora é segunda opção e já aparece, filtro troca conteúdo mantendo posição, sem rolar sozinho para o meio.
+Prova: vídeo clicando Atividade e trocando filtros sem scroll automático.
+Resultado Antigravity: aguardando.
