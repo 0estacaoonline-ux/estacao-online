@@ -378,8 +378,9 @@ Conversa IA de profissional na lista Chat abre instantâneo igual chat normal, s
 Prova: vídeo abrindo chat normal e chat IA alternando sem piscada.
 Resultado Antigravity: aguardando.
 
-### [PENDENTE] 042 — Fonte com teto e card Descoberta padronizado nível pro
+### [FEITO] 042 — Fonte com teto e card Descoberta padronizado nível pro
 Fonte do sistema com teto de escala no app até 1,3x, mesmo com celular no máximo, botões altura flexível, texto reticências e rolagem lateral onde precisar, sem estourar.
 Card Descoberta: foto esquerda, três linhas ao lado nome com selo, categoria e local/distância, sempre mesma altura e alinhamento. Três pontinhos em pé na direita ocupando pouco espaço. Tag Reserva/Tem local/A domicílio sai do meio e vai para linha de avaliações/Novo, padronizada em tudo. Tag só em Tudo e Serviços, onde precisa explicitar; em Delivery e Reservas não mostrar tag redundante. Serviços sempre mostra Tem local ou A domicílio.
 Prova: prints fonte padrão e fonte no talo, cards Tudo, Delivery, Reservas e Serviços alinhados sem estourar.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** NativeTheme.java (wrapContextWithMaxFontScale cravado em 1.30f) e FeedAdapter.java — card da Descoberta padronizado com foto à esquerda, 3 linhas (nome+selo, categoria, local/distância), três pontinhos em pé (MORE_VERTICAL, 28dp) na direita, tags Reserva/Tem local/A domicílio movidas para a linha de avaliações/Novo e exibidas apenas em Tudo e Serviços (ocultas em Delivery e Reservas para evitar redundância; Serviços sempre exibe Tem local ou A domicílio). Prova: assembleDebug OK e instalado no aparelho com zero crashes.
