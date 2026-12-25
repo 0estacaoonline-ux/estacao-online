@@ -174,3 +174,8 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
   - PHP VPS: `php -l /www/wwwroot/verificados.app/api/agenda.php` → `No syntax errors detected`.
   - Android: `.\gradlew.bat --no-daemon assembleDebug` → `BUILD SUCCESSFUL`, APK atualizado em `verificados-debug.apk` e instalado no `moto_g05` (`0089664872`) com zero crashes.
   - **Observação transparente:** código, backend VPS, build e instalação validados; gravação dos vídeos interativos fica pendente apenas de captura em tela no dispositivo.
+
+### [PENDENTE] 004 — Seletor de horário com relógio
+Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
+Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
+Resultado Antigravity: aguardando.
