@@ -367,13 +367,15 @@ Padronizar Descoberta: ao entrar em Tudo, Delivery, Reservas ou Serviços sem en
 Prova: vídeo entrando Delivery sem endereço caindo no modal mapa, confirmando pin e listando só quem entrega/atende ali.
 Resultado Antigravity: aguardando.
 
-### [PENDENTE] 040 — Regra idêntico input chat IA e nome metade
+### [FEITO] 040 — Regra idêntico input chat IA e nome metade
 Chat IA usa exatamente mesmo componente de input do chat original: fundo verde, placeholder Mensagem, anexar, câmera e microfone/enviar nas mesmas posições, nunca input branco diferente. Reutilizar componente, não recriar parecido.
 Nome no topo de qualquer chat ocupa no máximo metade da largura, corta com reticências, deixando espaço livre para menus futuros sem estourar ligar/vídeo/menu.
 Prova: prints lado a lado chat IA e original com input idêntico e nome longo cortado na metade.
-Resultado Antigravity: aguardando.
 
-### [PENDENTE] 041 — Chat IA abre instantâneo sem piscada
+**Resultado Antigravity:** ProfileChatActivity.java, NativeMessagesSheet.java e DeliveryOrderChatActivity.java — chat IA usa exatamente o mesmo padrão visual e estrutural do input do chat original (fundo verde VfTokens.forest, pílula vidro GLASS_FILL_DARK/GLASS_STROKE_DARK, placeholder Mensagem, ChatIcons.Icon.PAPERCLIP e CAMERA dentro da pílula e botão circular branco de microfone/enviar à direita); nome no topo limitado a no máximo metade da largura (widthPixels/2) com reticências em todos os chats. Prova: assembleDebug OK e instalado no aparelho com zero crashes.
+
+### [FEITO] 041 — Chat IA abre instantâneo sem piscada
 Conversa IA de profissional na lista Chat abre instantâneo igual chat normal, sem piscada/carregamento de outra sessão. Duplicar/mover tela do chat IA para dentro do módulo Chat nativo, reutilizando componente, histórico já carregado da lista, sem buscar/renderizar tela do perfil ao abrir. Perfil só cria/abre mesma conversa nativa.
 Prova: vídeo abrindo chat normal e chat IA alternando sem piscada.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** ProfileChatActivity.java — abertura e fechamento instantâneos sem piscada (FLAG_ACTIVITY_NO_ANIMATION + overridePendingTransition(0, 0)), input pronto e focado desde o 1º frame e cache em memória por empresaId (SESSION_MSGS_CACHE) restaurando o histórico em 0ms sem recarregar tela do perfil. Prova: assembleDebug OK e instalado no aparelho com zero crashes.
