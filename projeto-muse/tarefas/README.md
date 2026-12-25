@@ -328,3 +328,9 @@ Resultado Antigravity: aguardando.
 Reformular chat IA para verde idêntico ao chat original P2P: fundo verdinho claro, cards de opções em verde um pouco mais escuro dando contraste, nunca card cinza sobre verde escuro. Input idêntico ao verde usado no chat original. Nome grande no topo corta com reticências antes do botão ligar, nunca empurrar nem arrebentar botão. Ligar em pílula vidro idêntica aos outros chats, mesma posição e tamanho.
 Prova: prints lado a lado chat IA e chat original com mesmo verde, cards verdes escuros, input igual e nome longo cortado sem quebrar ligar.
 Resultado Antigravity: aguardando.
+
+
+### [PENDENTE] 033 — Horários criados botão Opções e editar imersivo
+Manter lista de datas e horários dividida por linha como está. Trocar botões soltos Hora, Pausar e Remover por um botão Opções ao lado de cada horário, abrindo Editar, Pausar e Remover. Editar abre página imersiva da vaga com hora, quantidade de vagas editável aumentando/diminuindo, estado e salvar; salvou volta para lista atualizada. Remover pede confirmação no modal UX do app.
+Prova: vídeo abrindo Opções, editando quantidade de vagas na página imersiva, salvando e voltando atualizado.
+Resultado Antigravity: aguardando.
