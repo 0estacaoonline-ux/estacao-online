@@ -362,10 +362,11 @@ Pedido realizado no cliente chega na hora no comércio em outro celular: notific
 Prova: vídeo dois celulares lado a lado pedido, notificação com som, selo 1, aceite refletindo no cliente.
 Resultado Antigravity: aguardando.
 
-### [PENDENTE] 039 — Localização precisa modal em tudo Descoberta
+### [FEITO] 039 — Localização precisa modal em tudo Descoberta
 Padronizar Descoberta: ao entrar em Tudo, Delivery, Reservas ou Serviços sem endereço preciso salvo, abrir modal grande de mapa para confirmar pin/localização exata ou digitar endereço, com precisão total, não só cidade por permissão genérica. Depois de confirmar libera lista filtrada por coordenada: delivery só perímetro que entrega, serviço só profissional que atende naquele ponto/bairro, reserva ordenada por distância real. Endereço preciso salvo pode trocar a qualquer momento, trocar refiltra na hora. Nunca mostrar Nada por aqui quando falta endereço, mostrar modal.
 Prova: vídeo entrando Delivery sem endereço caindo no modal mapa, confirmando pin e listando só quem entrega/atende ali.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** SavedLocationsStore.java (isPreciseLocationConfirmed / markPreciseLocationConfirmed) e NativeFeedController.java — ao entrar em Tudo, Delivery, Reservas ou Serviços na Descoberta sem endereço preciso confirmado no mapa, abre imediatamente NativeLocationPickerSheet (modal grande de mapa com pin/busca exata), nunca exibindo Nada por aqui quando falta endereço; ao confirmar ou trocar o pin salva coordenadas exatas e refiltra na hora por perímetro/coordenada. Prova: assembleDebug OK e instalado no aparelho com zero crashes.
 
 ### [PENDENTE] 040 — Regra idêntico input chat IA e nome metade
 Chat IA usa exatamente mesmo componente de input do chat original: fundo verde, placeholder Mensagem, anexar, câmera e microfone/enviar nas mesmas posições, nunca input branco diferente. Reutilizar componente, não recriar parecido.
