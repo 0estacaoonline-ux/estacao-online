@@ -264,3 +264,8 @@ Resultado Antigravity: aguardando.
 Remover pílula Restaurante e alternância mock de visão cliente/restaurante da produção. Cliente vê só visão cliente, restaurante vê só visão restaurante conforme conta e papel real, sem trocar lado na mesma conta. Manter mock só em build de teste interno se existir, nunca visível em produção.
 Prova: prints pedido como cliente sem pílula Restaurante e como restaurante na visão dele.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 021 — Nome real do cliente com privacidade no pedido
+Pedido para restaurante mostra foto real do cliente e nome real com privacidade: primeiro nome completo e só primeira letra do sobrenome, exemplo Gemini L., puxado da conta que comprou. Nunca nome fictício/padrão nem sobrenome inteiro. Mesmo padrão em lista de pedidos, chat do pedido e notificações.
+Prova: print pedido com foto e nome reais abreviados conferindo conta compradora.
+Resultado Antigravity: aguardando.
