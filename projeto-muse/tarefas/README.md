@@ -313,3 +313,8 @@ Resultado Antigravity: aguardando.
 Pix gerado no chat IA do profissional segue mesmo padrão checkout: copia e cola visível, botão QR Code abre QR grande, Fechar QR Code oculta, recebedor titular real mascarado antes e na tela Pix. Sem QR aberto de uma vez.
 Prova: vídeo IA gerando Pix, abrindo e fechando QR sem perder conversa.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 030 — Topo chat IA foto dupla profissional e Very
+Topo chat IA: foto do profissional/comércio maior com fotinha da Very sobreposta em dupla, nome do profissional em destaque e subtítulo Assistente Very dele, IA. Lista Chat mesmo padrão foto dupla e subtítulo, sem trocar identidade principal.
+Prova: prints topo conversa e lista Chat com foto dupla legível.
+Resultado Antigravity: aguardando.
