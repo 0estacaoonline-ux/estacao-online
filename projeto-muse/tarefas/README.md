@@ -393,3 +393,8 @@ Resultado Antigravity: aguardando.
 Input chat pedido reutiliza componente chat original: campo Mensagem, ícone clipes dentro que abre foto e vídeo, nada de foto/vídeo/microfone soltos dentro do input. Botão circular ao lado: vazio mostra áudio, segurar grava e enviar áudio; digitou primeira letra vira enviar mensagem; apagou volta áudio. Placeholder uma linha sem quebrar.
 Prova: vídeo input vazio áudio, digitando virando enviar, clipes abrindo foto/vídeo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 045 — Prioridade piscada chat IA restaurante
+Reforço tarefa 041 ainda ocorrendo: entrar chat IA Restaurante do Chefe pisca e demora carregar conteúdo, visual alinhado mas não parece nativo. Pré-carregar conversa e histórico ao listar Chat, abrir tela nativa instantânea com conteúdo já renderizado, sem tela vazia, sem buscar sessão do perfil, sem piscada. Medir e provar tempo de abertura igual chat normal.
+Prova: vídeo abrindo chat normal e IA do restaurante alternando sem piscada nem espera.
+Resultado Antigravity: aguardando.
