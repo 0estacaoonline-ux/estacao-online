@@ -208,3 +208,9 @@ Resultado Antigravity: aguardando.
 No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
 Prova: prints Pix fechado, QR aberto e fechado de novo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 010 — Não duplicar produto e taxa fiel no carrinho
+Adicionar produto já no carrinho não duplica quantidade ao voltar e tocar Adicionar de novo. Quantidade muda só nos botões mais e menos. Reabrir produto mostra quantidade atual e salvar mantém, sem somar escondido.
+Carrinho Montar pacote mostra taxa real configurada e total batendo com checkout. Nunca taxa padrão R$ 5,00 inventada: se bairro taxa zero/grátis, carrinho mostra grátis e total igual checkout; se taxa configurada, mesmo valor nas duas telas. Recalcular ao trocar endereço/bairro.
+Prova: vídeo adicionando, voltando, adicionando de novo sem duplicar, mais/menos mudando, carrinho e checkout com mesma taxa e total.
+Resultado Antigravity: aguardando.
