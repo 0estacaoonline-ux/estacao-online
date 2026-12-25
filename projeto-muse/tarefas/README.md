@@ -259,3 +259,8 @@ Resultado Antigravity: aguardando.
 Corrigir checkout: Pagamento enviado para mostra titular real da conta Mercado Pago conectada, exemplo Geovana, com documento mascarado, nunca nome do restaurante/empresa cadastrada no perfil. Consultar titular via API oficial da conta conectada e coletor do pagamento, guardar cache por estabelecimento e atualizar ao trocar gateway. Antes de gerar na revisão e repetir na tela Pix. Se API falhar, avisar recebedor confirmado no banco antes de pagar, sem mostrar nome errado.
 Prova: print checkout mostrando titular real diferente do restaurante e conferência no banco.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 020 — Remover mock cliente/restaurante da produção
+Remover pílula Restaurante e alternância mock de visão cliente/restaurante da produção. Cliente vê só visão cliente, restaurante vê só visão restaurante conforme conta e papel real, sem trocar lado na mesma conta. Manter mock só em build de teste interno se existir, nunca visível em produção.
+Prova: prints pedido como cliente sem pílula Restaurante e como restaurante na visão dele.
+Resultado Antigravity: aguardando.
