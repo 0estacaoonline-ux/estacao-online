@@ -366,3 +366,9 @@ Resultado Antigravity: aguardando.
 Padronizar Descoberta: ao entrar em Tudo, Delivery, Reservas ou Serviços sem endereço preciso salvo, abrir modal grande de mapa para confirmar pin/localização exata ou digitar endereço, com precisão total, não só cidade por permissão genérica. Depois de confirmar libera lista filtrada por coordenada: delivery só perímetro que entrega, serviço só profissional que atende naquele ponto/bairro, reserva ordenada por distância real. Endereço preciso salvo pode trocar a qualquer momento, trocar refiltra na hora. Nunca mostrar Nada por aqui quando falta endereço, mostrar modal.
 Prova: vídeo entrando Delivery sem endereço caindo no modal mapa, confirmando pin e listando só quem entrega/atende ali.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 040 — Regra idêntico input chat IA e nome metade
+Chat IA usa exatamente mesmo componente de input do chat original: fundo verde, placeholder Mensagem, anexar, câmera e microfone/enviar nas mesmas posições, nunca input branco diferente. Reutilizar componente, não recriar parecido.
+Nome no topo de qualquer chat ocupa no máximo metade da largura, corta com reticências, deixando espaço livre para menus futuros sem estourar ligar/vídeo/menu.
+Prova: prints lado a lado chat IA e original com input idêntico e nome longo cortado na metade.
+Resultado Antigravity: aguardando.
