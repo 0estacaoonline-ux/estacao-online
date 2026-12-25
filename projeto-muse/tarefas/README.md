@@ -308,3 +308,8 @@ Modal Maps aberto inteiro: sem X, só voltar recolhendo para 30%. Recolhido: vol
 Mensagem no perfil profissional/comércio abre chat padrão igual Chat/Mensagens: cabeçalho verde, fundo e input no mesmo padrão, nada de chat branco diferente. Topo explícito Assistente Very deste perfil, assistente virtual de IA. Enviar mensagem cria conversa na hora em Chat com nome, foto e histórico, seja IA ou P2P liberado por agendamento.
 Prova: vídeo modal mapa aberto/recolhido/fechado e mensagem no perfil caindo em Chat padrão verde com conversa criada.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 029 — Pix gerado pela IA com botão QR Code
+Pix gerado no chat IA do profissional segue mesmo padrão checkout: copia e cola visível, botão QR Code abre QR grande, Fechar QR Code oculta, recebedor titular real mascarado antes e na tela Pix. Sem QR aberto de uma vez.
+Prova: vídeo IA gerando Pix, abrindo e fechando QR sem perder conversa.
+Resultado Antigravity: aguardando.
