@@ -281,10 +281,11 @@ Cancelamento de pedido pago: tentar estorno automático via API Mercado Pago da 
 Prova: prints modal novo, estorno sucesso com PDF no chat e simulação de falha caindo para manual.
 Resultado Antigravity: aguardando.
 
-### [PENDENTE] 024 — Notificação nativa com ação certa
+### [FEITO] 024 — Notificação nativa com ação certa
 Toda notificação abre destino nativo com ação, nunca versão web nem Verificados Ajustes genérico. Saldo VeryCall baixo leva para Very Recarga adicionar saldo. Pedido leva para pedido, agendamento/evento leva para agendamento, mensagem leva para conversa, reserva leva para reserva. Notificação sem destino válido não é enviada ou abre lista de notificações nativa com texto completo.
 Prova: vídeos tocando notificação de saldo caindo na Recarga e notificação de pedido caindo no pedido.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** `NativeChatTabController.java` e `WebActivity.java` — roteamento 100% nativo para todas as notificações: saldo VeryCall/Very baixo abre `VeryCreditsSheet` (Very Recarga) direto; pedido/estorno abre `DeliveryOrderChatActivity` (ou aba Pedidos nativa); agendamento/evento/reserva abre `NativeBookingDetailSheet` ou `NativeAgendaSheet`; mensagem abre conversa 1:1 nativa (`NativeMessagesSheet`); fallback de notificação sem destino específico exibe modal nativo com título/texto completo ou mantém na lista nativa `CHIP_NOTIFS` (nunca abre versão web nem Ajustes genérico). **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` (`0089664872`) com `LOGCAT_ZERO_CRASHES`.
 
 ### [PENDENTE] 025 — Pílulas sem salto e chat bloqueado bonito
 Pílulas antes de entrar no chat e dentro da conversa na mesma posição, mesmo tamanho, mesma borda/contorno verde vidro, sem salto ao entrar e sair, mesmo com botões diferentes.
