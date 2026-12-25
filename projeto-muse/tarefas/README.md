@@ -356,3 +356,8 @@ Resultado Antigravity: aguardando.
 Deslogar e logar em outra conta limpa cache de sessão, papel, pedidos e telas da conta anterior. Comércio logado abre pedido como restaurante com Aceitar/recusar e ações do restaurante, nunca visão cliente. Cliente abre como cliente. Servidor valida papel por conta atual em toda ação, app nunca reaproveita estado da sessão anterior.
 Prova: vídeo deslogando cliente, logando comércio e abrindo mesmo pedido com Aceitar, depois voltando cliente.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 038 — Sincronização total pedido entre celulares
+Pedido realizado no cliente chega na hora no comércio em outro celular: notificação nativa com som, selo número 1 em Chat/Atividade, pedido visível ao abrir Atividade sem atualizar manual, topo com foto e nome privacidade do cliente, ações Aceitar/recusar do restaurante. Mudanças de estado sincronizam nos dois lados em tempo real, cancelar/aceitar/sair entrega/concluir refletem sem reabrir app.
+Prova: vídeo dois celulares lado a lado pedido, notificação com som, selo 1, aceite refletindo no cliente.
+Resultado Antigravity: aguardando.
