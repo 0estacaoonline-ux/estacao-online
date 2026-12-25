@@ -18,3 +18,9 @@ Sinal abre preenchido com valor salvo ou, se nunca salvou, com mínimo atual das
 Mesma correção em todo campo de dinheiro: produto, entrega, complemento e cupom.
 Prova: vídeo salvando 15, 50 e 1000, fechando e reabrindo mostrando mesmo valor.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 002 — Leitura visual completa do perfil do profissional
+Faça leitura visual e estrutural completa, sem alterar código nesta tarefa. Analise perfil do profissional/comércio na visão do dono: capa, foto, nome, selo, alerta para aparecer no feed, Editar perfil, Adicionar, menu Ajustes e todas as páginas de ajuste, Editar perfil e todas as entradas dele, abas Hospedagem, Produtos, Eventos, Feed e Galeria, Agendamentos, Horários, produto e complementos, pagamentos, entrega/raio, empresas e CNPJ, categoria, endereço e tipo de conta.
+Para cada tela reporte: nome da tela, arquivo que desenha, elementos visíveis na ordem, tamanhos e espaçamentos aproximados, cores usadas, o que está poluído, duplicado, espremido em card/container, fora do padrão aprovado ou com texto de bastidor. Liste também funções que existem mas estão escondidas e opções duplicadas entre telas.
+Carimbe a resposta completa nesta tarefa ao terminar, mudando para FEITO, para Muse ler, entender como está hoje e simular o novo visual padrão para Mauro aprovar. Não redesenhe nem implemente nesta tarefa.
+Resultado Antigravity: aguardando.
