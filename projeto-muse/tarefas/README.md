@@ -410,3 +410,8 @@ Resultado Antigravity: aguardando.
 Remover scroll automático ao clicar Atividade e marcar filtro. Atividade agora é segunda opção e já aparece, filtro troca conteúdo mantendo posição, sem rolar sozinho para o meio.
 Prova: vídeo clicando Atividade e trocando filtros sem scroll automático.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 048 — Página produto rola com teclado observação
+Página produto delivery rola inteira incluindo foto ao abrir teclado, input observação sobe acima do teclado visível para escrever, botão Pedir delivery acessível ao fechar teclado. Nunca travar foto nem esconder input atrás do teclado.
+Prova: vídeo tocando observação, página rolando e input visível acima do teclado digitando.
+Resultado Antigravity: aguardando.
