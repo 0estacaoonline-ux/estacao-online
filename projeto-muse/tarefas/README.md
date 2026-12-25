@@ -175,63 +175,36 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
   - Android: `.\gradlew.bat --no-daemon assembleDebug` → `BUILD SUCCESSFUL`, APK atualizado em `verificados-debug.apk` e instalado no `moto_g05` (`0089664872`) com zero crashes.
   - **Observação transparente:** código, backend VPS, build e instalação validados; gravação dos vídeos interativos fica pendente apenas de captura em tela no dispositivo.
 
----
-
-### [FEITO] 004 — Seletor de horário com relógio
+### [PENDENTE] 004 — Seletor de horário com relógio
 Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
 Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:**
-  - `android-browser/app/src/main/java/app/verificados/delivery/DeliverySchedulesFlowSheet.java` — criado `openClockPicker(ctx, dark, currentHm, onPicked)` abrindo o seletor visual `TimePickerDialog` (24h, formatação `HH:MM`, cancelar mantém o valor anterior). Substituídos tanto `makeTimeBox(...)` (turnos de Delivery: campos somente leitura `focusable=false` que abrem o relógio ao tocar) quanto o botão de adicionar horário personalizado em Horários de reserva (`"Escolher horário no relógio"`, removendo totalmente a digitação livre). `NativeAccommodationOwner.java` já utilizava `TimePickerDialog` 24h.
-- **Prova:** `assembleDebug` OK e instalado no `moto_g05` (`0089664872`) com zero crashes. (Captura de vídeo interativo no aparelho pendente apenas de gravação manual.)
-
----
-
-### [FEITO] 005 — Cidade e bairro com sugestão por API e acervo no banco
+### [PENDENTE] 005 — Cidade e bairro com sugestão por API e acervo no banco
 Entrega passo 1: campo Cidade de entrega com sugestão ao digitar via API de lugares, mostrando cidade e UF embaixo para escolher, nunca texto livre solto. Cidade escolhida fica atrelada com identificador e coordenada.
 Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua e nunca bairro de outra cidade. Digitar Estufa em Ubatuba sugere bairros de Ubatuba; escolher bairro abre taxa, tempo e perímetro.
 Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
 Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos criados/alterados:**
-  - `api/lugares_acervo.php` (criado e implantado na VPS `/www/wwwroot/verificados.app/api/lugares_acervo.php`, validado com `php -l`) + tabela MySQL `acervo_lugares` criada na VPS (`UNIQUE KEY uq_lugar (tipo, nome_norm, uf, cidade_norm)`).
-    - `GET ?action=cidades&q=...`: consulta primeiro o acervo próprio no banco; quando `< 5` resultados, busca cidades brasileiras na API externa (Photon com TLS verificado) e grava no acervo.
-    - `GET ?action=bairros&cidade=...&uf=...&q=...`: consulta primeiro o acervo para aquela cidade+UF; quando `< 5` resultados, busca exclusivamente bairros/distritos (`suburb`/`neighbourhood`/`quarter`/`district`, filtrando fora `highway`/`street`/`house` e qualquer cidade/UF divergente) e grava no acervo.
-    - `POST ?action=registrar`: incrementa `hits` e persiste `place_id`, `lat`, `lng` do item escolhido.
-  - `android-browser/app/src/main/java/app/verificados/delivery/DeliveryFeeConfigSheet.java` — Passo 1 (`Cidade de entrega`) exige escolha de sugestão `"Cidade - UF"` da lista (bloqueia texto livre solto) e registra no acervo; Passo 2 (`Bairros`) busca sugestões de `/lugares_acervo.php?action=bairros` filtradas exclusivamente pela cidade escolhida e abre Passo 3 já com coordenadas do bairro.
-- **Prova:**
-  - Teste live na VPS: `GET https://api.verificados.app/lugares_acervo.php?action=cidades&q=Taubate` → retornou `{"sucesso":true,"fonte":"api","itens":[{"nome":"Taubaté","uf":"SP","label":"Taubaté - SP","place_id":"osm_298039","lat":-23.031448,"lng":-45.5612792}]}` e gravou na tabela `acervo_lugares` para próximas buscas virem de `"fonte":"acervo"`.
-  - Build Android OK e instalado no `moto_g05`.
-
----
-
-### [FEITO] 006 — Delivery consistente e adicionais opcionais de verdade
+### [PENDENTE] 006 — Delivery consistente e adicionais opcionais de verdade
 Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perímetro ativo e taxa R$ 0,00, endereço do cliente dentro dele, produto lista no delivery, mas checkout diz que estabelecimento não entrega neste bairro. Fonte única: listagem, produto e checkout usam mesma regra de coordenada dentro/fora do perímetro e mesma configuração salva. Se endereço dentro, checkout libera com taxa real; se fora, não lista para aquele endereço ou avisa antes do checkout, nunca só ao finalizar. Revalidar ao trocar endereço.
 Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
 Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Causas raiz encontradas e corrigidas:**
-  1. **Checkout bloqueando endereço dentro do perímetro:** em `DeliveryOrderChatActivity.java` (linha 2343), o checkout chamava a sobrecarga antiga de 3 argumentos `calculateFeeForNeighborhood(empresaId, bairro, fallback)` que passava `lat=0.0, lng=0.0`, fazendo o geofence estrito retornar `blocked = true` mesmo com o cliente dentro do perímetro! Corrigido para passar `order.deliveryAddress.lat, order.deliveryAddress.lng`, unificando listagem, produto e checkout na mesma validação por coordenadas.
-  2. **Adicionais opcionais exigindo mínimo:** em `NativeProductPage.java` (linha 807), o código fazia `int minReq = g.required ? Math.max(1, g.minQty) : g.minQty;` — bloqueando cliente mesmo quando `required == false`. Corrigido para `g.required ? Math.max(1, g.minQty) : 0`. Em `DeliveryMerchantStore.ComplementGroup`, forçado `minQty = required ? Math.max(1, minQty) : 0` e corrigido `ruleSummary()` para nunca exibir `"Opcional • Escolha 1"` ou `"Opcional • Mín 1"` (exibe `"Opcional • Até N"` quando opcional e `"Obrigatório • Escolha 1"` / `"Obrigatório • Mín X, máx Y"` quando obrigatório). Em `DeliveryComplementsSheet.java`, desligar `Seleção obrigatória` zera e bloqueia `etMin` em `0`.
-- **Arquivos alterados:** `DeliveryOrderChatActivity.java`, `NativeProductPage.java`, `DeliveryMerchantStore.java`, `DeliveryComplementsSheet.java`.
-- **Prova:** `assembleDebug` OK e instalado no `moto_g05` com zero crashes.
-
----
-
-### [FEITO] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
+### [PENDENTE] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
 Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensagem/vídeo e ajustes/menu numa pílula única de vidro igual Mensagens por fora, mesmo tamanho e espaçamento em tela pequena, média e grande, sem espremer nem sobrepor.
 Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:**
-  - `android-browser/app/src/main/java/app/verificados/feed/NativeProfileController.java`:
-    - Banida a pílula grande `@usuario` do topo sobre a capa tanto no perfil do dono (`ownFloatSlugPill.setVisibility(View.GONE)`) quanto no perfil público (`tvTopSlug.setVisibility(View.GONE)`).
-    - Adicionado `tvProfileUsername` (`12.5sp`, `textSecondary`, `singleLine` + `ellipsize=END`) logo abaixo do nome principal (`nameRow`), estilo Instagram, clicável para compartilhar no perfil do dono.
-    - Botões do topo direito unidos numa **pílula única de vidro** (`40dp` altura, borda hairline translúcida, ícones `36dp` internos sem fundo individual) tanto no perfil do dono (`ownFlRight`: IA + Mensagens + Ajustes) quanto no perfil público (`topRightBox`: Favoritar + Sino + Compartilhar + Mais).
-  - `android-browser/app/src/main/java/app/verificados/feed/ProfileChatActivity.java`:
-    - Ações do topo direito dentro do chat envolvidas na mesma pílula única de vidro (`40dp`, mesmo estilo do perfil), preservando o truncamento limpo para nomes longos.
-- **Prova:** `assembleDebug` OK e instalado no `moto_g05` com zero crashes.
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
+Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
+Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 009 — QR Code do Pix sob demanda
+No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
+Prova: prints Pix fechado, QR aberto e fechado de novo.
+Resultado Antigravity: aguardando.
