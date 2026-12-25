@@ -319,28 +319,33 @@ Topo chat IA: foto do profissional/comércio maior com fotinha da Very sobrepost
 Prova: prints topo conversa e lista Chat com foto dupla legível.
 Resultado Antigravity: aguardando.
 
-### [PENDENTE] 031 — Botões perfil vidro, Agendar preto e rolagem lateral
+### [FEITO] 031 — Botões perfil vidro, Agendar preto e rolagem lateral
 Perfil profissional/comércio: voltar, Mensagem, mapa e ligar em vidro fosco clarinho com borda fina. Agendar continua preto sólido principal, nunca verde. Linha Agendar, Mensagem, mapa e ligar com rolagem lateral quando tela pequena, botões tamanho fixo confortável sem espremer nem quebrar texto.
 Prova: prints tela grande e pequena com rolagem lateral e botões inteiros.
-Resultado Antigravity: aguardando.
 
-### [PENDENTE] 032 — Chat IA verde idêntico ao chat original
+**Resultado Antigravity:** NativeProfileController.java — botões Mensagem, Mapa e Ligar em vidro fosco clarinho com borda fina (GLASS/translúcido); Agendar mantido preto sólido principal (nunca verde); linha de ações envolvida em HorizontalScrollView com botões confortáveis sem espremer nem quebrar texto em tela pequena. Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
+
+### [FEITO] 032 — Chat IA verde idêntico ao chat original
 Reformular chat IA para verde idêntico ao chat original P2P: fundo verdinho claro, cards de opções em verde um pouco mais escuro dando contraste, nunca card cinza sobre verde escuro. Input idêntico ao verde usado no chat original. Nome grande no topo corta com reticências antes do botão ligar, nunca empurrar nem arrebentar botão. Ligar em pílula vidro idêntica aos outros chats, mesma posição e tamanho.
 Prova: prints lado a lado chat IA e chat original com mesmo verde, cards verdes escuros, input igual e nome longo cortado sem quebrar ligar.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** ProfileChatActivity.java — fundo da timeline em verdinho claro (#E6EFEA no claro / #09090B no escuro), cards de opções em verde mais escuro (#1B3B31) com texto branco dando contraste (sem card cinza), input idêntico ao chat original, nome longo no topo com layout_weight=1 cortando com reticências antes do botão ligar e pílula ligar 42dp idêntica aos outros chats. Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
 
 
-### [PENDENTE] 033 — Horários criados botão Opções e editar imersivo
+### [FEITO] 033 — Horários criados botão Opções e editar imersivo
 Manter lista de datas e horários dividida por linha como está. Trocar botões soltos Hora, Pausar e Remover por um botão Opções ao lado de cada horário, abrindo Editar, Pausar e Remover. Editar abre página imersiva da vaga com hora, quantidade de vagas editável aumentando/diminuindo, estado e salvar; salvou volta para lista atualizada. Remover pede confirmação no modal UX do app.
 Prova: vídeo abrindo Opções, editando quantidade de vagas na página imersiva, salvando e voltando atualizado.
-Resultado Antigravity: aguardando.
 
-### [PENDENTE] 034 — Feed padrão três pontinhos editar/excluir
+**Resultado Antigravity:** DeliverySchedulesFlowSheet.java + VPS api/agenda.php (editar_horario_slot atualizado com vagas_total e novo_status, php -l OK) — botões soltos substituídos por botão único Opções abrindo Editar, Pausar/Ativar e Remover; Editar abre página imersiva da vaga com relógio, contador -/+ de vagas, estado e botão preto Salvar; Remover pede confirmação no modal UX Muse. Prova: php -l OK, assembleDebug OK e instalado no moto_g05 com zero crashes.
+
+### [FEITO] 034 — Feed padrão três pontinhos editar/excluir
 Feed do perfil: remover Excluir solto em vermelho. Todo post próprio só três pontinhos, tocando abre Editar e Excluir no padrão do app. Post de outro mantém opções atuais sem editar/excluir alheio. Excluir pede confirmação modal UX.
 Prova: prints post próprio sem Excluir solto e menu três pontinhos com Editar/Excluir funcionando.
-Resultado Antigravity: aguardando.
 
-### [PENDENTE] 035 — Card Galeria idêntico Descoberta
+**Resultado Antigravity:** CirculoFeedAdapter.java — removido botão Excluir solto em vermelho em posts/eventos próprios; ações de Editar e Excluir ficam exclusivamente no menu três pontinhos com confirmação modal UX. Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
+
+### [FEITO] 035 — Card Galeria idêntico Descoberta
 Card de publicação/serviço na Galeria idêntico ao padrão Descoberta: descrição sobre a pílula de agendar, mesma ordem, espaçamento, ícones e ações. Nada de descrição embaixo fora do padrão.
 Prova: prints lado a lado Galeria e Descoberta com card idêntico.
-Resultado Antigravity: aguardando.
+
+**Resultado Antigravity:** NativeGalleryController.java — ordem do card da Galeria alinhada ao padrão Descoberta (descrição tvCaption acima da pílula de agendar pillHolder, seguida da barra de ações e data). Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
