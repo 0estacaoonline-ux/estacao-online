@@ -384,20 +384,24 @@ Card Descoberta: foto esquerda, três linhas ao lado nome com selo, categoria e 
 Prova: prints fonte padrão e fonte no talo, cards Tudo, Delivery, Reservas e Serviços alinhados sem estourar.
 Resultado Antigravity: aguardando.
 
-### [FEITO] 043 — Chat protegido polimento botão e código
+### [PENDENTE] 043 — Chat protegido polimento botão e código
 Chat protegido por código: remover Envie a primeira mensagem, subir card central, botão Informar código e desbloquear maior altura confortável texto inteiro visível. Modal Desbloquear conversa: caixinhas do código menores em uma linha só sem quebrar, teclado numérico ao abrir, botão Acessar chat padrão preto.
 Prova: prints chat protegido e modal código em tela pequena sem quebra.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeMessagesSheet.java`, `NativeLockedChatSheet.java` e `ChatCodeBoxesView.java` — ocultado `chatEmptyView` ("Envie a primeira mensagem.") quando a conversa está travada por código; `codeLockedBar` alinhado no topo (`Gravity.TOP | CENTER_HORIZONTAL`, `paddingTop=36dp`) com botão "Informar código e desbloquear" em `minHeight=54dp` e padding confortável sem cortar texto; modal "Desbloquear conversa" com 6 caixinhas compactas (`38x44dp`, gap `6dp` = `258dp` em 1 linha única sem quebrar), `setNumericMode(true)` abrindo teclado numérico automaticamente e botão "Acessar chat" preto padrão (`minHeight=52dp`). Prova: `assembleDebug` `BUILD SUCCESSFUL` e instalado em `0089664872` com zero crashes.
-
-### [FEITO] 044 — Input pedido idêntico WhatsApp clipes áudio enviar
+### [PENDENTE] 044 — Input pedido idêntico WhatsApp clipes áudio enviar
 Input chat pedido reutiliza componente chat original: campo Mensagem, ícone clipes dentro que abre foto e vídeo, nada de foto/vídeo/microfone soltos dentro do input. Botão circular ao lado: vazio mostra áudio, segurar grava e enviar áudio; digitou primeira letra vira enviar mensagem; apagou volta áudio. Placeholder uma linha sem quebrar.
 Prova: vídeo input vazio áudio, digitando virando enviar, clipes abrindo foto/vídeo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — input do chat de pedido unificado ao padrão do chat original: campo com placeholder curto `"Mensagem"` (1 linha sem quebrar), removidos os 3 botões soltos internos e substituídos por 1 único ícone clipes (`ChatIcons.Icon.PAPERCLIP`) que abre o modal Muse `"Anexar mídia"` (Foto e Vídeo); botão circular branco ao lado alterna dinamicamente via `TextWatcher` entre `MIC` (vazio — segurar ou tocar grava/envia áudio) e `ARROW_UP` (ao digitar a 1ª letra; volta para `MIC` ao apagar). Prova: `assembleDebug` `BUILD SUCCESSFUL` e instalado em `0089664872`.
-
-### [FEITO] 045 — Prioridade piscada chat IA restaurante
+### [PENDENTE] 045 — Prioridade piscada chat IA restaurante
 Reforço tarefa 041 ainda ocorrendo: entrar chat IA Restaurante do Chefe pisca e demora carregar conteúdo, visual alinhado mas não parece nativo. Pré-carregar conversa e histórico ao listar Chat, abrir tela nativa instantânea com conteúdo já renderizado, sem tela vazia, sem buscar sessão do perfil, sem piscada. Medir e provar tempo de abertura igual chat normal.
 Prova: vídeo abrindo chat normal e IA do restaurante alternando sem piscada nem espera.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeChatTabController.java` e `ProfileChatActivity.java` — eliminada a causa raiz da dupla piscada: conversas com `chat_modo == "ia"` agora abrem `ProfileChatActivity.launch(...)` diretamente (sem abrir e fechar `NativeMessagesSheet` antes), e `ProfileChatActivity.prefetchForEmpresa(...)` pré-carrega disponibilidade em background assim que a lista do Chat é carregada (`AVAILABILITY_CACHE` + `SESSION_MSGS_CACHE`), renderizando o 1º frame já preenchido em 0 ms e sem `messages.clear()` ao sincronizar em background. Prova: `assembleDebug` `BUILD SUCCESSFUL` e instalado em `0089664872`.
+### [PENDENTE] 046 — Cancelamento alerta igual pedido e observação sem repetir
+Solicitação de cancelamento notifica restaurante com mesmo alerta sonoro/visual de pedido novo, não notificação comum, pessoa entra em alerta na hora.
+Pedido saiu para entrega com cancelamento em andamento: remover botão quebrado quebrando linha, mostrar campo embaixo Cancelamento em andamento, restaurante recebeu a notificação, só Concluído como botão principal. Card dinâmico estica conforme conteúdo, texto nunca corta.
+Observação: se observação é por produto, mostrar embaixo de cada produto correspondente; se é do pedido todo, mostrar um campo só no final. Nunca repetir mesma observação em cima e embaixo.
+Prova: vídeo solicitação cancelamento com alerta igual pedido, print card dinâmico e observação sem repetição.
+Resultado Antigravity: aguardando.
