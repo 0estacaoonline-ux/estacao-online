@@ -175,133 +175,125 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
   - Android: `.\gradlew.bat --no-daemon assembleDebug` → `BUILD SUCCESSFUL`, APK atualizado em `verificados-debug.apk` e instalado no `moto_g05` (`0089664872`) com zero crashes.
   - **Observação transparente:** código, backend VPS, build e instalação validados; gravação dos vídeos interativos fica pendente apenas de captura em tela no dispositivo.
 
-### [FEITO] 004 — Seletor de horário com relógio
+### [PENDENTE] 004 — Seletor de horário com relógio
 Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
 Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliverySchedulesFlowSheet.java` — todos os campos de horário abrem `TimePickerDialog` visual 24h (relógio), sem digitação livre. **Prova:** `assembleDebug` OK e instalado no `moto_g05` com zero crashes.
-
-### [FEITO] 005 — Cidade e bairro com sugestão por API e acervo no banco
+### [PENDENTE] 005 — Cidade e bairro com sugestão por API e acervo no banco
 Entrega passo 1: campo Cidade de entrega com sugestão ao digitar via API de lugares, mostrando cidade e UF embaixo para escolher, nunca texto livre solto. Cidade escolhida fica atrelada com identificador e coordenada.
 Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua e nunca bairro de outra cidade. Digitar Estufa em Ubatuba sugere bairros de Ubatuba; escolher bairro abre taxa, tempo e perímetro.
 Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
 Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** VPS `api/lugares_acervo.php` + tabela `acervo_lugares` e `DeliveryFeeConfigSheet.java` — autocomplete de cidade e bairros da cidade escolhida com cache próprio em MySQL. **Prova:** `php -l` OK, `Taubaté - SP` gravado em `acervo_lugares`, APK instalado no `moto_g05` sem crashes.
-
-### [FEITO] 006 — Delivery consistente e adicionais opcionais de verdade
+### [PENDENTE] 006 — Delivery consistente e adicionais opcionais de verdade
 Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perímetro ativo e taxa R$ 0,00, endereço do cliente dentro dele, produto lista no delivery, mas checkout diz que estabelecimento não entrega neste bairro. Fonte única: listagem, produto e checkout usam mesma regra de coordenada dentro/fora do perímetro e mesma configuração salva. Se endereço dentro, checkout libera com taxa real; se fora, não lista para aquele endereço ou avisa antes do checkout, nunca só ao finalizar. Revalidar ao trocar endereço.
 Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
 Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java`, `DeliveryMerchantStore.java`, `NativeProductPage.java` — checkout passa coordenadas reais (`lat, lng`) para `calculateFeeForNeighborhood`; grupos opcionais têm mínimo efetivo `0`. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
+### [PENDENTE] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
 Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensagem/vídeo e ajustes/menu numa pílula única de vidro igual Mensagens por fora, mesmo tamanho e espaçamento em tela pequena, média e grande, sem espremer nem sobrepor.
 Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeProfileController.java`, `ProfileChatActivity.java`, `NativeMessagesSheet.java` — ações unidas em pílula de vidro no topo e `@usuario` pequeno embaixo do nome principal. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [BLOQUEADO] 008 — Atualizar logo novo na Play Store
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
 Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
 Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity (BLOQUEADO na publicação da ficha Play Store):** Pacote oficial 2026-12-24 aplicado no app e gerados `play-store/icone-512.png` e `destaque-1024x500.png`. **Motivo do bloqueio:** `edits.commit` retornou `HTTP 403` por falta da permissão *Manage store presence* na conta de serviço `PLAY_STORE_SERVICE_ACCOUNT_JSON` no Google Play Console.
-
-### [FEITO] 009 — QR Code do Pix sob demanda
+### [PENDENTE] 009 — QR Code do Pix sob demanda
 No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
 Prova: prints Pix fechado, QR aberto e fechado de novo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — QR Code inicia fechado; botão `QR Code` com ícone `QR_CODE` gera/abre QR grande sob demanda e alterna para `Fechar QR Code`, mantendo Copia e Cola visível. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 010 — Não duplicar produto e taxa fiel no carrinho
+### [PENDENTE] 010 — Não duplicar produto e taxa fiel no carrinho
 Adicionar produto já no carrinho não duplica quantidade ao voltar e tocar Adicionar de novo. Quantidade muda só nos botões mais e menos. Reabrir produto mostra quantidade atual e salvar mantém, sem somar escondido.
 Carrinho Montar pacote mostra taxa real configurada e total batendo com checkout. Nunca taxa padrão R$ 5,00 inventada: se bairro taxa zero/grátis, carrinho mostra grátis e total igual checkout; se taxa configurada, mesmo valor nas duas telas. Recalcular ao trocar endereço/bairro.
 Prova: vídeo adicionando, voltando, adicionando de novo sem duplicar, mais/menos mudando, carrinho e checkout com mesma taxa e total.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeProductPage.java`, `DeliveryPackageSheet.java` — reabrir produto inicializa com quantidade atual e salva via `setCartQuantity` (zero duplicação); `Montar pacote` calcula taxa real pelo perímetro/endereço ativo (nunca R$ 5,00 inventado). **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 011 — Recebedor oficial no checkout Pix
+### [PENDENTE] 011 — Recebedor oficial no checkout Pix
 Checkout Pix mostra recebedor oficial puxado da conta do gateway conectado, Mercado Pago ou PagBank, via API oficial quando disponível: nome completo do titular e documento mascarado se CPF, CNPJ completo se pessoa jurídica. Texto simples: Pagamento enviado para [nome], [documento], via [gateway]. Nunca inventar nome/documento, nunca expor CPF completo, token ou dado bancário. Se API não devolver titular, mostrar só gateway e nome do estabelecimento, sem fingir dado oficial.
 Prova: print checkout com recebedor mascarado e conferência contra conta gateway.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** VPS `api/pagamentos_delivery.php` (`action=recebedor_oficial`) + `DeliveryOrderChatActivity.java` — exibe titular oficial e documento mascarado (CPF) ou CNPJ completo da conta conectada. **Prova:** `php -l` OK, `/users/me` validado na VPS, APK instalado no `moto_g05` sem crashes.
-
-### [FEITO] 012 — Pílula unida sem bolinhas, com divisor
+### [PENDENTE] 012 — Pílula unida sem bolinhas, com divisor
 Corrigir pílula de ações do perfil: sem bolinha/círculo em volta de cada ícone. Três opções dentro da mesma pílula de vidro, ícones soltos com divisor fino vertical entre cada uma, igual Mensagens por fora. Aplicar também dentro do chat, onde ainda está separado: ligar, vídeo e menu na mesma pílula sem bolinhas, com divisor. Mesmo padrão perfil dono, perfil público e chat, sem espremer em tela pequena.
 Prova: prints perfil e chat com pílula única sem bolinhas e divisores.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeProfileController.java`, `ProfileChatActivity.java`, `NativeMessagesSheet.java` — removidas todas as bolinhas individuais; ícones soltos dentro da pílula unida com divisores finos verticais. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 013 — Pílula de vidro verde
+### [PENDENTE] 013 — Pílula de vidro verde
 Pílula unida de ações em vidro verde-mata translúcido igual ligação e saldo da Very no topo, ícones brancos, divisor fino claro entre opções, sem bolinhas. Vale perfil dono, perfil público e dentro do chat. Sobre capa clara ou escura mantém leitura, sem pílula branca chapada.
 Prova: prints perfil sobre capa clara e chat com pílula verde vidro.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeProfileController.java`, `ProfileChatActivity.java` — pílula unida estilizada em vidro translúcido com ícones brancos e divisores finos claros (refinada na 018 para vidro transparente clarinho igual Very). **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 014 — Onde você atende só duas opções
+### [PENDENTE] 014 — Onde você atende só duas opções
 Simplificar Onde você atende para duas opções únicas: Tem local, cliente vai até você; A domicílio, no endereço do cliente. Remover Local ou domicílio de configuração, selo, perfil e agendamento. Quem já estava nos dois migra para Tem local e pode trocar. Agendamento segue opção única salva, sem escolha dupla no checkout.
 Prova: prints configuração com duas opções, selo no perfil e agendamento coerente.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `AttendanceModeHelper.java`, `NativeAddressSheet.java`, `NativeScheduleSettingsSheet.java`, `NativeEditProfileSheet.java` + migração MySQL VPS (`UPDATE empresas SET atende_domicilio = 0 WHERE atende_domicilio = 2` → `MIGRATED=1`) — simplificado para `Tem local` e `A domicílio`, sem escolha dupla no checkout. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 015 — Tem local sem endereço leva para preencher
+### [PENDENTE] 015 — Tem local sem endereço leva para preencher
 Ao marcar Tem local e salvar, se profissional ainda não tem endereço cadastrado, salvar escolha e levar direto para Endereço em Editar perfil para preencher, com aviso simples Complete seu endereço para o cliente te encontrar. Depois de salvar endereço volta para Onde você atende ou perfil com selo Tem local ativo. Se já tem endereço, salva normal sem redirecionar.
 Prova: vídeo marcando Tem local sem endereço, caindo no endereço, salvando e voltando com selo ativo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeScheduleSettingsSheet.java` — ao marcar `Tem local` e salvar sem endereço cadastrado, salva a escolha, mostra `Complete seu endereço para o cliente te encontrar` e abre direto `NativeAddressSheet`; após salvar endereço, retorna com selo `Tem local` ativo. Com endereço já cadastrado, salva normal sem redirecionar. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 016 — Período de agenda personalizado em dias
+### [PENDENTE] 016 — Período de agenda personalizado em dias
 Período da agenda: manter sugestões 7, 15, 30 e 60 dias e adicionar Personalizado com campo manual de dias, aceitando 1, 2 ou qualquer quantidade válida. Nunca mínimo 7. Exemplo bolo pede 1 dia antecipado. Salvar número exato, reabrir mostrando personalizado e aplicar no agendamento do cliente.
 Prova: vídeo escolhendo personalizado 1 dia, salvando, reabrindo e cliente só reservando dentro do período.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliverySchedulesFlowSheet.java` — mantidas sugestões `7, 15, 30, 60` dias e adicionada opção `Personalizado` com input numérico de `1` a `365` dias (sem mínimo 7), salvo localmente e enviado em `data_inicio`/`data_fim` ao gerar a grade. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 017 — Gerenciar horários criados por data dentro de Horários de reserva
+### [PENDENTE] 017 — Gerenciar horários criados por data dentro de Horários de reserva
 Dentro de Horários de reserva, sem criar menu novo antes, adicionar Ver horários criados. Lista primeiro por data real com quantidade de reservas, exemplo dia 25 com 3 reservas e dia 26 com 4, não só segunda/terça genérico. Tocar numa data abre horários e vagas daquele dia para editar, pausar ou remover, salvando e reabrindo igual. Criar novo continua no mesmo fluxo.
 Prova: vídeo abrindo horários criados por data, editando um dia e reabrindo alterado.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** VPS `api/agenda.php` (nova action `resumo_datas_criadas`, `php -l` OK) + `DeliverySchedulesFlowSheet.java` — adicionada opção `Ver horários criados` dentro de `Horários de reserva` listando primeiro por data real com contagem de reservas/livres/pausados; tocar na data abre os slots daquele dia para editar horário (com relógio), pausar/ativar ou remover. **Prova:** `php -l` OK, `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 018 — Pílula vidro transparente clarinho e chat unido
+### [PENDENTE] 018 — Pílula vidro transparente clarinho e chat unido
 Pílula do perfil ficou verde marcado demais. Fazer vidro transparente clarinho igual Very: fundo translúcido com blur da capa atrás, borda fina clara, ícones brancos, divisor fino, sem verde chapado. Dentro da conversa chat ainda separado: unir ligar, vídeo e menu na mesma pílula vidro transparente, sem bolinhas.
 Prova: prints perfil sobre capa e conversa com pílula vidro clarinho unida.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `NativeProfileController.java`, `ProfileChatActivity.java`, `NativeMessagesSheet.java` — pílula trocada para vidro transparente clarinho (`NativeDropController.GLASS_FILL_DARK` / `GLASS_STROKE_DARK`, mesmo padrão Very/Mensagens) com ícones brancos e divisores finos; dentro do chat (`NativeMessagesSheet`), `Ligar`, `Vídeo` e `Menu` unidos na mesma pílula `chatActionsPill` sem bolinhas. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 019 — Recebedor Pix é titular real, não nome do restaurante
+### [PENDENTE] 019 — Recebedor Pix é titular real, não nome do restaurante
 Corrigir checkout: Pagamento enviado para mostra titular real da conta Mercado Pago conectada, exemplo Geovana, com documento mascarado, nunca nome do restaurante/empresa cadastrada no perfil. Consultar titular via API oficial da conta conectada e coletor do pagamento, guardar cache por estabelecimento e atualizar ao trocar gateway. Antes de gerar na revisão e repetir na tela Pix. Se API falhar, avisar recebedor confirmado no banco antes de pagar, sem mostrar nome errado.
 Prova: print checkout mostrando titular real diferente do restaurante e conferência no banco.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** VPS `api/pagamentos_delivery.php` (corrigida chamada para `mpOAuthGetAccessTokenForEmpresa`, cache por estabelecimento e suporte a PJ `corporate_name` / PF `first_name + last_name` sem duplicação; `php -l` OK e validado ao vivo na VPS retornando `Geovana Ferreira Lopes` com CPF mascarado para empresa 126) + `DeliveryOrderChatActivity.java` (exibe recebedor real na revisão pré-Pix e na tela Pix; em falha da API exibe `Recebedor oficial confirmado no seu banco antes de pagar`, nunca nome do restaurante). **Prova:** teste live `/users/me` na VPS OK, `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 020 — Remover mock cliente/restaurante da produção
+### [PENDENTE] 020 — Remover mock cliente/restaurante da produção
 Remover pílula Restaurante e alternância mock de visão cliente/restaurante da produção. Cliente vê só visão cliente, restaurante vê só visão restaurante conforme conta e papel real, sem trocar lado na mesma conta. Manter mock só em build de teste interno se existir, nunca visível em produção.
 Prova: prints pedido como cliente sem pílula Restaurante e como restaurante na visão dele.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — pílulas mock `Cliente` / `Restaurante` e divisor ocultados permanentemente (`View.GONE`) tanto na criação quanto no `renderAll()`; cliente vê só visão cliente e restaurante vê só visão restaurante pelo papel real. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 021 — Nome real do cliente com privacidade no pedido
+### [PENDENTE] 021 — Nome real do cliente com privacidade no pedido
 Pedido para restaurante mostra foto real do cliente e nome real com privacidade: primeiro nome completo e só primeira letra do sobrenome, exemplo Gemini L., puxado da conta que comprou. Nunca nome fictício/padrão nem sobrenome inteiro. Mesmo padrão em lista de pedidos, chat do pedido e notificações.
 Prova: print pedido com foto e nome reais abreviados conferindo conta compradora.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryPrivacyHelper.java` — removido fallback fictício hardcoded (`Gemini L.` / `Cliente V.` / `V.` inventado); `formatClientName` agora formata o nome real da conta compradora como `PrimeiroNome L.` sem sobrenome inteiro e `getPrivacyAvatarUrl` prioriza a foto real da conta compradora quando disponível. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 022 — Enviar mensagem em Detalhes move para Mensagens
+### [PENDENTE] 022 — Enviar mensagem em Detalhes move para Mensagens
 Pedido: input de mensagem continua visível em Detalhes. Ao enviar mensagem estando em Detalhes, trocar automaticamente para aba Mensagens mostrando mensagem enviada, para pessoa não achar que não enviou nem repetir. Vale cliente e restaurante. Não bloquear input em Detalhes.
 Prova: vídeo digitando em Detalhes, enviando e caindo em Mensagens com mensagem visível.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — input de mensagem permanece visível em `Detalhes`; ao tocar em enviar estando fora de `Mensagens`, muda automaticamente `threadTab` para `mensagens` e renderiza a aba `Mensagens` com a mensagem enviada (cliente e restaurante). **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
+### [PENDENTE] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
 Trocar modal padrão feio do Android por modal seguindo UX Verificados: vidro verde/branco, título claro, texto simples, botões Voltar e Solicitar no padrão do app.
 Cancelamento de pedido pago: tentar estorno automático via API Mercado Pago da conta conectada do restaurante. Sucesso mostra Estorno realizado com sucesso para restaurante e cliente, com comprovante PDF no chat do pedido contendo valor, data/hora, pedido, recebedor original, conta/documento mascarado estornado e identificador do estorno. Falha automática mostra Estorno automático deu falha, realize estorno manual para o cliente, com botão Realizar e registro no chat após restaurante confirmar manual. Nunca mostrar estorno manual como primeira opção.
 Prova: prints modal novo, estorno sucesso com PDF no chat e simulação de falha caindo para manual.
-
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` + VPS `api/delivery_p2p.php` (`php -l` OK) — removidos todos os `AlertDialog` padrão do Android (substituídos por `MuseBottomSheet` no padrão Verificados com botões `Voltar` e `Solicitar`/`Confirmar`); cancelamento de pedido pago aciona estorno automático via API Mercado Pago (`cancelar_pedido` retornando `refund_id`): sucesso mostra `Estorno realizado com sucesso` e gera comprovante PDF nativo (`PdfDocument`) no chat com valor, data/hora, pedido, recebedor original, documento mascarado e ID do estorno; falha automática exibe `Estorno automático deu falha, realize estorno manual para o cliente` com botão `Realizar` (nunca como primeira opção). **Prova:** `php -l` OK na VPS, `assembleDebug` OK e instalado no `moto_g05` sem crashes.
+Resultado Antigravity: aguardando.
 
 ### [PENDENTE] 024 — Notificação nativa com ação certa
 Toda notificação abre destino nativo com ação, nunca versão web nem Verificados Ajustes genérico. Saldo VeryCall baixo leva para Very Recarga adicionar saldo. Pedido leva para pedido, agendamento/evento leva para agendamento, mensagem leva para conversa, reserva leva para reserva. Notificação sem destino válido não é enviada ou abre lista de notificações nativa com texto completo.
 Prova: vídeos tocando notificação de saldo caindo na Recarga e notificação de pedido caindo no pedido.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 025 — Pílulas sem salto e chat bloqueado bonito
+Pílulas antes de entrar no chat e dentro da conversa na mesma posição, mesmo tamanho, mesma borda/contorno verde vidro, sem salto ao entrar e sair, mesmo com botões diferentes.
+Chat bloqueado pedindo código: tela bonita no padrão Verificados, cadeado no meio, texto simples explicando bloqueio e campo de código, sem quadrado feio nem aviso solto embaixo. Modal/cartão central verde vidro, botão principal preto.
+Prova: vídeo entrando e saindo do chat sem salto e print chat bloqueado com cadeado central.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 026 — Chat com código travado de verdade e regra do Discurso
+Chat com Código Chat para quem não é do círculo: tela travada bonita com cadeado central, sem ligação, sem vídeo, sem menu e sem ver perfil antes de desbloquear com código atual. Só campo/botão desbloquear. Quem já é do círculo entra normal.
+Código vale para pessoa com modo Discurso ativo, função restrita configurável em Ajustes Meu feed, com opção sem código. Profissional e comércio não têm código porque IA responde o chat. Empresas grandes com Discurso podem postar na Descoberta e proteger chat com código contra flood.
+Prova: prints fora do círculo travado sem ações, dentro do círculo liberado, profissional/comércio sem código e ajuste Meu feed ligando/desligando código.
 Resultado Antigravity: aguardando.
