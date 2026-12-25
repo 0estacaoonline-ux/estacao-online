@@ -175,108 +175,65 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
   - Android: `.\gradlew.bat --no-daemon assembleDebug` → `BUILD SUCCESSFUL`, APK atualizado em `verificados-debug.apk` e instalado no `moto_g05` (`0089664872`) com zero crashes.
   - **Observação transparente:** código, backend VPS, build e instalação validados; gravação dos vídeos interativos fica pendente apenas de captura em tela no dispositivo.
 
-### [FEITO] 004 — Seletor de horário com relógio
+### [PENDENTE] 004 — Seletor de horário com relógio
 Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
 Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/delivery/DeliverySchedulesFlowSheet.java`
-- **Comportamento entregue:** Todos os campos de horário (turnos de delivery e horários de reserva) abrem `TimePickerDialog` visual 24h (relógio), sem digitação livre; selecionar confirma `HH:MM` e cancelar mantém o anterior.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` (`0089664872`) com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 005 — Cidade e bairro com sugestão por API e acervo no banco
+### [PENDENTE] 005 — Cidade e bairro com sugestão por API e acervo no banco
 Entrega passo 1: campo Cidade de entrega com sugestão ao digitar via API de lugares, mostrando cidade e UF embaixo para escolher, nunca texto livre solto. Cidade escolhida fica atrelada com identificador e coordenada.
 Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua e nunca bairro de outra cidade. Digitar Estufa em Ubatuba sugere bairros de Ubatuba; escolher bairro abre taxa, tempo e perímetro.
 Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
 Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** VPS `/www/wwwroot/verificados.app/api/lugares_acervo.php` + tabela MySQL `acervo_lugares`, `android-browser/app/src/main/java/app/verificados/delivery/DeliveryFeeConfigSheet.java`
-- **Comportamento entregue:** Passo 1 (Cidade) e Passo 2 (Bairros filtrados apenas pela cidade escolhida) usam autocomplete via `api.verificados.app/lugares_acervo.php` com cache/acervo próprio em MySQL antes de consultar API externa, gravando cidade/bairro com coordenadas.
-- **Prova:** `php -l` OK na VPS, teste live `Taubaté - SP` salvo em `acervo_lugares`, `assembleDebug` OK e instalado no `moto_g05` sem crashes.
-
-### [FEITO] 006 — Delivery consistente e adicionais opcionais de verdade
+### [PENDENTE] 006 — Delivery consistente e adicionais opcionais de verdade
 Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perímetro ativo e taxa R$ 0,00, endereço do cliente dentro dele, produto lista no delivery, mas checkout diz que estabelecimento não entrega neste bairro. Fonte única: listagem, produto e checkout usam mesma regra de coordenada dentro/fora do perímetro e mesma configuração salva. Se endereço dentro, checkout libera com taxa real; se fora, não lista para aquele endereço ou avisa antes do checkout, nunca só ao finalizar. Revalidar ao trocar endereço.
 Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
 Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/delivery/DeliveryOrderChatActivity.java`, `android-browser/app/src/main/java/app/verificados/delivery/DeliveryMerchantStore.java`, `android-browser/app/src/main/java/app/verificados/feed/NativeProductPage.java`
-- **Comportamento entregue:** Checkout agora passa `order.deliveryAddress.lat, order.deliveryAddress.lng` para `calculateFeeForNeighborhood(...)` usando a mesma regra de perímetro da listagem e do carrinho (endereço dentro do perímetro com taxa R$ 0,00 libera normalmente). Grupos opcionais (`required == false`) têm mínimo efetivo `0` mesmo quando `minQty` vier `1`, e rótulo `Opcional` bate 100% com a validação.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
+### [PENDENTE] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
 Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensagem/vídeo e ajustes/menu numa pílula única de vidro igual Mensagens por fora, mesmo tamanho e espaçamento em tela pequena, média e grande, sem espremer nem sobrepor.
 Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/feed/NativeProfileController.java`, `android-browser/app/src/main/java/app/verificados/feed/ProfileChatActivity.java`
-- **Comportamento entregue:** Ações do topo unidas em pílula única de vidro no perfil dono, perfil público e chat; `@usuario` banido do topo sobre a capa e exibido pequeno logo abaixo do nome principal (estilo Instagram) sem quebrar com nomes longos.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [BLOQUEADO] 008 — Atualizar logo novo na Play Store
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
 Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
 Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity (BLOQUEADO na publicação da ficha da Play Store):**
-- **Concluído no app e pacote local:** Pacote oficial 2026-12-24 aplicado em todas as densidades de ícone, ícone adaptativo/redondo, splash e topo do app, limpas referências legadas em `activity_main.xml`, e gerados `play-store/icone-512.png` e `play-store/destaque-1024x500.png` + workflow `.github/workflows/play-store-listing-images.yml`.
-- **Motivo do bloqueio:** O upload das imagens via Google Play Developer API passou, mas `edits.commit` retornou `HTTP 403: The caller does not have permission` porque a conta de serviço de `PLAY_STORE_SERVICE_ACCOUNT_JSON` não possui a permissão **Gerenciar presença na loja** (*Manage store presence*) no Google Play Console. Liberando essa permissão (ou subindo manualmente `icone-512.png` e `destaque-1024x500.png` na ficha), a tarefa fecha imediatamente.
-
-### [FEITO] 009 — QR Code do Pix sob demanda
+### [PENDENTE] 009 — QR Code do Pix sob demanda
 No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
 Prova: prints Pix fechado, QR aberto e fechado de novo.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/delivery/DeliveryOrderChatActivity.java`
-- **Comportamento entregue:** No checkout Pix, o QR Code inicia fechado (`View.GONE`). Botão com ícone `QR_CODE` escrito `QR Code` gera e exibe o QR Code grande sob demanda (em thread de background via ZXing) alternando o botão para `Fechar QR Code`, mantendo Copia e Cola e `Copiar código Pix` sempre visíveis sem perder pedido ou código.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 010 — Não duplicar produto e taxa fiel no carrinho
+### [PENDENTE] 010 — Não duplicar produto e taxa fiel no carrinho
 Adicionar produto já no carrinho não duplica quantidade ao voltar e tocar Adicionar de novo. Quantidade muda só nos botões mais e menos. Reabrir produto mostra quantidade atual e salvar mantém, sem somar escondido.
 Carrinho Montar pacote mostra taxa real configurada e total batendo com checkout. Nunca taxa padrão R$ 5,00 inventada: se bairro taxa zero/grátis, carrinho mostra grátis e total igual checkout; se taxa configurada, mesmo valor nas duas telas. Recalcular ao trocar endereço/bairro.
 Prova: vídeo adicionando, voltando, adicionando de novo sem duplicar, mais/menos mudando, carrinho e checkout com mesma taxa e total.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/feed/NativeProductPage.java`, `android-browser/app/src/main/java/app/verificados/delivery/DeliveryPackageSheet.java`
-- **Comportamento entregue:** Reabrir produto já no carrinho inicializa `chosenQty` com a quantidade atual (`getCartQuantity`) e salva via `setCartQuantity` sem duplicar/somar escondido (quantidade muda só em `+`/`-`). `Montar pacote` calcula a taxa real via `DeliveryMerchantStore.calculateFeeForNeighborhood` usando o endereço/coordenadas ativos (exibindo `Taxa grátis` quando 0 e bloqueando quando fora do perímetro — nunca taxa inventada R$ 5,00).
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 011 — Recebedor oficial no checkout Pix
+### [PENDENTE] 011 — Recebedor oficial no checkout Pix
 Checkout Pix mostra recebedor oficial puxado da conta do gateway conectado, Mercado Pago ou PagBank, via API oficial quando disponível: nome completo do titular e documento mascarado se CPF, CNPJ completo se pessoa jurídica. Texto simples: Pagamento enviado para [nome], [documento], via [gateway]. Nunca inventar nome/documento, nunca expor CPF completo, token ou dado bancário. Se API não devolver titular, mostrar só gateway e nome do estabelecimento, sem fingir dado oficial.
 Prova: print checkout com recebedor mascarado e conferência contra conta gateway.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** VPS `/www/wwwroot/verificados.app/api/pagamentos_delivery.php` (espelhado em `api/pagamentos_delivery.php`), `android-browser/app/src/main/java/app/verificados/delivery/DeliveryOrderChatActivity.java`
-- **Comportamento entregue:** Novo endpoint `GET /pagamentos_delivery.php?action=recebedor_oficial&empresa_id=...` consulta a API oficial do Mercado Pago (`/users/me`) usando o token do lojista no servidor (zero exposição de token ou CPF completo), devolvendo nome oficial do titular, CPF mascarado (`CPF ***.456.789-**`) ou CNPJ completo, e gateway. Checkout exibe `Pagamento enviado para [nome], [documento], via [gateway]`; se a API não devolver titular, mostra apenas estabelecimento e gateway sem inventar dados.
-- **Prova:** `php -l /www/wwwroot/verificados.app/api/pagamentos_delivery.php` → `No syntax errors detected`; `assembleDebug` → `BUILD SUCCESSFUL` e instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 012 — Pílula unida sem bolinhas, com divisor
+### [PENDENTE] 012 — Pílula unida sem bolinhas, com divisor
 Corrigir pílula de ações do perfil: sem bolinha/círculo em volta de cada ícone. Três opções dentro da mesma pílula de vidro, ícones soltos com divisor fino vertical entre cada uma, igual Mensagens por fora. Aplicar também dentro do chat, onde ainda está separado: ligar, vídeo e menu na mesma pílula sem bolinhas, com divisor. Mesmo padrão perfil dono, perfil público e chat, sem espremer em tela pequena.
 Prova: prints perfil e chat com pílula única sem bolinhas e divisores.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/feed/NativeProfileController.java`, `android-browser/app/src/main/java/app/verificados/feed/ProfileChatActivity.java`
-- **Comportamento entregue:** Removidas todas as bolinhas/círculos individuais ao redor dos ícones (incluindo sobrescritas em `applyTheme()`, `updateBellFavIcon()` e `refreshHeaderCallButton()`). Ícones ficam soltos dentro da pílula unida com divisores finos verticais entre cada opção no perfil dono, perfil público e chat.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 013 — Pílula de vidro verde
+### [PENDENTE] 013 — Pílula de vidro verde
 Pílula unida de ações em vidro verde-mata translúcido igual ligação e saldo da Very no topo, ícones brancos, divisor fino claro entre opções, sem bolinhas. Vale perfil dono, perfil público e dentro do chat. Sobre capa clara ou escura mantém leitura, sem pílula branca chapada.
 Prova: prints perfil sobre capa clara e chat com pílula verde vidro.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/feed/NativeProfileController.java`, `android-browser/app/src/main/java/app/verificados/feed/ProfileChatActivity.java`
-- **Comportamento entregue:** Pílula unida de ações no perfil dono (`ownFlRight`), perfil público (`topRightBox`) e chat (`rightGlassPill`) estilizada em vidro verde-mata translúcido (`Color.argb(215, 19, 42, 35)` no claro; `#09090B` translúcido no escuro conforme `AGENTS.md`), borda clara translúcida, ícones brancos (`Color.WHITE`) e divisores finos claros (`Color.argb(75, 255, 255, 255)`), sem bolinhas e legível sobre capa clara ou escura.
-- **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
-
-### [FEITO] 014 — Onde você atende só duas opções
+### [PENDENTE] 014 — Onde você atende só duas opções
 Simplificar Onde você atende para duas opções únicas: Tem local, cliente vai até você; A domicílio, no endereço do cliente. Remover Local ou domicílio de configuração, selo, perfil e agendamento. Quem já estava nos dois migra para Tem local e pode trocar. Agendamento segue opção única salva, sem escolha dupla no checkout.
 Prova: prints configuração com duas opções, selo no perfil e agendamento coerente.
-
-**Resultado Antigravity:**
-- **Arquivos alterados:** `android-browser/app/src/main/java/app/verificados/feed/AttendanceModeHelper.java`, `android-browser/app/src/main/java/app/verificados/feed/NativeAddressSheet.java`, `android-browser/app/src/main/java/app/verificados/feed/NativeScheduleSettingsSheet.java`, `android-browser/app/src/main/java/app/verificados/feed/NativeEditProfileSheet.java` + migração MySQL na VPS (`UPDATE empresas SET atende_domicilio = 0 WHERE atende_domicilio = 2` → `MIGRATED=1`).
-- **Comportamento entregue:** `Onde você atende` simplificado para exatamente duas opções: `Tem local` (Cliente vai até você) e `A domicílio` (No endereço do cliente). Removido `Local ou domicílio` da configuração, selo, perfil e agendamento; contas anteriores com valor `2` migradas para `Tem local` (`0`) no banco e no parser, e o checkout de agendamento segue exclusivamente a opção única salva sem escolha dupla.
-- **Prova:** Migração MySQL `MIGRATED=1`; `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` com `LOGCAT_ZERO_CRASHES`.
+Resultado Antigravity: aguardando.
 
 ### [PENDENTE] 015 — Tem local sem endereço leva para preencher
 Ao marcar Tem local e salvar, se profissional ainda não tem endereço cadastrado, salvar escolha e levar direto para Endereço em Editar perfil para preencher, com aviso simples Complete seu endereço para o cliente te encontrar. Depois de salvar endereço volta para Onde você atende ou perfil com selo Tem local ativo. Se já tem endereço, salva normal sem redirecionar.
@@ -286,4 +243,9 @@ Resultado Antigravity: aguardando.
 ### [PENDENTE] 016 — Período de agenda personalizado em dias
 Período da agenda: manter sugestões 7, 15, 30 e 60 dias e adicionar Personalizado com campo manual de dias, aceitando 1, 2 ou qualquer quantidade válida. Nunca mínimo 7. Exemplo bolo pede 1 dia antecipado. Salvar número exato, reabrir mostrando personalizado e aplicar no agendamento do cliente.
 Prova: vídeo escolhendo personalizado 1 dia, salvando, reabrindo e cliente só reservando dentro do período.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 017 — Gerenciar horários criados por data dentro de Horários de reserva
+Dentro de Horários de reserva, sem criar menu novo antes, adicionar Ver horários criados. Lista primeiro por data real com quantidade de reservas, exemplo dia 25 com 3 reservas e dia 26 com 4, não só segunda/terça genérico. Tocar numa data abre horários e vagas daquele dia para editar, pausar ou remover, salvando e reabrindo igual. Criar novo continua no mesmo fluxo.
+Prova: vídeo abrindo horários criados por data, editando um dia e reabrindo alterado.
 Resultado Antigravity: aguardando.
