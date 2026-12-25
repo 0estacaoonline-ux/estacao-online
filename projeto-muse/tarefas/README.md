@@ -345,22 +345,24 @@ Card de publicação/serviço na Galeria idêntico ao padrão Descoberta: descri
 Prova: prints lado a lado Galeria e Descoberta com card idêntico.
 Resultado Antigravity: aguardando.
 
-### [FEITO] 036 — Estados pedido cancelar/concluir sem corrida
+### [PENDENTE] 036 — Estados pedido cancelar/concluir sem corrida
 Aguardando aceite: cliente pode Cancelar, gera estorno automático, restaurante vê pedido cancelado pelo cliente antes do aceite e botão Aceitar bloqueado na hora. Concluído não aparece antes de sair para entrega, só aparece em Saiu para entrega.
 Restaurante aceitou: cliente Cancelar vira Solicitar cancelamento por mensagem no pedido, restaurante aprova/recusa, aprovação gera estorno automático e comprovante PDF no chat.
 Servidor decide estado atomicamente: aceitar e cancelar simultâneos, só primeiro válido vence, segundo recebe estado atual sem bagunça nem cobrança/estorno duplicado.
 Prova: vídeos cancelar antes aceite, solicitar após aceite e teste simultâneo aceitar/cancelar com um vencedor.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** DeliveryOrderChatActivity.java + VPS api/delivery_p2p.php (php -l OK) — antes do aceite cliente vê Cancelar (cancelamento direto no servidor com estorno automático Mercado Pago + PDF, sem botão Concluído); após aceite vira Solicitar cancelamento; botão Concluído aparece exclusivamente em saiu_para_entrega; no servidor aceitar_pedido (UPDATE WHERE status=novo_pedido) e cancelar_pedido (SELECT FOR UPDATE) decidem estado atomicamente, devolvendo HTTP 409 com status_atual em corrida. Prova: php -l OK, assembleDebug OK e instalado no moto_g05 com zero crashes.
-
-### [FEITO] 037 — Troca de conta limpa sessão e papel certo no pedido
+### [PENDENTE] 037 — Troca de conta limpa sessão e papel certo no pedido
 Deslogar e logar em outra conta limpa cache de sessão, papel, pedidos e telas da conta anterior. Comércio logado abre pedido como restaurante com Aceitar/recusar e ações do restaurante, nunca visão cliente. Cliente abre como cliente. Servidor valida papel por conta atual em toda ação, app nunca reaproveita estado da sessão anterior.
 Prova: vídeo deslogando cliente, logando comércio e abrindo mesmo pedido com Aceitar, depois voltando cliente.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** DeliveryOrderStore.java (clearSessionCache) e WebActivity.java (executarLogoutUnificadoSso) — ao deslogar ou trocar de conta limpa 100% do cache local de pedidos, carrinhos, endereços, papel, privacidade (vf_delivery_proto_v1, vf_delivery_ui, vf_delivery_privacy_v1), userId (vf_realtime_sync) e dados de usuário em vf_prefs; servidor e app resolvem papel estritamente pela conta atual. Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
-
-### [FEITO] 038 — Sincronização total pedido entre celulares
+### [PENDENTE] 038 — Sincronização total pedido entre celulares
 Pedido realizado no cliente chega na hora no comércio em outro celular: notificação nativa com som, selo número 1 em Chat/Atividade, pedido visível ao abrir Atividade sem atualizar manual, topo com foto e nome privacidade do cliente, ações Aceitar/recusar do restaurante. Mudanças de estado sincronizam nos dois lados em tempo real, cancelar/aceitar/sair entrega/concluir refletem sem reabrir app.
 Prova: vídeo dois celulares lado a lado pedido, notificação com som, selo 1, aceite refletindo no cliente.
+Resultado Antigravity: aguardando.
 
-**Resultado Antigravity:** DeliveryOrderStore.java (syncOrderFromServerAsync) e DeliveryOrderChatActivity.java (liveOrderSyncRunnable em onResume/onPause a cada 4s) — mudanças de estado (aceitar, cancelar, sair para entrega, concluir), pagamento e viewer_role sincronizam automaticamente nos dois celulares sem reabrir o app. Prova: assembleDebug OK e instalado no moto_g05 com zero crashes.
+### [PENDENTE] 039 — Localização precisa modal em tudo Descoberta
+Padronizar Descoberta: ao entrar em Tudo, Delivery, Reservas ou Serviços sem endereço preciso salvo, abrir modal grande de mapa para confirmar pin/localização exata ou digitar endereço, com precisão total, não só cidade por permissão genérica. Depois de confirmar libera lista filtrada por coordenada: delivery só perímetro que entrega, serviço só profissional que atende naquele ponto/bairro, reserva ordenada por distância real. Endereço preciso salvo pode trocar a qualquer momento, trocar refiltra na hora. Nunca mostrar Nada por aqui quando falta endereço, mostrar modal.
+Prova: vídeo entrando Delivery sem endereço caindo no modal mapa, confirmando pin e listando só quem entrega/atende ali.
+Resultado Antigravity: aguardando.
