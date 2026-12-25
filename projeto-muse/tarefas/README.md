@@ -234,3 +234,8 @@ Resultado Antigravity: aguardando.
 Simplificar Onde você atende para duas opções únicas: Tem local, cliente vai até você; A domicílio, no endereço do cliente. Remover Local ou domicílio de configuração, selo, perfil e agendamento. Quem já estava nos dois migra para Tem local e pode trocar. Agendamento segue opção única salva, sem escolha dupla no checkout.
 Prova: prints configuração com duas opções, selo no perfil e agendamento coerente.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 015 — Tem local sem endereço leva para preencher
+Ao marcar Tem local e salvar, se profissional ainda não tem endereço cadastrado, salvar escolha e levar direto para Endereço em Editar perfil para preencher, com aviso simples Complete seu endereço para o cliente te encontrar. Depois de salvar endereço volta para Onde você atende ou perfil com selo Tem local ativo. Se já tem endereço, salva normal sem redirecionar.
+Prova: vídeo marcando Tem local sem endereço, caindo no endereço, salvando e voltando com selo ativo.
+Resultado Antigravity: aguardando.
