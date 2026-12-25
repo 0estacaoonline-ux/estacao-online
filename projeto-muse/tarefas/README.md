@@ -229,3 +229,8 @@ Resultado Antigravity: aguardando.
 Pílula unida de ações em vidro verde-mata translúcido igual ligação e saldo da Very no topo, ícones brancos, divisor fino claro entre opções, sem bolinhas. Vale perfil dono, perfil público e dentro do chat. Sobre capa clara ou escura mantém leitura, sem pílula branca chapada.
 Prova: prints perfil sobre capa clara e chat com pílula verde vidro.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 014 — Onde você atende só duas opções
+Simplificar Onde você atende para duas opções únicas: Tem local, cliente vai até você; A domicílio, no endereço do cliente. Remover Local ou domicílio de configuração, selo, perfil e agendamento. Quem já estava nos dois migra para Tem local e pode trocar. Agendamento segue opção única salva, sem escolha dupla no checkout.
+Prova: prints configuração com duas opções, selo no perfil e agendamento coerente.
+Resultado Antigravity: aguardando.
