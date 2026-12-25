@@ -281,11 +281,10 @@ Cancelamento de pedido pago: tentar estorno automático via API Mercado Pago da 
 Prova: prints modal novo, estorno sucesso com PDF no chat e simulação de falha caindo para manual.
 Resultado Antigravity: aguardando.
 
-### [FEITO] 024 — Notificação nativa com ação certa
+### [PENDENTE] 024 — Notificação nativa com ação certa
 Toda notificação abre destino nativo com ação, nunca versão web nem Verificados Ajustes genérico. Saldo VeryCall baixo leva para Very Recarga adicionar saldo. Pedido leva para pedido, agendamento/evento leva para agendamento, mensagem leva para conversa, reserva leva para reserva. Notificação sem destino válido não é enviada ou abre lista de notificações nativa com texto completo.
 Prova: vídeos tocando notificação de saldo caindo na Recarga e notificação de pedido caindo no pedido.
-
-**Resultado Antigravity:** `NativeChatTabController.java` e `WebActivity.java` — roteamento 100% nativo para todas as notificações: saldo VeryCall/Very baixo abre `VeryCreditsSheet` (Very Recarga) direto; pedido/estorno abre `DeliveryOrderChatActivity` (ou aba Pedidos nativa); agendamento/evento/reserva abre `NativeBookingDetailSheet` ou `NativeAgendaSheet`; mensagem abre conversa 1:1 nativa (`NativeMessagesSheet`); fallback de notificação sem destino específico exibe modal nativo com título/texto completo ou mantém na lista nativa `CHIP_NOTIFS` (nunca abre versão web nem Ajustes genérico). **Prova:** `assembleDebug` → `BUILD SUCCESSFUL`, instalado no `moto_g05` (`0089664872`) com `LOGCAT_ZERO_CRASHES`.
+Resultado Antigravity: aguardando.
 
 ### [PENDENTE] 025 — Pílulas sem salto e chat bloqueado bonito
 Pílulas antes de entrar no chat e dentro da conversa na mesma posição, mesmo tamanho, mesma borda/contorno verde vidro, sem salto ao entrar e sair, mesmo com botões diferentes.
@@ -302,4 +301,10 @@ Resultado Antigravity: aguardando.
 ### [PENDENTE] 027 — Foto, vídeo e áudio no chat do pedido concluído
 Chat do pedido concluído, junto do input de mensagem liberado, liberar foto, vídeo e áudio para cliente e restaurante, mesmo comportamento do chat normal: tocar foto abre galeria/câmera igual chat existente, vídeo envia e reproduz, áudio grava, envia e reproduz com duração. Antes da conclusão mantém regra atual do pedido.
 Prova: vídeo pedido concluído enviando foto, vídeo e áudio dos dois lados.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 028 — Modal do mapa sem poluição e chat IA padrão verde
+Modal Maps aberto inteiro: sem X, só voltar recolhendo para 30%. Recolhido: voltar some e aparece X para fechar modal no mapa. Compartilhar sai do topo brigando com nome e vai para lugar discreto dentro do modal, nome nunca espremido.
+Mensagem no perfil profissional/comércio abre chat padrão igual Chat/Mensagens: cabeçalho verde, fundo e input no mesmo padrão, nada de chat branco diferente. Topo explícito Assistente Very deste perfil, assistente virtual de IA. Enviar mensagem cria conversa na hora em Chat com nome, foto e histórico, seja IA ou P2P liberado por agendamento.
+Prova: vídeo modal mapa aberto/recolhido/fechado e mensagem no perfil caindo em Chat padrão verde com conversa criada.
 Resultado Antigravity: aguardando.
