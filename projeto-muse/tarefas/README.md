@@ -274,3 +274,9 @@ Resultado Antigravity: aguardando.
 Pedido: input de mensagem continua visível em Detalhes. Ao enviar mensagem estando em Detalhes, trocar automaticamente para aba Mensagens mostrando mensagem enviada, para pessoa não achar que não enviou nem repetir. Vale cliente e restaurante. Não bloquear input em Detalhes.
 Prova: vídeo digitando em Detalhes, enviando e caindo em Mensagens com mensagem visível.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
+Trocar modal padrão feio do Android por modal seguindo UX Verificados: vidro verde/branco, título claro, texto simples, botões Voltar e Solicitar no padrão do app.
+Cancelamento de pedido pago: tentar estorno automático via API Mercado Pago da conta conectada do restaurante. Sucesso mostra Estorno realizado com sucesso para restaurante e cliente, com comprovante PDF no chat do pedido contendo valor, data/hora, pedido, recebedor original, conta/documento mascarado estornado e identificador do estorno. Falha automática mostra Estorno automático deu falha, realize estorno manual para o cliente, com botão Realizar e registro no chat após restaurante confirmar manual. Nunca mostrar estorno manual como primeira opção.
+Prova: prints modal novo, estorno sucesso com PDF no chat e simulação de falha caindo para manual.
+Resultado Antigravity: aguardando.
