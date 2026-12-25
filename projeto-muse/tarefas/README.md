@@ -318,3 +318,8 @@ Resultado Antigravity: aguardando.
 Topo chat IA: foto do profissional/comércio maior com fotinha da Very sobreposta em dupla, nome do profissional em destaque e subtítulo Assistente Very dele, IA. Lista Chat mesmo padrão foto dupla e subtítulo, sem trocar identidade principal.
 Prova: prints topo conversa e lista Chat com foto dupla legível.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 031 — Botões perfil vidro, Agendar preto e rolagem lateral
+Perfil profissional/comércio: voltar, Mensagem, mapa e ligar em vidro fosco clarinho com borda fina. Agendar continua preto sólido principal, nunca verde. Linha Agendar, Mensagem, mapa e ligar com rolagem lateral quando tela pequena, botões tamanho fixo confortável sem espremer nem quebrar texto.
+Prova: prints tela grande e pequena com rolagem lateral e botões inteiros.
+Resultado Antigravity: aguardando.
