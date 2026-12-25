@@ -288,11 +288,11 @@ Prova: print pedido com foto e nome reais abreviados conferindo conta compradora
 
 **Resultado Antigravity:** `DeliveryPrivacyHelper.java` — removido fallback fictício hardcoded (`Gemini L.` / `Cliente V.` / `V.` inventado); `formatClientName` agora formata o nome real da conta compradora como `PrimeiroNome L.` sem sobrenome inteiro e `getPrivacyAvatarUrl` prioriza a foto real da conta compradora quando disponível. **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
 
-### [mensagens` e renderiza a aba `Mensagens` com a mensagem enviada (cliente e restaurante). **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.] 022 — Enviar mensagem em Detalhes move para Mensagens
+### [FEITO] 022 — Enviar mensagem em Detalhes move para Mensagens
 Pedido: input de mensagem continua visível em Detalhes. Ao enviar mensagem estando em Detalhes, trocar automaticamente para aba Mensagens mostrando mensagem enviada, para pessoa não achar que não enviou nem repetir. Vale cliente e restaurante. Não bloquear input em Detalhes.
 Prova: vídeo digitando em Detalhes, enviando e caindo em Mensagens com mensagem visível.
 
-**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — input de mensagem permanece visível em `Detalhes`; ao tocar em enviar estando fora de `Mensagens`, muda automaticamente `threadTab = 
+**Resultado Antigravity:** `DeliveryOrderChatActivity.java` — input de mensagem permanece visível em `Detalhes`; ao tocar em enviar estando fora de `Mensagens`, muda automaticamente `threadTab` para `mensagens` e renderiza a aba `Mensagens` com a mensagem enviada (cliente e restaurante). **Prova:** `assembleDebug` OK e instalado no `moto_g05` sem crashes.
 
 ### [FEITO] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
 Trocar modal padrão feio do Android por modal seguindo UX Verificados: vidro verde/branco, título claro, texto simples, botões Voltar e Solicitar no padrão do app.
