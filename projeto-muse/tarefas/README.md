@@ -339,3 +339,8 @@ Resultado Antigravity: aguardando.
 Feed do perfil: remover Excluir solto em vermelho. Todo post próprio só três pontinhos, tocando abre Editar e Excluir no padrão do app. Post de outro mantém opções atuais sem editar/excluir alheio. Excluir pede confirmação modal UX.
 Prova: prints post próprio sem Excluir solto e menu três pontinhos com Editar/Excluir funcionando.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 035 — Card Galeria idêntico Descoberta
+Card de publicação/serviço na Galeria idêntico ao padrão Descoberta: descrição sobre a pílula de agendar, mesma ordem, espaçamento, ícones e ações. Nada de descrição embaixo fora do padrão.
+Prova: prints lado a lado Galeria e Descoberta com card idêntico.
+Resultado Antigravity: aguardando.
