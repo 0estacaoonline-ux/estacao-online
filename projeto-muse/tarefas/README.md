@@ -179,3 +179,10 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
 Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
 Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 005 — Cidade e bairro com sugestão por API e acervo no banco
+Entrega passo 1: campo Cidade de entrega com sugestão ao digitar via API de lugares, mostrando cidade e UF embaixo para escolher, nunca texto livre solto. Cidade escolhida fica atrelada com identificador e coordenada.
+Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua e nunca bairro de outra cidade. Digitar Estufa em Ubatuba sugere bairros de Ubatuba; escolher bairro abre taxa, tempo e perímetro.
+Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
+Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
+Resultado Antigravity: aguardando.
