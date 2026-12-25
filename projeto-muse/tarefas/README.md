@@ -254,3 +254,8 @@ Resultado Antigravity: aguardando.
 Pílula do perfil ficou verde marcado demais. Fazer vidro transparente clarinho igual Very: fundo translúcido com blur da capa atrás, borda fina clara, ícones brancos, divisor fino, sem verde chapado. Dentro da conversa chat ainda separado: unir ligar, vídeo e menu na mesma pílula vidro transparente, sem bolinhas.
 Prova: prints perfil sobre capa e conversa com pílula vidro clarinho unida.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 019 — Recebedor Pix é titular real, não nome do restaurante
+Corrigir checkout: Pagamento enviado para mostra titular real da conta Mercado Pago conectada, exemplo Geovana, com documento mascarado, nunca nome do restaurante/empresa cadastrada no perfil. Consultar titular via API oficial da conta conectada e coletor do pagamento, guardar cache por estabelecimento e atualizar ao trocar gateway. Antes de gerar na revisão e repetir na tela Pix. Se API falhar, avisar recebedor confirmado no banco antes de pagar, sem mostrar nome errado.
+Prova: print checkout mostrando titular real diferente do restaurante e conferência no banco.
+Resultado Antigravity: aguardando.
