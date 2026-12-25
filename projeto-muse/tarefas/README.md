@@ -198,3 +198,8 @@ Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensage
 Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
+Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
+Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
+Resultado Antigravity: aguardando.
