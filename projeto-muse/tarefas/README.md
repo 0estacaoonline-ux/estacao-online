@@ -269,3 +269,8 @@ Resultado Antigravity: aguardando.
 Pedido para restaurante mostra foto real do cliente e nome real com privacidade: primeiro nome completo e só primeira letra do sobrenome, exemplo Gemini L., puxado da conta que comprou. Nunca nome fictício/padrão nem sobrenome inteiro. Mesmo padrão em lista de pedidos, chat do pedido e notificações.
 Prova: print pedido com foto e nome reais abreviados conferindo conta compradora.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 022 — Enviar mensagem em Detalhes move para Mensagens
+Pedido: input de mensagem continua visível em Detalhes. Ao enviar mensagem estando em Detalhes, trocar automaticamente para aba Mensagens mostrando mensagem enviada, para pessoa não achar que não enviou nem repetir. Vale cliente e restaurante. Não bloquear input em Detalhes.
+Prova: vídeo digitando em Detalhes, enviando e caindo em Mensagens com mensagem visível.
+Resultado Antigravity: aguardando.
