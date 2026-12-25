@@ -297,3 +297,8 @@ Chat com Código Chat para quem não é do círculo: tela travada bonita com cad
 Código vale para pessoa com modo Discurso ativo, função restrita configurável em Ajustes Meu feed, com opção sem código. Profissional e comércio não têm código porque IA responde o chat. Empresas grandes com Discurso podem postar na Descoberta e proteger chat com código contra flood.
 Prova: prints fora do círculo travado sem ações, dentro do círculo liberado, profissional/comércio sem código e ajuste Meu feed ligando/desligando código.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 027 — Foto, vídeo e áudio no chat do pedido concluído
+Chat do pedido concluído, junto do input de mensagem liberado, liberar foto, vídeo e áudio para cliente e restaurante, mesmo comportamento do chat normal: tocar foto abre galeria/câmera igual chat existente, vídeo envia e reproduz, áudio grava, envia e reproduz com duração. Antes da conclusão mantém regra atual do pedido.
+Prova: vídeo pedido concluído enviando foto, vídeo e áudio dos dois lados.
+Resultado Antigravity: aguardando.
