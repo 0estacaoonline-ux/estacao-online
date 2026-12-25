@@ -192,3 +192,9 @@ Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perí
 Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
 Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
+Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensagem/vídeo e ajustes/menu numa pílula única de vidro igual Mensagens por fora, mesmo tamanho e espaçamento em tela pequena, média e grande, sem espremer nem sobrepor.
+Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
+Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
+Resultado Antigravity: aguardando.
