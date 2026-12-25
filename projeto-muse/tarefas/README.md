@@ -334,3 +334,8 @@ Resultado Antigravity: aguardando.
 Manter lista de datas e horários dividida por linha como está. Trocar botões soltos Hora, Pausar e Remover por um botão Opções ao lado de cada horário, abrindo Editar, Pausar e Remover. Editar abre página imersiva da vaga com hora, quantidade de vagas editável aumentando/diminuindo, estado e salvar; salvou volta para lista atualizada. Remover pede confirmação no modal UX do app.
 Prova: vídeo abrindo Opções, editando quantidade de vagas na página imersiva, salvando e voltando atualizado.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 034 — Feed padrão três pontinhos editar/excluir
+Feed do perfil: remover Excluir solto em vermelho. Todo post próprio só três pontinhos, tocando abre Editar e Excluir no padrão do app. Post de outro mantém opções atuais sem editar/excluir alheio. Excluir pede confirmação modal UX.
+Prova: prints post próprio sem Excluir solto e menu três pontinhos com Editar/Excluir funcionando.
+Resultado Antigravity: aguardando.
