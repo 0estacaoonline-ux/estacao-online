@@ -388,3 +388,8 @@ Resultado Antigravity: aguardando.
 Chat protegido por código: remover Envie a primeira mensagem, subir card central, botão Informar código e desbloquear maior altura confortável texto inteiro visível. Modal Desbloquear conversa: caixinhas do código menores em uma linha só sem quebrar, teclado numérico ao abrir, botão Acessar chat padrão preto.
 Prova: prints chat protegido e modal código em tela pequena sem quebra.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 044 — Input pedido idêntico WhatsApp clipes áudio enviar
+Input chat pedido reutiliza componente chat original: campo Mensagem, ícone clipes dentro que abre foto e vídeo, nada de foto/vídeo/microfone soltos dentro do input. Botão circular ao lado: vazio mostra áudio, segurar grava e enviar áudio; digitou primeira letra vira enviar mensagem; apagou volta áudio. Placeholder uma linha sem quebrar.
+Prova: vídeo input vazio áudio, digitando virando enviar, clipes abrindo foto/vídeo.
+Resultado Antigravity: aguardando.
