@@ -249,3 +249,8 @@ Resultado Antigravity: aguardando.
 Dentro de Horários de reserva, sem criar menu novo antes, adicionar Ver horários criados. Lista primeiro por data real com quantidade de reservas, exemplo dia 25 com 3 reservas e dia 26 com 4, não só segunda/terça genérico. Tocar numa data abre horários e vagas daquele dia para editar, pausar ou remover, salvando e reabrindo igual. Criar novo continua no mesmo fluxo.
 Prova: vídeo abrindo horários criados por data, editando um dia e reabrindo alterado.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 018 — Pílula vidro transparente clarinho e chat unido
+Pílula do perfil ficou verde marcado demais. Fazer vidro transparente clarinho igual Very: fundo translúcido com blur da capa atrás, borda fina clara, ícones brancos, divisor fino, sem verde chapado. Dentro da conversa chat ainda separado: unir ligar, vídeo e menu na mesma pílula vidro transparente, sem bolinhas.
+Prova: prints perfil sobre capa e conversa com pílula vidro clarinho unida.
+Resultado Antigravity: aguardando.
