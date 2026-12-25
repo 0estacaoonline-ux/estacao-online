@@ -224,3 +224,8 @@ Resultado Antigravity: aguardando.
 Corrigir pílula de ações do perfil: sem bolinha/círculo em volta de cada ícone. Três opções dentro da mesma pílula de vidro, ícones soltos com divisor fino vertical entre cada uma, igual Mensagens por fora. Aplicar também dentro do chat, onde ainda está separado: ligar, vídeo e menu na mesma pílula sem bolinhas, com divisor. Mesmo padrão perfil dono, perfil público e chat, sem espremer em tela pequena.
 Prova: prints perfil e chat com pílula única sem bolinhas e divisores.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 013 — Pílula de vidro verde
+Pílula unida de ações em vidro verde-mata translúcido igual ligação e saldo da Very no topo, ícones brancos, divisor fino claro entre opções, sem bolinhas. Vale perfil dono, perfil público e dentro do chat. Sobre capa clara ou escura mantém leitura, sem pílula branca chapada.
+Prova: prints perfil sobre capa clara e chat com pílula verde vidro.
+Resultado Antigravity: aguardando.
