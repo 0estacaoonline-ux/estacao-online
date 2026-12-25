@@ -214,3 +214,8 @@ Adicionar produto já no carrinho não duplica quantidade ao voltar e tocar Adic
 Carrinho Montar pacote mostra taxa real configurada e total batendo com checkout. Nunca taxa padrão R$ 5,00 inventada: se bairro taxa zero/grátis, carrinho mostra grátis e total igual checkout; se taxa configurada, mesmo valor nas duas telas. Recalcular ao trocar endereço/bairro.
 Prova: vídeo adicionando, voltando, adicionando de novo sem duplicar, mais/menos mudando, carrinho e checkout com mesma taxa e total.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 011 — Recebedor oficial no checkout Pix
+Checkout Pix mostra recebedor oficial puxado da conta do gateway conectado, Mercado Pago ou PagBank, via API oficial quando disponível: nome completo do titular e documento mascarado se CPF, CNPJ completo se pessoa jurídica. Texto simples: Pagamento enviado para [nome], [documento], via [gateway]. Nunca inventar nome/documento, nunca expor CPF completo, token ou dado bancário. Se API não devolver titular, mostrar só gateway e nome do estabelecimento, sem fingir dado oficial.
+Prova: print checkout com recebedor mascarado e conferência contra conta gateway.
+Resultado Antigravity: aguardando.
