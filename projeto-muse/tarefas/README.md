@@ -186,3 +186,9 @@ Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua
 Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
 Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 006 — Delivery consistente e adicionais opcionais de verdade
+Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perímetro ativo e taxa R$ 0,00, endereço do cliente dentro dele, produto lista no delivery, mas checkout diz que estabelecimento não entrega neste bairro. Fonte única: listagem, produto e checkout usam mesma regra de coordenada dentro/fora do perímetro e mesma configuração salva. Se endereço dentro, checkout libera com taxa real; se fora, não lista para aquele endereço ou avisa antes do checkout, nunca só ao finalizar. Revalidar ao trocar endereço.
+Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
+Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
+Resultado Antigravity: aguardando.
