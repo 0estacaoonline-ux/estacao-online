@@ -239,3 +239,8 @@ Resultado Antigravity: aguardando.
 Ao marcar Tem local e salvar, se profissional ainda não tem endereço cadastrado, salvar escolha e levar direto para Endereço em Editar perfil para preencher, com aviso simples Complete seu endereço para o cliente te encontrar. Depois de salvar endereço volta para Onde você atende ou perfil com selo Tem local ativo. Se já tem endereço, salva normal sem redirecionar.
 Prova: vídeo marcando Tem local sem endereço, caindo no endereço, salvando e voltando com selo ativo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 016 — Período de agenda personalizado em dias
+Período da agenda: manter sugestões 7, 15, 30 e 60 dias e adicionar Personalizado com campo manual de dias, aceitando 1, 2 ou qualquer quantidade válida. Nunca mínimo 7. Exemplo bolo pede 1 dia antecipado. Salvar número exato, reabrir mostrando personalizado e aplicar no agendamento do cliente.
+Prova: vídeo escolhendo personalizado 1 dia, salvando, reabrindo e cliente só reservando dentro do período.
+Resultado Antigravity: aguardando.
