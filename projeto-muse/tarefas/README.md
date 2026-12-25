@@ -351,3 +351,8 @@ Restaurante aceitou: cliente Cancelar vira Solicitar cancelamento por mensagem n
 Servidor decide estado atomicamente: aceitar e cancelar simultâneos, só primeiro válido vence, segundo recebe estado atual sem bagunça nem cobrança/estorno duplicado.
 Prova: vídeos cancelar antes aceite, solicitar após aceite e teste simultâneo aceitar/cancelar com um vencedor.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 037 — Troca de conta limpa sessão e papel certo no pedido
+Deslogar e logar em outra conta limpa cache de sessão, papel, pedidos e telas da conta anterior. Comércio logado abre pedido como restaurante com Aceitar/recusar e ações do restaurante, nunca visão cliente. Cliente abre como cliente. Servidor valida papel por conta atual em toda ação, app nunca reaproveita estado da sessão anterior.
+Prova: vídeo deslogando cliente, logando comércio e abrindo mesmo pedido com Aceitar, depois voltando cliente.
+Resultado Antigravity: aguardando.
