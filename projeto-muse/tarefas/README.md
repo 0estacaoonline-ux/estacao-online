@@ -199,27 +199,10 @@ Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece peq
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
 Resultado Antigravity: aguardando.
 
-### [BLOQUEADO] 008 — Atualizar logo novo na Play Store
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
 Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
 Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
-
-**Resultado Antigravity (BLOQUEADO na publicação da ficha da Play Store):**
-- **O que já foi concluído e validado:**
-  - **Pacote oficial 2026-12-24 conferido:** baixado de projeto-muse/logo-verificados/ (logo-oficial-512.png, SHA-256 c866b2f5f0e25ce25b53cdbef6b2e6b0ebbb7a0cb074c5949450e60db5611cff; logo-pombo-oficial-transparente-2048.png, SHA-256 1a22618560874c4b58e69e146c3509c99b0baa501013252ddd6e4bd5eb3e4c3a).
-  - **App Android (ndroid-browser) auditado e limpo de logo antigo:**
-    - ndroid-browser/app/src/main/res/layout/activity_main.xml — substituídas as 2 últimas referências ao escudo legado (@drawable/ic_logo + moldura @drawable/logo_quadro em 	ela_bio e 	ransicao_logo_box) por @drawable/logo_pombo_oficial_transparente sem moldura.
-    - ndroid-browser/play-store/icone-512.png e ndroid-browser/app/src/main/ic_launcher-playstore.png — atualizados com o arquivo oficial exato logo-oficial-512.png (512×512).
-    - ndroid-browser/play-store/destaque-1024x500.png (1024×500) — conferido visualmente com o pombo oficial 2026-12-24 sobre degradê preto → verde-mata.
-    - ndroid-browser/.github/workflows/play-store-listing-images.yml — workflow criado na main de  estacaoonline-ux/verificados-android-browser (junto com play-store/icone-512.png e play-store/destaque-1024x500.png atualizados nos commits 486367c, c62917a, 5931c75, e5fbca9) para publicar ícone e destaque na Play Store via ndroidpublisher v3.
-  - **Build e provas no aparelho (moto_g05 /  089664872):**
-    - .\gradlew.bat --no-daemon assembleDebug → BUILD SUCCESSFUL in 36s, erificados-debug.apk atualizado e instalado (Success), zero crashes.
-    - Prints capturados e inspecionados no moto_g05: ícone na dock/launcher (fundo full-bleed preto → verde-mata + pombo branco com língua verde vivo sem corte), splash (pombo transparente centralizado sem moldura + rom Orun) e app aberto/topo+dock com a mesma imagem oficial.
-- **Motivo exato do bloqueio (ficha da Play Store):**
-  - A ficha pública (https://play.google.com/store/apps/details?id=app.verificados.browser) ainda exibe o escudo verde antigo.
-  - Nos runs 51829420191 e 51829588468 do workflow play-store-listing-images.yml, a API ndroidpublisher v3 autenticou com PLAY_STORE_SERVICE_ACCOUNT_JSON, criou o Edit, identificou o idioma pt-BR e aceitou o upload do icon (512×512) e eatureGraphic (1024×500), mas falhou no edits.commit com **HttpError 403: "The caller does not have permission"**.
-  - A conta de serviço configurada em PLAY_STORE_SERVICE_ACCOUNT_JSON não possui a permissão **"Gerenciar presença na loja"** (*Manage store presence*) no Google Play Console.
-- **Como desbloquear:**
-  - Conceder **Gerenciar presença na loja** (*Manage store presence*) à conta de serviço no Google Play Console (Usuários e permissões → conta de serviço → Permissões do app pp.verificados.browser) e re-executar play-store-listing-images.yml — ou enviar manualmente play-store/icone-512.png e play-store/destaque-1024x500.png na página principal da loja no Play Console.
+Resultado Antigravity: aguardando.
 
 ### [PENDENTE] 009 — QR Code do Pix sob demanda
 No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
@@ -235,4 +218,9 @@ Resultado Antigravity: aguardando.
 ### [PENDENTE] 011 — Recebedor oficial no checkout Pix
 Checkout Pix mostra recebedor oficial puxado da conta do gateway conectado, Mercado Pago ou PagBank, via API oficial quando disponível: nome completo do titular e documento mascarado se CPF, CNPJ completo se pessoa jurídica. Texto simples: Pagamento enviado para [nome], [documento], via [gateway]. Nunca inventar nome/documento, nunca expor CPF completo, token ou dado bancário. Se API não devolver titular, mostrar só gateway e nome do estabelecimento, sem fingir dado oficial.
 Prova: print checkout com recebedor mascarado e conferência contra conta gateway.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 012 — Pílula unida sem bolinhas, com divisor
+Corrigir pílula de ações do perfil: sem bolinha/círculo em volta de cada ícone. Três opções dentro da mesma pílula de vidro, ícones soltos com divisor fino vertical entre cada uma, igual Mensagens por fora. Aplicar também dentro do chat, onde ainda está separado: ligar, vídeo e menu na mesma pílula sem bolinhas, com divisor. Mesmo padrão perfil dono, perfil público e chat, sem espremer em tela pequena.
+Prova: prints perfil e chat com pílula única sem bolinhas e divisores.
 Resultado Antigravity: aguardando.
