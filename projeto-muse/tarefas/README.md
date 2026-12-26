@@ -436,3 +436,8 @@ Resultado Antigravity: aguardando.
 Círculo vazio primeira vez mostra 3 slides stories premium verde-mata vidro: 1 Seu Círculo privado fotos só convidados, 2 Código único 6 dígitos ou QR sem estranhos, 3 Convide amigos com Mostrar meu QR Code e Convidar amigo folha nativa. Progresso stories, arrastar/tocar avança. Ativou primeiro amigo slides desaparecem para sempre, feed normal assume.
 Prova: vídeo 3 slides, convite, primeiro amigo ativado e slides sumindo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 053 — Correção Círculo stories sequencial imersivo
+Vale esta correção sobre 052: slides tipo Stories um por vez sequencial, não um embaixo do outro. Imersão total até embaixo, cabeçalho e filtros flutuando vidro por cima, sem X fechar. Só quando nenhum usuário no Círculo, adicionou primeira pessoa slides somem e feed normal volta.
+Prova: vídeo stories 1-2-3 sequencial, primeiro amigo e feed normal.
+Resultado Antigravity: aguardando.
