@@ -446,3 +446,8 @@ Resultado Antigravity: aguardando.
 Slide 1 Mostrar meu QR Code em card separado, apresentação Círculo privado código único. Slide 2 apresentação feed, exemplos posts texto e foto das pessoas do círculo para entender funcionamento. Slide 3 Convidar amigo em card separado folha nativa. Stories sequencial imersivo filtros flutuando sem X, só vazio, primeiro usuário slides somem feed normal.
 Prova: vídeo slides 1 QR, 2 posts foto/texto, 3 convidar, primeiro usuário feed.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 055 — Círculo sem bolinhas stories feed real
+Slide 2 sem bolinhas de stories no topo, posts vídeo imagem texto todos no feed igual segunda imagem, sem aparência errada de stories. Slides apresentação continuam sequencial só Círculo vazio.
+Prova: print slide 2 feed sem bolinhas.
+Resultado Antigravity: aguardando.
