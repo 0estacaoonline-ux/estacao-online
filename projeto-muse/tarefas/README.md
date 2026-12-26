@@ -425,3 +425,9 @@ Resultado Antigravity: aguardando.
 Pílulas de ações sobre capa, ajustes, ligação, vídeo e voltar, vidro leitoso mais branco igual botão voltar, ícones bem visíveis. Nada vidro total transparente apagado sobre foto colorida. Mesmo padrão perfil, chat e mapa.
 Prova: prints sobre capas coloridas com ícones nítidos igual voltar.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 051 — Descoberta filtro cidade certo e vazio dinâmico
+Serviços filtrado Ilhabela não mostra profissionais de Ubatuba, todos filtros Tudo Delivery Reservas Serviços respeitam cidade/coordenada escolhida.
+Texto vazio dinâmico por filtro: Delivery nenhum restaurante encontrado, Reservas nenhum comércio encontrado, Serviços nenhum profissional encontrado, Tudo nenhum perfil encontrado, sempre cidade certa embaixo.
+Prova: prints quatro filtros Ilhabela sem vazar Ubatuba e textos certos.
+Resultado Antigravity: aguardando.
