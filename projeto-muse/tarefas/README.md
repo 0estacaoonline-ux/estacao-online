@@ -415,3 +415,8 @@ Resultado Antigravity: aguardando.
 Página produto delivery rola inteira incluindo foto ao abrir teclado, input observação sobe acima do teclado visível para escrever, botão Pedir delivery acessível ao fechar teclado. Nunca travar foto nem esconder input atrás do teclado.
 Prova: vídeo tocando observação, página rolando e input visível acima do teclado digitando.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 049 — Splash degradê do ícone oficial
+Splash fundo degradê exato do ícone oficial, preto em cima descendo para verde-mata embaixo, pombo branco oficial idêntico centrado língua verde viva, from Orun embaixo. Sem verde chapado, sem brilho radial, sem salto de cor ao tocar ícone na gaveta.
+Prova: vídeo tocando ícone e abrindo splash, print splash tela cheia.
+Resultado Antigravity: aguardando.
