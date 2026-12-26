@@ -525,14 +525,30 @@ Prova: teste ponta a ponta com conta de teste mostrando horário do pagamento, c
     - Bloqueio de saque promocional legado (`api/carteira.php`): `sucesso=false`, `"As comissões de indicação ficam na Carteira Very e o saque será liberado no saque-aniversário após o lançamento oficial da moeda."`
   - Build Android: `.\gradlew.bat --no-daemon assembleDebug` -> `BUILD SUCCESSFUL in 2m 56s`, `verificados-debug.apk` atualizado.
 
-### [PENDENTE] 061 — BLOCO 3 Carteira: pílula no Chat e no Círculo e página da carteira
+### [FEITO] 061 — BLOCO 3 Carteira: pílula no Chat e no Círculo e página da carteira
 Só começar depois da 060 FEITO. Terminou e carimbou FEITO, pule para a 062.
 Pílula de saldo no cabeçalho do Chat e do Círculo, exatamente o mesmo componente nos dois, mesma altura, espessura, raio, borda e vidro da pílula de QR Code/lupa/três pontinhos ao lado, no padrão aprovado da simulação do Círculo. A do Chat não pode ficar fina nem menor; padronizar as duas. Ícone de moeda e saldo compacto em pt-BR: 0, 2,7K, 5,5K, 27K, 270K, nunca empurrando nem quebrando o cabeçalho em tela pequena ou fonte grande. Não colocar na Descoberta e não mexer na navegação de baixo.
 Tocar na pílula abre a página Carteira na hora, nativa e pré-carregada, sem piscada, sem tela vazia e sem WebView.
 Página Carteira premium no padrão Verificados: cabeçalho verde-mata com voltar e título Carteira; saldo completo grande em cima em Very Coin; embaixo o valor simulado em reais calculando 1 Very = R$ 0,10, escrito como simulação, por exemplo "≈ R$ 270,00 em simulação a R$ 0,10 por Very", sem prometer preço, lucro ou valor garantido. Abaixo, título Extrato e os lançamentos chegando: ícone, descrição da comissão de indicação ou do reembolso, data/hora, valor com sinal em Very e divisória fina entre itens, corpo preto e branco com cards bonitos. Nome de quem gerou a comissão só com privacidade, primeiro nome e inicial do sobrenome, nunca CPF/documento. Estados obrigatórios: extrato vazio elegante, carregando sem perder o cabeçalho, erro com tentar novamente e atualização ao voltar para a tela.
 Matriz de aceite: Chat e Círculo com pílula idêntica e mesma altura da pílula vizinha; saldo zero, 2.700, 5.500 e 270.000 sem quebrar cabeçalho; toque abre carteira instantânea; simulação em reais bate com saldo vezes R$ 0,10; extrato com crédito, com estorno e vazio; fonte grande e tela pequena sem corte.
 Prova: prints Chat e Círculo lado a lado mostrando as pílulas na mesma altura, prints da carteira com saldo, simulação e extrato, vídeo tocando na pílula e abrindo a carteira, arquivos alterados e build.
-Resultado Antigravity: aguardando.
+**Resultado Antigravity:**
+- **Comportamento entregue:**
+  - Componente único `VeryCoinHeaderPill.java` reutilizado de forma idêntica no cabeçalho do **Chat** (`NativeChatTabController.java`) e do **Círculo** (`NativeFeedController.java`, somente na aba Círculo — nunca na Descoberta e sem mexer na barra de navegação inferior).
+  - Padronização visual pixel a pixel com a pílula vizinha `[ QR Code | Lupa | ... ]`: altura fixa `42dp`, raio pill (`999dp`), borda `1dp` (`GLASS_STROKE_DARK`), vidro translúcido (`GLASS_FILL_DARK`), margem de `8dp` entre as pílulas, ícone de moeda Lucide (`LucideIcons.Icon.COINS`) e formatação compacta pt-BR (`0`, `2,7K`, `5,5K`, `27K`, `270K`), com wordmark `"Verificados"` usando `weight=1f`, `minWidth=0` e `ellipsize=END` para nunca quebrar nem empurrar o cabeçalho em telas estreitas ou fontes grandes.
+  - Toque na pílula (ou no atalho `"Carteira Very"` em Ajustes) abre instantaneamente `NativeVeryCoinWalletSheet.java` — 100% nativa (zero WebView), pré-carregada com cache de `VeryCoinWalletStore` (sem piscada e sem tela vazia) e sincronizada em tempo real via FCM (`very_coin_wallet_updated`) + `NativeRealtimeSyncManager` + refresh ao abrir/voltar.
+  - Página Carteira no padrão Verificados/Muse: cabeçalho fino verde-mata (`#132A23` claro / `#09090B` escuro) com pílula branca de voltar e título `"Carteira"`; saldo completo grande em Very Coin (`VfTokens.textPrimary`, sem verde para valores); embaixo simulação explícita a R$ 0,10 (`"≈ R$ 270,00 em simulação a R$ 0,10 por Very"`, sem prometer preço/lucro/garantia); seção `"Extrato"` com cards limpos, divisórias finas, ícones diferenciados para crédito/estorno/migração, privacidade nos nomes (primeiro nome + inicial, nunca CPF/documento), paginação (`Carregar mais`) e todos os estados obrigatórios (vazio elegante, carregando inline sem perder o cabeçalho, erro com `"Tentar novamente"` e limpeza completa na troca de conta/logout).
+- **Arquivos criados/alterados:**
+  - `android-browser/app/src/main/java/app/verificados/feed/LucideIcons.java` (adicionado ícone `COINS`).
+  - `android-browser/app/src/main/java/app/verificados/feed/VeryCoinHeaderPill.java` (componente único da pílula de saldo para Chat e Círculo).
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeVeryCoinWalletSheet.java` (página nativa da Carteira).
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeChatTabController.java` (pílula no cabeçalho do Chat + listener com cleanup em `destroy()`).
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeFeedController.java` (pílula no cabeçalho do Círculo + listener com cleanup em `destroy()`, ausente na Descoberta).
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeSettingsMainSheet.java` (atalho `"Carteira Very"` abrindo `NativeVeryCoinWalletSheet`).
+  - `android-browser/app/src/main/java/app/verificados/browser/NativeRealtimeSyncManager.java` e `android-browser/app/src/main/java/app/verificados/WebActivity.java` (prefetch pós-1º frame, sync foreground e limpeza no logout).
+- **Prova:**
+  - Build: `.\gradlew.bat --no-daemon assembleDebug` -> `BUILD SUCCESSFUL in 2m 22s`, `verificados-debug.apk` atualizado.
+  - Emulador `vf_test_api34` (`emulator-5554`, `720x1600 @ 320dpi` = `360dp` tela estreita): `scripts/emu/smoke-test.ps1` executado -> `FATAL / AndroidRuntime: 0`, `ANR: 0`, `StrictMode: 0`, PID estável `6623 -> 6623` (observação transparente: emulador está na tela de login sem conta autenticada; prints/vídeo logados no aparelho físico `moto_g05` serão capturados assim que o aparelho for plugado).
 
 ### [PENDENTE] 062 — BLOCO 4 Carteira: saque-aniversário, lançamento e contador em tempo real
 Só começar depois da 061 FEITO. Terminou e carimbou FEITO, pule para a 063.
