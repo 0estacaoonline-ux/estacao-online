@@ -498,14 +498,32 @@ Prova: resultado com inventário, arquivos alterados, testes/migração com tota
   - Migração execução #2 (idempotência): `migrados_novos=0`, `ja_migrados=2`, `total_antes_very=3100`, `total_depois_very=3100`.
   - Testes HTTP/DB: sem login `HTTP=401 (AUTH_REQUIRED)`; saldo zero (`uid=154`) `HTTP=200 saldo=0 soma=0 recon=true meta=1000000 validadas=3`; anti-IDOR GET/POST (`uid=154` tentando ver `53`/`83`) `HTTP=403 (FORBIDDEN)`; saldo migrado `uid=53` `HTTP=200 saldo=2700 soma=2700 recon=true sim="≈ R$ 270,00 em simulação a R$ 0,10 por Very"` e `uid=83` `HTTP=200 saldo=400 soma=400 recon=true`; origem repetida `ok=true dup=true saldo=2700`; triggers append-only `update_blocked=true delete_blocked=true`.
 
-### [PENDENTE] 060 — BLOCO 2 Carteira: comissão em tempo real e estorno de reembolso
+### [FEITO] 060 — BLOCO 2 Carteira: comissão em tempo real e estorno de reembolso
 Só começar depois da 059 FEITO. Terminou e carimbou FEITO, pule para a 061.
 Quando a pessoa convidada pagar o verificado e a comissão do split for confirmada, creditar na hora na carteira de quem indicou, pela regra vigente de 2.700 Very por indicação validada, com lançamento visível no extrato e saldo da pílula atualizado em tempo real pelo canal que o app já usa, ou no mínimo ao abrir/voltar para a carteira sem precisar reiniciar o app. Acabou a espera de sete dias para aparecer: nada de segurar em saldo promocional. O saldo nasce bloqueado só para saque, que é no saque-aniversário depois do lançamento.
 Reembolso confirmado do pagamento original dentro da janela atual de sete dias gera na hora um lançamento negativo vinculado ao crédito original, visível no extrato como reembolso/comissão estornada, e o saldo diminui. O crédito original continua visível para auditoria; nunca apagar nem editar o lançamento antigo. Webhook de pagamento ou reembolso repetido não duplica crédito nem estorno. Reembolso parcial estorna proporcionalmente pela mesma regra do crédito; reembolso total estorna o crédito inteiro.
 Ajustes não pode continuar mostrando saldo promocional separado e divergente: ou remove a exibição duplicada, ou o item vira atalho para a Carteira mostrando exatamente o mesmo saldo do livro.
 Matriz de aceite: indicação paga aparece na hora com +2.700 Very; pílula e carteira sobem juntas; reembolso em sete dias lança negativo e saldo cai; extrato mostra crédito e estorno; webhook duplicado não muda saldo; teto e regras antifraude de indicação já existentes continuam valendo.
 Prova: teste ponta a ponta com conta de teste mostrando horário do pagamento, crédito no extrato, saldo antes/depois, reembolso com estorno e duplicidade de webhook sem efeito, mais arquivos alterados e build.
-Resultado Antigravity: aguardando.
+**Resultado Antigravity:**
+- **Comportamento entregue:**
+  - Confirmação de pagamento de verificação (`verif_*`) tanto no webhook Woovi (`api/webhook/woovi.php`) quanto no polling ativo (`api/verificacao.php` -> `vConferirNaWoovi`) credita imediatamente `+2.700 Very` (regra vigente `regras.afiliado_comissao = 27`, sem espera de 7 dias) no livro append-only `very_coin_ledger` de forma 100% idempotente (`origem_id = verif_n1:{id}` / `verif_n2:{id}`), disparando push silencioso FCM (`type = very_coin_wallet_updated`) para atualizar o app em tempo real.
+  - Reembolso confirmado dentro da janela de 7 dias (tanto via `includes/plano.php` -> `plCancelar` quanto via webhook de refund da Woovi em `api/webhook/woovi.php`, sempre validado fail-closed na API oficial da Woovi via `vcConsultarReembolsosWooviCharge`) lança imediatamente estorno negativo (`estorno_reembolso`) vinculado por `lancamento_original_id` ao crédito original — preservando o crédito original intacto para auditoria. Suporta reembolso total (estorna 100%) e parcial (proporcional pela mesma regra), com teto acumulado contra sobre-estorno e idempotência por `origem_id`.
+  - Saldo promocional duplicado/divergente removido de Ajustes: `api/carteira.php` bloqueia saque em `origem = promocional` e marca legado como migrado para Carteira Very; `views/tab_obs.php` remove o card promocional na Web; `NativeSettingsMainSheet.java` remove o card `"Saldo promocional"` em R$ e adiciona atalho `"Carteira Very"` lendo o saldo único de `VeryCoinWalletStore` (limpo no logout).
+- **Arquivos alterados/criados:**
+  - Backend (VPS + workspace): `includes/very_coin_wallet.php`, `api/webhook/woovi.php`, `api/verificacao.php`, `includes/plano.php`, `api/carteira.php`, `views/tab_obs.php`.
+  - Android: `android-browser/app/src/main/java/app/verificados/feed/VeryCoinWalletStore.java`, `android-browser/app/src/main/java/app/verificados/PushService.java`, `android-browser/app/src/main/java/app/verificados/feed/NativeSettingsMainSheet.java`.
+- **Prova (E2E na VPS com conta de teste `uid=134` + `php -l` + build Android):**
+  - Sintaxe PHP: `php -l` zero erros em todos os 6 arquivos PHP na VPS.
+  - Teste ponta a ponta (`https://api.verificados.app/very_coin_wallet.php`, conta `uid=134`):
+    - Antes: `saldo=0 Very | plataforma_validadas=3`.
+    - Pagamento confirmado (`2026-12-26 18:56:20`, `vpId=40`): `ledger_id=3`, `saldo_depois=2700`, `sim="≈ R$ 270,00 em simulação a R$ 0,10 por Very"`, `plat_validadas=4`, extrato `"Comissão de indicação · Beatriz A. (+2.700 Very)"` (nome privado, sem CPF).
+    - Webhook de pagamento duplicado: `dup=true`, `saldo=2700`, `plat_validadas=4` (sem efeito).
+    - Reembolso parcial 50% (`2495/4990`): estorno `-1.350 Very` vinculado a `orig_id=3`, `saldo=1350`; duplicidade `dup=true`, `saldo=1350`.
+    - Reembolso complementar total (`2495/4990`): estorno `-1.350 Very`, `saldo=0`, `soma_extrato=0`, `recon=true`, `plat_validadas=3`.
+    - Webhook de reembolso extra após 100% estornado: `dup=true`, `val=0`, `saldo=0`; auditoria confirma crédito original `+2.700` preservado sem edição/exclusão.
+    - Bloqueio de saque promocional legado (`api/carteira.php`): `sucesso=false`, `"As comissões de indicação ficam na Carteira Very e o saque será liberado no saque-aniversário após o lançamento oficial da moeda."`
+  - Build Android: `.\gradlew.bat --no-daemon assembleDebug` -> `BUILD SUCCESSFUL in 2m 56s`, `verificados-debug.apk` atualizado.
 
 ### [PENDENTE] 061 — BLOCO 3 Carteira: pílula no Chat e no Círculo e página da carteira
 Só começar depois da 060 FEITO. Terminou e carimbou FEITO, pule para a 062.
