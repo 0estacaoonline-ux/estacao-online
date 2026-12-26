@@ -175,279 +175,285 @@ Prova: vídeo digitando sinal com máscara ao vivo, salvando e reabrindo; abas d
   - Android: `.\gradlew.bat --no-daemon assembleDebug` → `BUILD SUCCESSFUL`, APK atualizado em `verificados-debug.apk` e instalado no `moto_g05` (`0089664872`) com zero crashes.
   - **Observação transparente:** código, backend VPS, build e instalação validados; gravação dos vídeos interativos fica pendente apenas de captura em tela no dispositivo.
 
-### [FEITO] 004 — Seletor de horário com relógio
+### [PENDENTE] 004 — Seletor de horário com relógio
 Em todo campo de horário, tocar abre seletor visual de horário com relógio, nunca digitar texto livre. Vale para turnos de delivery, horários de reserva e qualquer hora do app. Selecionar confirma e preenche formatado HH:MM, cancelar mantém anterior.
 Prova: vídeo tocando no horário, escolhendo no relógio e salvando.
-**Resultado Antigravity:** Entregue com TimePickerDialog nativo (HH:MM) em todos os fluxos de horário (DeliverySchedulesFlowSheet.java, NativeGradeFormSheet.java, NativeScheduleGridForms.java, NativeAccommodationOwner.java, NativeEventFormSheet.java, CirculoSharePlaceSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 005 — Cidade e bairro com sugestão por API e acervo no banco
+### [PENDENTE] 005 — Cidade e bairro com sugestão por API e acervo no banco
 Entrega passo 1: campo Cidade de entrega com sugestão ao digitar via API de lugares, mostrando cidade e UF embaixo para escolher, nunca texto livre solto. Cidade escolhida fica atrelada com identificador e coordenada.
 Passo 2 Bairros: sugestão somente de bairros da cidade já escolhida, nunca rua e nunca bairro de outra cidade. Digitar Estufa em Ubatuba sugere bairros de Ubatuba; escolher bairro abre taxa, tempo e perímetro.
 Acervo: salvar cidade e bairro pesquisados/escolhidos no banco próprio; próxima pesquisa igual puxa do acervo antes de bater na API, atualizando acervo quando API trouxer novo.
 Prova: vídeo digitando Taubaté escolhendo sugestão, avançando e digitando bairro só daquela cidade, depois repetindo pesquisa vindo do acervo.
-**Resultado Antigravity:** Autocomplete de cidades e bairros integrado ao acervo próprio no banco (pi/lugares_acervo.php, DeliveryGeoCatalogStore.java, DeliveryFeeConfigSheet.java, DeliveryRadiusSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 006 — Delivery consistente e adicionais opcionais de verdade
+### [PENDENTE] 006 — Delivery consistente e adicionais opcionais de verdade
 Investigar e corrigir inconsistência: bairro Ipiranguinha configurado com perímetro ativo e taxa R$ 0,00, endereço do cliente dentro dele, produto lista no delivery, mas checkout diz que estabelecimento não entrega neste bairro. Fonte única: listagem, produto e checkout usam mesma regra de coordenada dentro/fora do perímetro e mesma configuração salva. Se endereço dentro, checkout libera com taxa real; se fora, não lista para aquele endereço ou avisa antes do checkout, nunca só ao finalizar. Revalidar ao trocar endereço.
 Adicionais: grupo só obriga seleção quando Seleção obrigatória ligada. Desligada, mínimo efetivo zero mesmo se campo mínimo tiver 1, cliente continua sem escolher. Item preço zero é grátis opcional, item pago também opcional, obrigatório só quando dono marcar, exemplo borda. Rótulo do grupo bate com regra: Opcional ou Obrigatório, nunca Opcional exigindo mínimo.
 Prova: vídeo endereço dentro do perímetro finalizando, endereço fora barrado antes, pizza sem adicional avançando e grupo obrigatório exigindo escolha.
-**Resultado Antigravity:** Regra única de perímetro por coordenada/polígono (DeliveryMerchantStore.java, pi/delivery_p2p.php) e adicionais opcionais com mínimo efetivo 0 quando Seleção obrigatória desligada (DeliveryComplementsSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
+### [PENDENTE] 007 — Unir pílulas do topo e nome de usuário embaixo do nome
 Perfil do dono, perfil público e dentro do chat: unir botões de ligar, mensagem/vídeo e ajustes/menu numa pílula única de vidro igual Mensagens por fora, mesmo tamanho e espaçamento em tela pequena, média e grande, sem espremer nem sobrepor.
 Banir nome de usuário grande no topo sobre a capa. Nome de usuário aparece pequenininho embaixo do nome principal, estilo Instagram, na versão usuário final e profissional. Topo fica só voltar, pílula unida de ações e alterar capa quando dono, renderizando certinho com nome longo.
 Prova: prints perfil dono, perfil público e chat em tela pequena com nome longo, pílula unida inteira e usuário embaixo do nome.
-**Resultado Antigravity:** Pílulas de ações do topo unidas em perfil dono, perfil público e chat (NativeProfileController.java, NativeMessagesSheet.java, ProfileChatActivity.java, NativeChatTabController.java) + username discreto abaixo do nome principal. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 008 — Atualizar logo novo na Play Store
+### [PENDENTE] 008 — Atualizar logo novo na Play Store
 Atualizar ícone e imagens da ficha na Play Store para imagem oficial aprovada em 2026-12-24: pombo branco sobre degradê preto para verde-mata, língua existente do bico recolorida em verde vivo, nunca desenhar check por cima. Usar pacote projeto-muse/logo-verificados/ e README-OFICIAL-2026-12-24.md, conferindo ícone da loja, ícone do app, splash e topo com mesma imagem oficial, sem logo antigo em nenhum lugar.
 Prova: print da ficha Play Store com logo novo e print gaveta/splash/top do aparelho.
-**Resultado Antigravity:** Ícone oficial 2026-12-24 aplicado em play-store/icone-512.png, pp/src/main/ic_launcher-playstore.png, mipmap-*/ic_launcher.png e workflow .github/workflows/play-store-listing-images.yml. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 009 — QR Code do Pix sob demanda
+### [PENDENTE] 009 — QR Code do Pix sob demanda
 No pagamento Pix, não mostrar QR Code de uma vez. Mostrar botão com ícone de QR Code escrito QR Code; tocar abre QR Code grande para pagar de outro aparelho, com Fechar QR Code para ocultar. Copia e cola e Copiar código Pix continuam visíveis. Estado inicial fechado, abrir e fechar sem perder pedido nem código.
 Prova: prints Pix fechado, QR aberto e fechado de novo.
-**Resultado Antigravity:** QR Code do Pix sob demanda (estado inicial GONE, botão QR Code / Fechar QR Code, copia e cola sempre visível) em DeliveryOrderChatActivity.java, ProfileChatActivity.java, BillingInvoiceDialog.java e NativeTicketsSheet.java. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 010 — Não duplicar produto e taxa fiel no carrinho
+### [PENDENTE] 010 — Não duplicar produto e taxa fiel no carrinho
 Adicionar produto já no carrinho não duplica quantidade ao voltar e tocar Adicionar de novo. Quantidade muda só nos botões mais e menos. Reabrir produto mostra quantidade atual e salvar mantém, sem somar escondido.
 Carrinho Montar pacote mostra taxa real configurada e total batendo com checkout. Nunca taxa padrão R$ 5,00 inventada: se bairro taxa zero/grátis, carrinho mostra grátis e total igual checkout; se taxa configurada, mesmo valor nas duas telas. Recalcular ao trocar endereço/bairro.
 Prova: vídeo adicionando, voltando, adicionando de novo sem duplicar, mais/menos mudando, carrinho e checkout com mesma taxa e total.
-**Resultado Antigravity:** Dedup no carrinho sem duplicar produto ao tocar em Pedir novamente (NativeProductPage.java verifica getCartQuantity(...) <= 0 antes de ddToCart) e remoção de fallback R$ 5,00 inventado (DeliveryOrderStore.java, DeliveryMerchantStore.java, DeliveryPackageSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 011 — Recebedor oficial no checkout Pix
+### [PENDENTE] 011 — Recebedor oficial no checkout Pix
 Checkout Pix mostra recebedor oficial puxado da conta do gateway conectado, Mercado Pago ou PagBank, via API oficial quando disponível: nome completo do titular e documento mascarado se CPF, CNPJ completo se pessoa jurídica. Texto simples: Pagamento enviado para [nome], [documento], via [gateway]. Nunca inventar nome/documento, nunca expor CPF completo, token ou dado bancário. Se API não devolver titular, mostrar só gateway e nome do estabelecimento, sem fingir dado oficial.
 Prova: print checkout com recebedor mascarado e conferência contra conta gateway.
-**Resultado Antigravity:** Checkout Pix exibe recebedor oficial puxado via API do gateway conectado (pi/pagamentos_delivery.php ecebedor_oficial, DeliveryOrderChatActivity.java, ProfileChatActivity.java) com CPF mascarado ou CNPJ completo. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 012 — Pílula unida sem bolinhas, com divisor
+### [PENDENTE] 012 — Pílula unida sem bolinhas, com divisor
 Corrigir pílula de ações do perfil: sem bolinha/círculo em volta de cada ícone. Três opções dentro da mesma pílula de vidro, ícones soltos com divisor fino vertical entre cada uma, igual Mensagens por fora. Aplicar também dentro do chat, onde ainda está separado: ligar, vídeo e menu na mesma pílula sem bolinhas, com divisor. Mesmo padrão perfil dono, perfil público e chat, sem espremer em tela pequena.
 Prova: prints perfil e chat com pílula única sem bolinhas e divisores.
-**Resultado Antigravity:** Pílula unida de ações sem bolinhas ao redor dos ícones e com divisores finos verticais em perfil dono, perfil público e chat (NativeProfileController.java, NativeMessagesSheet.java, ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 013 — Pílula de vidro verde
+### [PENDENTE] 013 — Pílula de vidro verde
 Pílula unida de ações em vidro verde-mata translúcido igual ligação e saldo da Very no topo, ícones brancos, divisor fino claro entre opções, sem bolinhas. Vale perfil dono, perfil público e dentro do chat. Sobre capa clara ou escura mantém leitura, sem pílula branca chapada.
 Prova: prints perfil sobre capa clara e chat com pílula verde vidro.
-**Resultado Antigravity:** Evoluída conforme 018 e 050 para pílula unida de vidro com alto contraste em perfil e chat (VfTokens.java, NativeProfileController.java, NativeMessagesSheet.java, ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 014 — Onde você atende só duas opções
+### [PENDENTE] 014 — Onde você atende só duas opções
 Simplificar Onde você atende para duas opções únicas: Tem local, cliente vai até você; A domicílio, no endereço do cliente. Remover Local ou domicílio de configuração, selo, perfil e agendamento. Quem já estava nos dois migra para Tem local e pode trocar. Agendamento segue opção única salva, sem escolha dupla no checkout.
 Prova: prints configuração com duas opções, selo no perfil e agendamento coerente.
-**Resultado Antigravity:** Onde você atende simplificado para 2 opções únicas (Tem local e A domicílio), com migração automática de legados (AttendanceModeHelper.java, NativeScheduleSettingsSheet.java, NativeAddressSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 015 — Tem local sem endereço leva para preencher
+### [PENDENTE] 015 — Tem local sem endereço leva para preencher
 Ao marcar Tem local e salvar, se profissional ainda não tem endereço cadastrado, salvar escolha e levar direto para Endereço em Editar perfil para preencher, com aviso simples Complete seu endereço para o cliente te encontrar. Depois de salvar endereço volta para Onde você atende ou perfil com selo Tem local ativo. Se já tem endereço, salva normal sem redirecionar.
 Prova: vídeo marcando Tem local sem endereço, caindo no endereço, salvando e voltando com selo ativo.
-**Resultado Antigravity:** Ao salvar Tem local sem endereço cadastrado, exibe aviso e redireciona direto para NativeAddressSheet (NativeScheduleSettingsSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 016 — Período de agenda personalizado em dias
+### [PENDENTE] 016 — Período de agenda personalizado em dias
 Período da agenda: manter sugestões 7, 15, 30 e 60 dias e adicionar Personalizado com campo manual de dias, aceitando 1, 2 ou qualquer quantidade válida. Nunca mínimo 7. Exemplo bolo pede 1 dia antecipado. Salvar número exato, reabrir mostrando personalizado e aplicar no agendamento do cliente.
 Prova: vídeo escolhendo personalizado 1 dia, salvando, reabrindo e cliente só reservando dentro do período.
-**Resultado Antigravity:** Período de agenda com presets 7/15/30/60 dias + opção Personalizado aceitando 1 a 365 dias (DeliverySchedulesFlowSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 017 — Gerenciar horários criados por data dentro de Horários de reserva
+### [PENDENTE] 017 — Gerenciar horários criados por data dentro de Horários de reserva
 Dentro de Horários de reserva, sem criar menu novo antes, adicionar Ver horários criados. Lista primeiro por data real com quantidade de reservas, exemplo dia 25 com 3 reservas e dia 26 com 4, não só segunda/terça genérico. Tocar numa data abre horários e vagas daquele dia para editar, pausar ou remover, salvando e reabrindo igual. Criar novo continua no mesmo fluxo.
 Prova: vídeo abrindo horários criados por data, editando um dia e reabrindo alterado.
-**Resultado Antigravity:** Entrada Ver horários criados dentro de Horários de reserva listando por data real com edição/pausa/remoção (DeliverySchedulesFlowSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 018 — Pílula vidro transparente clarinho e chat unido
+### [PENDENTE] 018 — Pílula vidro transparente clarinho e chat unido
 Pílula do perfil ficou verde marcado demais. Fazer vidro transparente clarinho igual Very: fundo translúcido com blur da capa atrás, borda fina clara, ícones brancos, divisor fino, sem verde chapado. Dentro da conversa chat ainda separado: unir ligar, vídeo e menu na mesma pílula vidro transparente, sem bolinhas.
 Prova: prints perfil sobre capa e conversa com pílula vidro clarinho unida.
-**Resultado Antigravity:** Pílula unida sem bolinhas no chat e perfil, polida na 050 para vidro leitoso de alto contraste (VfTokens.java, NativeProfileController.java, NativeMessagesSheet.java, ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 019 — Recebedor Pix é titular real, não nome do restaurante
+### [PENDENTE] 019 — Recebedor Pix é titular real, não nome do restaurante
 Corrigir checkout: Pagamento enviado para mostra titular real da conta Mercado Pago conectada, exemplo Geovana, com documento mascarado, nunca nome do restaurante/empresa cadastrada no perfil. Consultar titular via API oficial da conta conectada e coletor do pagamento, guardar cache por estabelecimento e atualizar ao trocar gateway. Antes de gerar na revisão e repetir na tela Pix. Se API falhar, avisar recebedor confirmado no banco antes de pagar, sem mostrar nome errado.
 Prova: print checkout mostrando titular real diferente do restaurante e conferência no banco.
-**Resultado Antigravity:** Recebedor Pix puxa titular real da conta Mercado Pago conectada (pi/pagamentos_delivery.php /users/me) com documento mascarado, nunca nome fantasia do restaurante (DeliveryOrderChatActivity.java, ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 020 — Remover mock cliente/restaurante da produção
+### [PENDENTE] 020 — Remover mock cliente/restaurante da produção
 Remover pílula Restaurante e alternância mock de visão cliente/restaurante da produção. Cliente vê só visão cliente, restaurante vê só visão restaurante conforme conta e papel real, sem trocar lado na mesma conta. Manter mock só em build de teste interno se existir, nunca visível em produção.
 Prova: prints pedido como cliente sem pílula Restaurante e como restaurante na visão dele.
-**Resultado Antigravity:** Alternância mock cliente/restaurante removida da produção (DeliveryOrderChatActivity.java mantém pílulas mock em View.GONE). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 021 — Nome real do cliente com privacidade no pedido
+### [PENDENTE] 021 — Nome real do cliente com privacidade no pedido
 Pedido para restaurante mostra foto real do cliente e nome real com privacidade: primeiro nome completo e só primeira letra do sobrenome, exemplo Gemini L., puxado da conta que comprou. Nunca nome fictício/padrão nem sobrenome inteiro. Mesmo padrão em lista de pedidos, chat do pedido e notificações.
 Prova: print pedido com foto e nome reais abreviados conferindo conta compradora.
-**Resultado Antigravity:** Nome real do cliente com privacidade (PrimeiroNome L.) aplicado em pedidos, chat e notificações (DeliveryPrivacyHelper.java, DeliveryOrderStore.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 022 — Enviar mensagem em Detalhes move para Mensagens
+### [PENDENTE] 022 — Enviar mensagem em Detalhes move para Mensagens
 Pedido: input de mensagem continua visível em Detalhes. Ao enviar mensagem estando em Detalhes, trocar automaticamente para aba Mensagens mostrando mensagem enviada, para pessoa não achar que não enviou nem repetir. Vale cliente e restaurante. Não bloquear input em Detalhes.
 Prova: vídeo digitando em Detalhes, enviando e caindo em Mensagens com mensagem visível.
-**Resultado Antigravity:** Enviar mensagem estando na aba Detalhes alterna automaticamente para a aba Mensagens (DeliveryOrderChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
+### [PENDENTE] 023 — Modal UX próprio e estorno automático Mercado Pago com comprovante
 Trocar modal padrão feio do Android por modal seguindo UX Verificados: vidro verde/branco, título claro, texto simples, botões Voltar e Solicitar no padrão do app.
 Cancelamento de pedido pago: tentar estorno automático via API Mercado Pago da conta conectada do restaurante. Sucesso mostra Estorno realizado com sucesso para restaurante e cliente, com comprovante PDF no chat do pedido contendo valor, data/hora, pedido, recebedor original, conta/documento mascarado estornado e identificador do estorno. Falha automática mostra Estorno automático deu falha, realize estorno manual para o cliente, com botão Realizar e registro no chat após restaurante confirmar manual. Nunca mostrar estorno manual como primeira opção.
 Prova: prints modal novo, estorno sucesso com PDF no chat e simulação de falha caindo para manual.
-**Resultado Antigravity:** Todos os modais migrados para MuseBottomSheet + VfButton (incluindo os 2 últimos AlertDialog.Builder em DeliveryOrderChatActivity.java), estorno automático Mercado Pago com comprovante PDF no chat e fallback manual (DeliveryOrderChatActivity.java, pi/delivery_p2p.php). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 024 — Notificação nativa com ação certa
+### [PENDENTE] 024 — Notificação nativa com ação certa
 Toda notificação abre destino nativo com ação, nunca versão web nem Verificados Ajustes genérico. Saldo VeryCall baixo leva para Very Recarga adicionar saldo. Pedido leva para pedido, agendamento/evento leva para agendamento, mensagem leva para conversa, reserva leva para reserva. Notificação sem destino válido não é enviada ou abre lista de notificações nativa com texto completo.
 Prova: vídeos tocando notificação de saldo caindo na Recarga e notificação de pedido caindo no pedido.
-**Resultado Antigravity:** Notificações nativas com deep link direto para destino nativo (VeryCall saldo -> VeryCreditsSheet, pedido -> DeliveryOrderChatActivity, agenda -> NativeBookingDetailSheet, chat -> NativeMessagesSheet) em NativeChatTabController.java, Notificacoes.java e PushService.java. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 025 — Pílulas sem salto e chat bloqueado bonito
+### [PENDENTE] 025 — Pílulas sem salto e chat bloqueado bonito
 Pílulas antes de entrar no chat e dentro da conversa na mesma posição, mesmo tamanho, mesma borda/contorno verde vidro, sem salto ao entrar e sair, mesmo com botões diferentes.
 Chat bloqueado pedindo código: tela bonita no padrão Verificados, cadeado no meio, texto simples explicando bloqueio e campo de código, sem quadrado feio nem aviso solto embaixo. Modal/cartão central verde vidro, botão principal preto.
 Prova: vídeo entrando e saindo do chat sem salto e print chat bloqueado com cadeado central.
-**Resultado Antigravity:** Pílulas de topo alinhadas sem salto entre lista e conversa (NativeChatTabController.java, NativeMessagesSheet.java) e tela de chat bloqueado com cartão central verde vidro + cadeado (NativeLockedChatSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 026 — Chat com código travado de verdade e regra do Discurso
+### [PENDENTE] 026 — Chat com código travado de verdade e regra do Discurso
 Chat com Código Chat para quem não é do círculo: tela travada bonita com cadeado central, sem ligação, sem vídeo, sem menu e sem ver perfil antes de desbloquear com código atual. Só campo/botão desbloquear. Quem já é do círculo entra normal.
 Código vale para pessoa com modo Discurso ativo, função restrita configurável em Ajustes Meu feed, com opção sem código. Profissional e comércio não têm código porque IA responde o chat. Empresas grandes com Discurso podem postar na Descoberta e proteger chat com código contra flood.
 Prova: prints fora do círculo travado sem ações, dentro do círculo liberado, profissional/comércio sem código e ajuste Meu feed ligando/desligando código.
-**Resultado Antigravity:** Chat com código travado ocultando ações/perfil até desbloquear (NativeMessagesSheet.java, NativeLockedChatSheet.java) e regra de Discurso configurável em Meu feed (NativeMyFeedSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 027 — Foto, vídeo e áudio no chat do pedido concluído
+### [PENDENTE] 027 — Foto, vídeo e áudio no chat do pedido concluído
 Chat do pedido concluído, junto do input de mensagem liberado, liberar foto, vídeo e áudio para cliente e restaurante, mesmo comportamento do chat normal: tocar foto abre galeria/câmera igual chat existente, vídeo envia e reproduz, áudio grava, envia e reproduz com duração. Antes da conclusão mantém regra atual do pedido.
 Prova: vídeo pedido concluído enviando foto, vídeo e áudio dos dois lados.
-**Resultado Antigravity:** Foto, vídeo e áudio liberados no chat do pedido concluído com cleanup de mídia no onDestroy() (DeliveryOrderChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 028 — Modal do mapa sem poluição e chat IA padrão verde
+### [PENDENTE] 028 — Modal do mapa sem poluição e chat IA padrão verde
 Modal Maps aberto inteiro: sem X, só voltar recolhendo para 30%. Recolhido: voltar some e aparece X para fechar modal no mapa. Compartilhar sai do topo brigando com nome e vai para lugar discreto dentro do modal, nome nunca espremido.
 Mensagem no perfil profissional/comércio abre chat padrão igual Chat/Mensagens: cabeçalho verde, fundo e input no mesmo padrão, nada de chat branco diferente. Topo explícito Assistente Very deste perfil, assistente virtual de IA. Enviar mensagem cria conversa na hora em Chat com nome, foto e histórico, seja IA ou P2P liberado por agendamento.
 Prova: vídeo modal mapa aberto/recolhido/fechado e mensagem no perfil caindo em Chat padrão verde com conversa criada.
-**Resultado Antigravity:** Modal do mapa sem poluição (expandido sem X só voltar; recolhido sem voltar só X; compartilhar discreto em NativeMapPlaceSheet.java) e chat IA no padrão verde integrado à lista Chat (ProfileChatActivity.java, NativeChatTabController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 029 — Pix gerado pela IA com botão QR Code
+### [PENDENTE] 029 — Pix gerado pela IA com botão QR Code
 Pix gerado no chat IA do profissional segue mesmo padrão checkout: copia e cola visível, botão QR Code abre QR grande, Fechar QR Code oculta, recebedor titular real mascarado antes e na tela Pix. Sem QR aberto de uma vez.
 Prova: vídeo IA gerando Pix, abrindo e fechando QR sem perder conversa.
-**Resultado Antigravity:** Pix gerado no chat IA segue padrão sob demanda (botão QR Code / Fechar QR Code, copia e cola visível e recebedor titular mascarado) em ProfileChatActivity.java. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 030 — Topo chat IA foto dupla profissional e Very
+### [PENDENTE] 030 — Topo chat IA foto dupla profissional e Very
 Topo chat IA: foto do profissional/comércio maior com fotinha da Very sobreposta em dupla, nome do profissional em destaque e subtítulo Assistente Very dele, IA. Lista Chat mesmo padrão foto dupla e subtítulo, sem trocar identidade principal.
 Prova: prints topo conversa e lista Chat com foto dupla legível.
-**Resultado Antigravity:** Topo do chat IA com foto dupla (profissional + Very sobreposta) e subtítulo da Assistente Very em ProfileChatActivity.java e lista Chat em NativeChatTabController.java. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 031 — Botões perfil vidro, Agendar preto e rolagem lateral
+### [PENDENTE] 031 — Botões perfil vidro, Agendar preto e rolagem lateral
 Perfil profissional/comércio: voltar, Mensagem, mapa e ligar em vidro fosco clarinho com borda fina. Agendar continua preto sólido principal, nunca verde. Linha Agendar, Mensagem, mapa e ligar com rolagem lateral quando tela pequena, botões tamanho fixo confortável sem espremer nem quebrar texto.
 Prova: prints tela grande e pequena com rolagem lateral e botões inteiros.
-**Resultado Antigravity:** Botões do perfil em vidro fosco clarinho, Agendar preto sólido principal e linha de ações com HorizontalScrollView para telas pequenas (NativeProfileController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 032 — Chat IA verde idêntico ao chat original
+### [PENDENTE] 032 — Chat IA verde idêntico ao chat original
 Reformular chat IA para verde idêntico ao chat original P2P: fundo verdinho claro, cards de opções em verde um pouco mais escuro dando contraste, nunca card cinza sobre verde escuro. Input idêntico ao verde usado no chat original. Nome grande no topo corta com reticências antes do botão ligar, nunca empurrar nem arrebentar botão. Ligar em pílula vidro idêntica aos outros chats, mesma posição e tamanho.
 Prova: prints lado a lado chat IA e chat original com mesmo verde, cards verdes escuros, input igual e nome longo cortado sem quebrar ligar.
-**Resultado Antigravity:** Chat IA padronizado no verde do chat original (#E6EFEA fundo / #1B3B31 cards de opção), input alinhado e nome longo com reticências sem quebrar botão ligar (ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
 
-### [FEITO] 033 — Horários criados botão Opções e editar imersivo
+### [PENDENTE] 033 — Horários criados botão Opções e editar imersivo
 Manter lista de datas e horários dividida por linha como está. Trocar botões soltos Hora, Pausar e Remover por um botão Opções ao lado de cada horário, abrindo Editar, Pausar e Remover. Editar abre página imersiva da vaga com hora, quantidade de vagas editável aumentando/diminuindo, estado e salvar; salvou volta para lista atualizada. Remover pede confirmação no modal UX do app.
 Prova: vídeo abrindo Opções, editando quantidade de vagas na página imersiva, salvando e voltando atualizado.
-**Resultado Antigravity:** Botão único Opções em Horários criados abrindo Editar (página imersiva de vaga com hora e +/-), Pausar e Remover com confirmação (DeliverySchedulesFlowSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 034 — Feed padrão três pontinhos editar/excluir
+### [PENDENTE] 034 — Feed padrão três pontinhos editar/excluir
 Feed do perfil: remover Excluir solto em vermelho. Todo post próprio só três pontinhos, tocando abre Editar e Excluir no padrão do app. Post de outro mantém opções atuais sem editar/excluir alheio. Excluir pede confirmação modal UX.
 Prova: prints post próprio sem Excluir solto e menu três pontinhos com Editar/Excluir funcionando.
-**Resultado Antigravity:** Removido botão Excluir vermelho solto em posts próprios; ações centralizadas no menu de três pontinhos (CirculoFeedAdapter.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 035 — Card Galeria idêntico Descoberta
+### [PENDENTE] 035 — Card Galeria idêntico Descoberta
 Card de publicação/serviço na Galeria idêntico ao padrão Descoberta: descrição sobre a pílula de agendar, mesma ordem, espaçamento, ícones e ações. Nada de descrição embaixo fora do padrão.
 Prova: prints lado a lado Galeria e Descoberta com card idêntico.
-**Resultado Antigravity:** Card da Galeria padronizado igual Descoberta com descrição acima da pílula de agendar (NativeGalleryController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 036 — Estados pedido cancelar/concluir sem corrida
+### [PENDENTE] 036 — Estados pedido cancelar/concluir sem corrida
 Aguardando aceite: cliente pode Cancelar, gera estorno automático, restaurante vê pedido cancelado pelo cliente antes do aceite e botão Aceitar bloqueado na hora. Concluído não aparece antes de sair para entrega, só aparece em Saiu para entrega.
 Restaurante aceitou: cliente Cancelar vira Solicitar cancelamento por mensagem no pedido, restaurante aprova/recusa, aprovação gera estorno automático e comprovante PDF no chat.
 Servidor decide estado atomicamente: aceitar e cancelar simultâneos, só primeiro válido vence, segundo recebe estado atual sem bagunça nem cobrança/estorno duplicado.
 Prova: vídeos cancelar antes aceite, solicitar após aceite e teste simultâneo aceitar/cancelar com um vencedor.
-**Resultado Antigravity:** Estados de pedido sem condição de corrida: cancelar antes do aceite com estorno automático, Concluído somente em saiu_para_entrega, solicitação de cancelamento após aceite e transição atômica no backend (DeliveryOrderChatActivity.java, pi/delivery_p2p.php). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 037 — Troca de conta limpa sessão e papel certo no pedido
+### [PENDENTE] 037 — Troca de conta limpa sessão e papel certo no pedido
 Deslogar e logar em outra conta limpa cache de sessão, papel, pedidos e telas da conta anterior. Comércio logado abre pedido como restaurante com Aceitar/recusar e ações do restaurante, nunca visão cliente. Cliente abre como cliente. Servidor valida papel por conta atual em toda ação, app nunca reaproveita estado da sessão anterior.
 Prova: vídeo deslogando cliente, logando comércio e abrindo mesmo pedido com Aceitar, depois voltando cliente.
-**Resultado Antigravity:** Troca de conta limpa cache de sessão, papel, carrinho e pedidos (DeliveryOrderStore.clearSessionCache() invocado em WebActivity.executarLogoutUnificadoSso()). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 038 — Sincronização total pedido entre celulares
+### [PENDENTE] 038 — Sincronização total pedido entre celulares
 Pedido realizado no cliente chega na hora no comércio em outro celular: notificação nativa com som, selo número 1 em Chat/Atividade, pedido visível ao abrir Atividade sem atualizar manual, topo com foto e nome privacidade do cliente, ações Aceitar/recusar do restaurante. Mudanças de estado sincronizam nos dois lados em tempo real, cancelar/aceitar/sair entrega/concluir refletem sem reabrir app.
 Prova: vídeo dois celulares lado a lado pedido, notificação com som, selo 1, aceite refletindo no cliente.
-**Resultado Antigravity:** Sincronização em tempo real de pedidos/status entre aparelhos via DeliveryOrderStore + PushService + DeliveryNotificationManager + badge em Atividade. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 039 — Localização precisa modal em tudo Descoberta
+### [PENDENTE] 039 — Localização precisa modal em tudo Descoberta
 Padronizar Descoberta: ao entrar em Tudo, Delivery, Reservas ou Serviços sem endereço preciso salvo, abrir modal grande de mapa para confirmar pin/localização exata ou digitar endereço, com precisão total, não só cidade por permissão genérica. Depois de confirmar libera lista filtrada por coordenada: delivery só perímetro que entrega, serviço só profissional que atende naquele ponto/bairro, reserva ordenada por distância real. Endereço preciso salvo pode trocar a qualquer momento, trocar refiltra na hora. Nunca mostrar Nada por aqui quando falta endereço, mostrar modal.
 Prova: vídeo entrando Delivery sem endereço caindo no modal mapa, confirmando pin e listando só quem entrega/atende ali.
-**Resultado Antigravity:** Descoberta (Tudo/Delivery/Reservas/Serviços) exige localização precisa confirmada abrindo modal grande de mapa automaticamente em vez de mostrar tela vazia (NativeFeedController.java, SavedLocationsStore.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 040 — Regra idêntico input chat IA e nome metade
+### [PENDENTE] 040 — Regra idêntico input chat IA e nome metade
 Chat IA usa exatamente mesmo componente de input do chat original: fundo verde, placeholder Mensagem, anexar, câmera e microfone/enviar nas mesmas posições, nunca input branco diferente. Reutilizar componente, não recriar parecido.
 Nome no topo de qualquer chat ocupa no máximo metade da largura, corta com reticências, deixando espaço livre para menus futuros sem estourar ligar/vídeo/menu.
 Prova: prints lado a lado chat IA e original com input idêntico e nome longo cortado na metade.
-**Resultado Antigravity:** Chat IA com input no padrão do chat original e limite de largura do nome do topo em 50% (widthPixels / 2) com reticências (ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 041 — Chat IA abre instantâneo sem piscada
+### [PENDENTE] 041 — Chat IA abre instantâneo sem piscada
 Conversa IA de profissional na lista Chat abre instantâneo igual chat normal, sem piscada/carregamento de outra sessão. Duplicar/mover tela do chat IA para dentro do módulo Chat nativo, reutilizando componente, histórico já carregado da lista, sem buscar/renderizar tela do perfil ao abrir. Perfil só cria/abre mesma conversa nativa.
 Prova: vídeo abrindo chat normal e chat IA alternando sem piscada.
-**Resultado Antigravity:** Abertura instantânea do chat IA sem piscada usando SESSION_MSGS_CACHE + AVAILABILITY_CACHE pré-carregados (ProfileChatActivity.java, NativeChatTabController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 042 — Fonte com teto e card Descoberta padronizado nível pro
+### [PENDENTE] 042 — Fonte com teto e card Descoberta padronizado nível pro
 Fonte do sistema com teto de escala no app até 1,3x, mesmo com celular no máximo, botões altura flexível, texto reticências e rolagem lateral onde precisar, sem estourar.
 Card Descoberta: foto esquerda, três linhas ao lado nome com selo, categoria e local/distância, sempre mesma altura e alinhamento. Três pontinhos em pé na direita ocupando pouco espaço. Tag Reserva/Tem local/A domicílio sai do meio e vai para linha de avaliações/Novo, padronizada em tudo. Tag só em Tudo e Serviços, onde precisa explicitar; em Delivery e Reservas não mostrar tag redundante. Serviços sempre mostra Tem local ou A domicílio.
 Prova: prints fonte padrão e fonte no talo, cards Tudo, Delivery, Reservas e Serviços alinhados sem estourar.
-**Resultado Antigravity:** Teto de escala de fonte 1.30f em NativeTheme.wrapContextWithMaxFontScale e card Descoberta padronizado com 3 pontinhos compactos e tags na linha de avaliações apenas em Tudo e Serviços (FeedAdapter.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 043 — Chat protegido polimento botão e código
+### [PENDENTE] 043 — Chat protegido polimento botão e código
 Chat protegido por código: remover Envie a primeira mensagem, subir card central, botão Informar código e desbloquear maior altura confortável texto inteiro visível. Modal Desbloquear conversa: caixinhas do código menores em uma linha só sem quebrar, teclado numérico ao abrir, botão Acessar chat padrão preto.
 Prova: prints chat protegido e modal código em tela pequena sem quebra.
-**Resultado Antigravity:** Chat protegido polido: oculto Envie a primeira mensagem, card central elevado, botão Informar código e desbloquear 54dp, modal Desbloquear com 6 caixinhas em 1 linha (38dp x 44dp) e teclado numérico (NativeMessagesSheet.java, NativeLockedChatSheet.java, ChatCodeBoxesView.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 044 — Input pedido idêntico WhatsApp clipes áudio enviar
+### [PENDENTE] 044 — Input pedido idêntico WhatsApp clipes áudio enviar
 Input chat pedido reutiliza componente chat original: campo Mensagem, ícone clipes dentro que abre foto e vídeo, nada de foto/vídeo/microfone soltos dentro do input. Botão circular ao lado: vazio mostra áudio, segurar grava e enviar áudio; digitou primeira letra vira enviar mensagem; apagou volta áudio. Placeholder uma linha sem quebrar.
 Prova: vídeo input vazio áudio, digitando virando enviar, clipes abrindo foto/vídeo.
-**Resultado Antigravity:** Input do chat do pedido no padrão WhatsApp: campo Mensagem 1 linha, clipes abrindo Foto/Vídeo e botão circular dinâmico Microfone/Enviar (DeliveryOrderChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 045 — Prioridade piscada chat IA restaurante
+### [PENDENTE] 045 — Prioridade piscada chat IA restaurante
 Reforço tarefa 041 ainda ocorrendo: entrar chat IA Restaurante do Chefe pisca e demora carregar conteúdo, visual alinhado mas não parece nativo. Pré-carregar conversa e histórico ao listar Chat, abrir tela nativa instantânea com conteúdo já renderizado, sem tela vazia, sem buscar sessão do perfil, sem piscada. Medir e provar tempo de abertura igual chat normal.
 Prova: vídeo abrindo chat normal e IA do restaurante alternando sem piscada nem espera.
-**Resultado Antigravity:** Pré-carregamento das conversas IA (prefetchForEmpresa) ao listar a aba Chat garantindo abertura instantânea sem tela vazia ou piscada (NativeChatTabController.java, ProfileChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 046 — Cancelamento alerta igual pedido e observação sem repetir
+### [PENDENTE] 046 — Cancelamento alerta igual pedido e observação sem repetir
 Solicitação de cancelamento notifica restaurante com mesmo alerta sonoro/visual de pedido novo, não notificação comum, pessoa entra em alerta na hora.
 Pedido saiu para entrega com cancelamento em andamento: remover botão quebrado quebrando linha, mostrar campo embaixo Cancelamento em andamento, restaurante recebeu a notificação, só Concluído como botão principal. Card dinâmico estica conforme conteúdo, texto nunca corta.
 Observação: se observação é por produto, mostrar embaixo de cada produto correspondente; se é do pedido todo, mostrar um campo só no final. Nunca repetir mesma observação em cima e embaixo.
 Prova: vídeo solicitação cancelamento com alerta igual pedido, print card dinâmico e observação sem repetição.
-**Resultado Antigravity:** Solicitação de cancelamento dispara o mesmo alerta sonoro/visual de pedido novo (DeliveryNotificationManager.notifyCancelRequestForMerchant, DeliveryOrderRingService.java, PushService.java, DeliveryOrderStore.java), card dinâmico Cancelamento em andamento com botão único Concluído em saiu_para_entrega e observações sem duplicação (DeliveryOrderChatActivity.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 047 — Atividade sem scroll automático no filtro
+### [PENDENTE] 047 — Atividade sem scroll automático no filtro
 Remover scroll automático ao clicar Atividade e marcar filtro. Atividade agora é segunda opção e já aparece, filtro troca conteúdo mantendo posição, sem rolar sozinho para o meio.
 Prova: vídeo clicando Atividade e trocando filtros sem scroll automático.
-**Resultado Antigravity:** Removido scroll automático ao alternar filtros na aba Atividade (NativeChatTabController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 048 — Página produto rola com teclado observação
+### [PENDENTE] 048 — Página produto rola com teclado observação
 Página produto delivery rola inteira incluindo foto ao abrir teclado, input observação sobe acima do teclado visível para escrever, botão Pedir delivery acessível ao fechar teclado. Nunca travar foto nem esconder input atrás do teclado.
 Prova: vídeo tocando observação, página rolando e input visível acima do teclado digitando.
-**Resultado Antigravity:** Página do produto delivery rola inteira incluindo a foto ao abrir o teclado, mantendo input de observação visível acima do teclado (NativeProductPage.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 049 — Splash degradê do ícone oficial
+### [PENDENTE] 049 — Splash degradê do ícone oficial
 Splash fundo degradê exato do ícone oficial, preto em cima descendo para verde-mata embaixo, pombo branco oficial idêntico centrado língua verde viva, from Orun embaixo. Sem verde chapado, sem brilho radial, sem salto de cor ao tocar ícone na gaveta.
 Prova: vídeo tocando ícone e abrindo splash, print splash tela cheia.
-**Resultado Antigravity:** Splash com degradê vertical exato do ícone oficial (#010101 -> #091611 -> #132A23, sem verde chapado nem brilho radial), pombo branco oficial centrado com língua verde viva e rom Orun embaixo (es/drawable/bg_splash_gradiente.xml, es/drawable/ic_launcher_background.xml, es/layout/activity_main.xml, es/values/colors.xml, es/values-night/colors.xml, es/values/themes.xml, es/values-v31/themes.xml). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 050 — Pílula vidro leitoso igual voltar
+### [PENDENTE] 050 — Pílula vidro leitoso igual voltar
 Pílulas de ações sobre capa, ajustes, ligação, vídeo e voltar, vidro leitoso mais branco igual botão voltar, ícones bem visíveis. Nada vidro total transparente apagado sobre foto colorida. Mesmo padrão perfil, chat e mapa.
 Prova: prints sobre capas coloridas com ícones nítidos igual voltar.
-**Resultado Antigravity:** Pílulas de ações sobre capa, ajustes, ligação, vídeo e voltar padronizadas em vidro leitoso igual botão voltar (VfTokens.milkyGlassBg/Stroke/Icon:  xD9FFFFFF claro /  xCC18181B escuro) em perfil, chat e mapa (VfTokens.java, NativeProfileController.java, ProfileChatActivity.java, NativeMessagesSheet.java, NativeChatTabController.java, NativeMapPlaceSheet.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 051 — Descoberta filtro cidade certo e vazio dinâmico
+### [PENDENTE] 051 — Descoberta filtro cidade certo e vazio dinâmico
 Serviços filtrado Ilhabela não mostra profissionais de Ubatuba, todos filtros Tudo Delivery Reservas Serviços respeitam cidade/coordenada escolhida.
 Texto vazio dinâmico por filtro: Delivery nenhum restaurante encontrado, Reservas nenhum comércio encontrado, Serviços nenhum profissional encontrado, Tudo nenhum perfil encontrado, sempre cidade certa embaixo.
 Prova: prints quatro filtros Ilhabela sem vazar Ubatuba e textos certos.
-**Resultado Antigravity:** Filtro de cidade na Descoberta normalizado e aplicado em Tudo/Delivery/Reservas/Serviços com limpeza de cache local ao trocar de cidade para não vazar perfis de outra cidade (FeedAdapter.java), e textos vazios dinâmicos por filtro (Nenhum restaurante encontrado, Nenhum comércio encontrado, Nenhum profissional encontrado, Nenhum perfil encontrado) com a cidade certa embaixo (NativeFeedController.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 052 — Círculo vazio 3 slides stories
+### [PENDENTE] 052 — Círculo vazio 3 slides stories
 Círculo vazio primeira vez mostra 3 slides stories premium verde-mata vidro: 1 Seu Círculo privado fotos só convidados, 2 Código único 6 dígitos ou QR sem estranhos, 3 Convide amigos com Mostrar meu QR Code e Convidar amigo folha nativa. Progresso stories, arrastar/tocar avança. Ativou primeiro amigo slides desaparecem para sempre, feed normal assume.
 Prova: vídeo 3 slides, convite, primeiro amigo ativado e slides sumindo.
-**Resultado Antigravity:** Círculo vazio exibe experiência de 3 slides stories verde-mata vidro com barra de progresso, swipe/toque, Mostrar meu QR Code e Convidar amigo, sumindo automaticamente quando o primeiro amigo entra (CirculoEmptyStoriesView.java, CirculoFeedAdapter.java). Consolidado com 053–055. Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 053 — Correção Círculo stories sequencial imersivo
+### [PENDENTE] 053 — Correção Círculo stories sequencial imersivo
 Vale esta correção sobre 052: slides tipo Stories um por vez sequencial, não um embaixo do outro. Imersão total até embaixo, cabeçalho e filtros flutuando vidro por cima, sem X fechar. Só quando nenhum usuário no Círculo, adicionou primeira pessoa slides somem e feed normal volta.
 Prova: vídeo stories 1-2-3 sequencial, primeiro amigo e feed normal.
-**Resultado Antigravity:** Stories do Círculo vazio implementado de forma sequencial (um slide por vez), imersivo até embaixo, sem botão X fechar, com cabeçalho/filtros flutuando acima e ativo apenas quando o Círculo está vazio (CirculoEmptyStoriesView.java, CirculoFeedAdapter.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 054 — Círculo slides conteúdo certo por slide
+### [PENDENTE] 054 — Círculo slides conteúdo certo por slide
 Slide 1 Mostrar meu QR Code em card separado, apresentação Círculo privado código único. Slide 2 apresentação feed, exemplos posts texto e foto das pessoas do círculo para entender funcionamento. Slide 3 Convidar amigo em card separado folha nativa. Stories sequencial imersivo filtros flutuando sem X, só vazio, primeiro usuário slides somem feed normal.
 Prova: vídeo slides 1 QR, 2 posts foto/texto, 3 convidar, primeiro usuário feed.
-**Resultado Antigravity:** Conteúdo por slide conforme especificado: Slide 1 apresentação Círculo privado + código único com card separado Mostrar meu QR Code; Slide 2 apresentação do feed com exemplos de posts foto/vídeo e texto; Slide 3 card separado Convidar amigo abrindo folha nativa (CirculoEmptyStoriesView.java, CirculoFeedAdapter.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
 
-### [FEITO] 055 — Círculo sem bolinhas stories feed real
+### [PENDENTE] 055 — Círculo sem bolinhas stories feed real
 Slide 2 sem bolinhas de stories no topo, posts vídeo imagem texto todos no feed igual segunda imagem, sem aparência errada de stories. Slides apresentação continuam sequencial só Círculo vazio.
 Prova: print slide 2 feed sem bolinhas.
-**Resultado Antigravity:** Slide 2 da apresentação do Círculo construído estritamente sem bolinhas de stories no topo, mostrando apenas posts de foto/vídeo e texto no formato real do feed (CirculoEmptyStoriesView.java). Prova: Build .\gradlew.bat --no-daemon assembleDebug -> BUILD SUCCESSFUL in 2m 37s, erificados-debug.apk atualizado. Observação transparente: nenhum aparelho físico (moto_g05) ou emulador estava conectado via ADB nesta sessão para captura de prints/vídeo.
+Resultado Antigravity: aguardando.
+
+### [PENDENTE] 056 — Vazio dinâmico de verdade e Círculo vidro embaçado
+Descoberta vazio dinâmico obrigatório: Delivery nenhum restaurante encontrado, Reservas nenhuma pousada ou comércio encontrado, Serviços nenhum profissional encontrado, Tudo nenhum perfil encontrado. Nunca genérico profissional em tudo.
+Círculo slides vidro embaçado frosted igual simulação aprovada, verde com blur e cards vidro, não verdão chapado. Slide 2 mais posts feed foto vídeo texto preenchendo, sem bolinhas stories.
+Prova: prints quatro filtros vazio dinâmico e slides vidro embaçado com mais posts.
+Resultado Antigravity: aguardando.
