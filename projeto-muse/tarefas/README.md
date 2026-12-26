@@ -462,3 +462,8 @@ Resultado Antigravity: aguardando.
 Tocar profissional/comércio no mapa abre modal debaixo para cima cobrindo cerca de 30 por cento com foto, nome, categoria, distância, avaliação e ações. Puxar modal para cima vira página imersiva perfil completo, puxar para baixo recolhe 30 por cento, X só recolhido fecha. Investigar regressão que sumiu modal.
 Prova: vídeo tocando pin, modal 30 por cento, puxando imersivo e recolhendo.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 058 — Maps reativar modal existente não criar novo
+Correção 057: modal e página imersiva já existem, achar código/rota e reativar ligação ao tocar pin, não criar novo do zero nem duplicar componente.
+Prova: vídeo modal existente reativado e arquivos reaproveitados listados.
+Resultado Antigravity: aguardando.
