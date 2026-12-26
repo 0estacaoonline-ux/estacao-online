@@ -420,3 +420,8 @@ Resultado Antigravity: aguardando.
 Splash fundo degradê exato do ícone oficial, preto em cima descendo para verde-mata embaixo, pombo branco oficial idêntico centrado língua verde viva, from Orun embaixo. Sem verde chapado, sem brilho radial, sem salto de cor ao tocar ícone na gaveta.
 Prova: vídeo tocando ícone e abrindo splash, print splash tela cheia.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 050 — Pílula vidro leitoso igual voltar
+Pílulas de ações sobre capa, ajustes, ligação, vídeo e voltar, vidro leitoso mais branco igual botão voltar, ícones bem visíveis. Nada vidro total transparente apagado sobre foto colorida. Mesmo padrão perfil, chat e mapa.
+Prova: prints sobre capas coloridas com ícones nítidos igual voltar.
+Resultado Antigravity: aguardando.
