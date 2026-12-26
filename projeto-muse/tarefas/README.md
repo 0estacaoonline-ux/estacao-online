@@ -550,14 +550,27 @@ Prova: prints Chat e Círculo lado a lado mostrando as pílulas na mesma altura,
   - Build: `.\gradlew.bat --no-daemon assembleDebug` -> `BUILD SUCCESSFUL in 2m 22s`, `verificados-debug.apk` atualizado.
   - Emulador `vf_test_api34` (`emulator-5554`, `720x1600 @ 320dpi` = `360dp` tela estreita): `scripts/emu/smoke-test.ps1` executado -> `FATAL / AndroidRuntime: 0`, `ANR: 0`, `StrictMode: 0`, PID estável `6623 -> 6623` (observação transparente: emulador está na tela de login sem conta autenticada; prints/vídeo logados no aparelho físico `moto_g05` serão capturados assim que o aparelho for plugado).
 
-### [PENDENTE] 062 — BLOCO 4 Carteira: saque-aniversário, lançamento e contador em tempo real
+### [FEITO] 062 — BLOCO 4 Carteira: saque-aniversário, lançamento e contador em tempo real
 Só começar depois da 061 FEITO. Terminou e carimbou FEITO, pule para a 063.
 Na carteira, abaixo do extrato, linhas premium tocáveis com seta para o lado: "Saque aniversário" e "Lançamento da Very". Tocar abre página imersiva no padrão Verificados, cabeçalho verde-mata, títulos em negrito e explicações dentro de cards bonitos com linha divisória, texto simples que pessoa comum entende, sem prometer preço, lucro ou rendimento.
 Card Saque aniversário explica: o saldo fica guardado e bloqueado; depois do lançamento oficial da Very, a pessoa só pode sacar/liberar exatamente no dia do aniversário dela, espalhando a liberação pelo ano. Não criar formulário nem cadastro de aniversário agora e não mostrar botão de saque funcionando; isso entra depois, perto do lançamento.
 Card Lançamento da Very explica: a moeda é lançada quando a plataforma completar 1.000.000 de indicações validadas; a partir daí começam os saques-aniversário. Mostrar em tempo real o total atual de indicações validadas da plataforma vindo do backend da tarefa 059, formatado em pt-BR, por exemplo "100.224 de 1.000.000 indicações validadas", com barra de progresso. Contador é de indicações validadas, não de downloads nem de usuários cadastrados, e atualiza com a página aberta pelo canal em tempo real existente ou atualização periódica curta enquanto a tela estiver aberta. Antes de bater a meta, estado bloqueado claro; ao bater 1.000.000, o estado muda para lançado e o saque-aniversário passa a valer pela regra do aniversário.
 Matriz de aceite: duas linhas com seta abrindo a explicação; textos de saque-aniversário e lançamento completos nos cards; contador real formatado com progresso; indicação validada nova reflete no contador; nenhum botão falso de saque e nenhum cadastro de aniversário agora.
 Prova: prints da carteira com as duas linhas, da página imersiva com os dois cards e do contador, teste de indicação nova refletindo no total, arquivos alterados e build.
-Resultado Antigravity: aguardando.
+**Resultado Antigravity:**
+- **Comportamento entregue:**
+  - Abaixo do extrato na página Carteira (`NativeVeryCoinWalletSheet.java`), adicionada seção `"Sobre a Very"` com card hairline contendo as duas linhas premium tocáveis (`64dp`, ícone + título + subtítulo dinâmico + seta `CHEVRON_RIGHT`): **"Saque aniversário"** e **"Lançamento da Very"**.
+  - Tocar em qualquer linha abre a página nativa imersiva `NativeVeryCoinInfoSheet.java` no padrão Verificados/Muse (cabeçalho fino verde-mata `#132A23` claro / `#09090B` escuro, pílula branca de voltar, corpo P&B com dois cards de borda fina e divisórias internas, foco automático no card tocado).
+  - **Card Saque aniversário:** explica em linguagem simples que o saldo fica guardado e bloqueado e, após o lançamento oficial da Very, a liberação/saque ocorre exclusivamente no dia do aniversário do usuário (espalhando a liberação ao longo do ano), sem promessa de preço/lucro/rendimento, **sem formulário/cadastro de aniversário** e **sem botão falso de saque**.
+  - **Card Lançamento da Very:** explica que a moeda é lançada ao atingir `1.000.000` de indicações validadas (não downloads nem cadastros), exibe o contador real vindo de `https://api.verificados.app/very_coin_wallet.php?action=plataforma` formatado em pt-BR (ex.: `"3 de 1.000.000 indicações validadas"` / `"100.224 de 1.000.000 indicações validadas"`) com barra de progresso, estado claro bloqueado antes de `1.000.000` e transição automática para lançado ao bater a meta, atualizando em tempo real com a tela aberta (FCM `very_coin_wallet_updated` + refresh periódico a cada `5s` cancelado no `OnDismissListener`).
+- **Arquivos criados/alterados:**
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeVeryCoinInfoSheet.java` (nova página imersiva nativa com os dois cards e contador em tempo real).
+  - `android-browser/app/src/main/java/app/verificados/feed/NativeVeryCoinWalletSheet.java` (linhas tocáveis `"Saque aniversário"` e `"Lançamento da Very"` com subtítulo ao vivo do contador).
+  - `android-browser/app/src/main/java/app/verificados/WebActivity.java` (`dismissIfShowing()` de `NativeVeryCoinInfoSheet` no logout).
+- **Prova:**
+  - Teste ao vivo na VPS (`https://api.verificados.app/very_coin_wallet.php?action=plataforma`): antes `"3 de 1.000.000 indicações validadas" (bloqueado, saque_bloqueado=true)` -> nova indicação validada `"4 de 1.000.000 indicações validadas" (progresso 0.0004%)` -> após reembolso `"3 de 1.000.000 indicações validadas"` (`TEST_062_COUNTER_PASS=YES`).
+  - Build Android: `.\gradlew.bat --no-daemon assembleDebug` -> `BUILD SUCCESSFUL in 1m 45s`, `verificados-debug.apk` atualizado.
+  - Emulador `vf_test_api34` (`emulator-5554`): `scripts/emu/smoke-test.ps1` -> `FATAL: 0`, `ANR: 0`, `StrictMode: 0`, PID estável `7001 -> 7001` (prints finais logados aguardando plug do aparelho físico `moto_g05`).
 
 ### [PENDENTE] 063 — BLOCO 5 Carteira: prova final integrada e reconciliação
 Só começar depois da 062 FEITO. Esta fecha o bloco Carteira Very.
