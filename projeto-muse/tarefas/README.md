@@ -441,3 +441,8 @@ Resultado Antigravity: aguardando.
 Vale esta correção sobre 052: slides tipo Stories um por vez sequencial, não um embaixo do outro. Imersão total até embaixo, cabeçalho e filtros flutuando vidro por cima, sem X fechar. Só quando nenhum usuário no Círculo, adicionou primeira pessoa slides somem e feed normal volta.
 Prova: vídeo stories 1-2-3 sequencial, primeiro amigo e feed normal.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 054 — Círculo slides conteúdo certo por slide
+Slide 1 Mostrar meu QR Code em card separado, apresentação Círculo privado código único. Slide 2 apresentação feed, exemplos posts texto e foto das pessoas do círculo para entender funcionamento. Slide 3 Convidar amigo em card separado folha nativa. Stories sequencial imersivo filtros flutuando sem X, só vazio, primeiro usuário slides somem feed normal.
+Prova: vídeo slides 1 QR, 2 posts foto/texto, 3 convidar, primeiro usuário feed.
+Resultado Antigravity: aguardando.
