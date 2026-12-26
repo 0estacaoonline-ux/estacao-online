@@ -431,3 +431,8 @@ Serviços filtrado Ilhabela não mostra profissionais de Ubatuba, todos filtros 
 Texto vazio dinâmico por filtro: Delivery nenhum restaurante encontrado, Reservas nenhum comércio encontrado, Serviços nenhum profissional encontrado, Tudo nenhum perfil encontrado, sempre cidade certa embaixo.
 Prova: prints quatro filtros Ilhabela sem vazar Ubatuba e textos certos.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 052 — Círculo vazio 3 slides stories
+Círculo vazio primeira vez mostra 3 slides stories premium verde-mata vidro: 1 Seu Círculo privado fotos só convidados, 2 Código único 6 dígitos ou QR sem estranhos, 3 Convide amigos com Mostrar meu QR Code e Convidar amigo folha nativa. Progresso stories, arrastar/tocar avança. Ativou primeiro amigo slides desaparecem para sempre, feed normal assume.
+Prova: vídeo 3 slides, convite, primeiro amigo ativado e slides sumindo.
+Resultado Antigravity: aguardando.
