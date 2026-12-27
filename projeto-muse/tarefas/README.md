@@ -785,3 +785,11 @@ Identidade e técnica: mesma Very, mesmo cabelo, camiseta preta com escudo verde
 Matriz de aceite: vídeo falando com cabeça avançando e ombros acompanhando; vídeo ênfase com ombros subindo discreto; vídeo ouvindo recuada e quieta; nenhum frame mostrando mão como gesto; nenhum pescoço quebrado, ombro rasgado ou rosto deformado; fps medido no moto g05.
 Prova obrigatória: vídeos no aparelho real, arquivos alterados, fps e build identificado. Sem prova em vídeo, não carimbar FEITO.
 Resultado Antigravity: aguardando.
+
+### [PENDENTE] 077 — Very ouvindo viva: mexidinha de cabeça, sem ficar paradona
+Correção das tarefas 071, 072 e 076 a partir da observação de Mauro no modo ao vivo: ouvindo, o avatar dá uma mexidinha de cabeça para o lado e parece vivo; a Very não pode ficar paradona só piscando. Esta tarefa substitui qualquer regra anterior de ouvindo congelada/parada. Ler e seguir o AGENTS.md do projeto.
+Estado ouvindo: boca fechada, olhar atento com leve desvio natural, respiração discreta, ombros vivos e micro movimentos de cabeça: inclinação lateral pequena, retorno suave, micro aceno de concordância em pausas ou ênfases da fala do usuário quando houver sinal de áudio/atividade de voz disponível, e leve avanço de atenção sem gesto de quem vai falar. Movimento irregular e contido, nunca balanço contínuo, nunca acenar sem parar, nunca mexer boca como se estivesse falando e nunca competir com a fala do usuário. Se não houver sinal confiável de pausa/ênfase, usar ritmo lento e variado de micro inclinações, sem padrão mecânico repetido.
+Transições: usuário para de falar e consulta real começa, vale regra de digitar das tarefas 072 a 074. Very vai falar, sai do ouvindo para frente vivo das tarefas 071 e 076 antes da primeira sílaba. Interrupção volta para ouvindo vivo com boca fechada na hora. Movimento reduzido/aparelho fraco mantém respiração, piscar e inclinação mínima.
+Matriz de aceite: vídeo usuário falando por 20 a 30 segundos com Very ouvindo viva, mexidinhas laterais e micro acenos naturais; vídeo pausa longa sem balanço mecânico; vídeo transição ouvindo para falando; nenhum frame paradona só piscando por tempo longo e nenhum movimento de boca ouvindo.
+Prova obrigatória: vídeos no moto g05, arquivos alterados, fps e build identificado. Sem prova em vídeo, não carimbar FEITO.
+Resultado Antigravity: aguardando.
