@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1736 1736" role="img" aria-label="Verificados">
 <title>Verificados</title>
-<defs><linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171C26"/><stop offset="0.55" stop-color="#0D1117"/><stop offset="1" stop-color="#090D12"/></linearGradient></defs><rect width="1736" height="1736" fill="url(#fundo)"/>
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050A08"/><stop offset="0.55" stop-color="#0A2318"/><stop offset="1" stop-color="#17452F"/></linearGradient></defs><rect width="1736" height="1736" fill="url(#fundo)"/>
 </svg>

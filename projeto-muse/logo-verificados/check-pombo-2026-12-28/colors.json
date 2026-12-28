@@ -1,1 +1,25 @@
-{"branco":"#FFFFFF","cmyk_referencia":{"branco":[0,0,0,0],"fundo":[43,26,0,91],"verde_verificados":[100,0,47,21]},"fundo":"#0D1117","fundo_gradiente":["#171C26","#0D1117","#090D12"],"verde_verificados":"#00C96B"}
+{
+  "simbolo_sobre_degrade": "#FFFFFF",
+  "simbolo_sobre_fundo_claro": "#0A2318",
+  "fundo_gradiente_preto_para_verde_mata": [
+    "#050A08",
+    "#0A2318",
+    "#17452F"
+  ],
+  "verde_vivo_apenas_acento_interface": "#00C96B",
+  "borda_verde_no_logo": null,
+  "cmyk_referencia": {
+    "branco": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "verde_vivo_acento": [
+      100,
+      0,
+      47,
+      21
+    ]
+  }
+}

@@ -2,9 +2,10 @@
 
 Este é o pacote oficial aprovado por Mauro em 28/12/2026 para substituir o
 logo do aplicativo, da Play Store e do favicon. O símbolo é o check-pombo
-lateral com a borda verde 50% mais fina aprovada por Mauro depois do teste
-comparativo: o check comunica verificação de imediato e o pássaro entra como
-segunda leitura. Não use a versão anterior de borda verde mais grossa.
+branco, sem borda verde, sobre degradê preto no topo para verde-mata embaixo,
+aprovado por Mauro com nota dez depois do teste na grade: o check comunica
+verificação de imediato e o pássaro entra como segunda leitura. Não use as
+versões anteriores com borda verde nem fundo preto azulado.
 
 **Precedência:** este README e a tarefa 081 vencem qualquer instrução antiga
 de logo. O pombo origami frontal anterior fica apenas como emblema/histórico
@@ -24,17 +25,15 @@ SHA-256 de cada arquivo contra `assets-manifest.json`. Os SVG já estão
 prontos em `svg/` e não dependem do decode.
 
 Não redesenhe o símbolo, não gere variação por IA, não mude proporção, cor,
-inclinação, respiro interno nem a borda verde. Redimensione somente a partir
+inclinação, respiro interno nem o degradê preto para verde-mata. Redimensione somente a partir
 dos SVG ou use os PNG prontos.
 
 ## Arquivos principais
 
 ### Vetor profissional — banner, outdoor e qualquer tamanho
 
-- `svg/logo-verificados-simbolo-transparente.svg` — símbolo branco/verde
-  transparente para fundo escuro. É o arquivo principal para banner/outdoor.
-- `svg/logo-verificados-simbolo-fundo-claro.svg` — símbolo escuro/verde
-  transparente para fundo claro.
+- `svg/logo-verificados-simbolo-transparente.svg` — símbolo branco transparente para fundo escuro. É o arquivo principal para banner/outdoor.
+- `svg/logo-verificados-simbolo-fundo-claro.svg` — símbolo verde-mata escuro transparente para fundo claro.
 - `svg/logo-verificados-horizontal-escuro.svg` — assinatura horizontal com
   nome, texto já convertido em curvas, para fundo escuro.
 - `svg/logo-verificados-horizontal-claro.svg` — assinatura horizontal com
@@ -47,8 +46,7 @@ dos SVG ou use os PNG prontos.
   `assets/print/logo-verificados-horizontal-claro-vetor.pdf` — PDFs vetoriais
   da assinatura horizontal.
 
-O símbolo vetorial tem apenas dois caminhos principais: forma branca/escura e
-borda verde. Ele pode ser ampliado para banner e outdoor sem pixelar. Para
+O símbolo vetorial tem um único caminho principal, sem borda/contorno. Ele pode ser ampliado para banner e outdoor sem pixelar. Para
 impressão, envie o SVG/PDF à gráfica e peça prova de cor; as referências CMYK
 estão em `GUIA-DE-MARCA.md`.
 
@@ -87,7 +85,7 @@ estão em `GUIA-DE-MARCA.md`.
 - `assets/web/pwa-192x192.png`
 - `assets/web/pwa-512x512.png`
 - `assets/web/pwa-maskable-512x512.png`
-- Cor de tema/fundo recomendada: `#0D1117`.
+- Cor de tema/fundo recomendada: `#0A2318` (verde-mata escuro do degradê).
 
 ### PNG transparente e monocromático
 
@@ -104,10 +102,10 @@ estão em `GUIA-DE-MARCA.md`.
 
 | Uso | Cor |
 |---|---|
-| Fundo principal | `#0D1117` |
-| Gradiente do ícone | `#171C26` → `#0D1117` → `#090D12` |
-| Verde Verificados | `#00C96B` |
-| Branco | `#FFFFFF` |
+| Gradiente oficial | preto `#050A08` no topo → verde-mata `#0A2318` no meio → `#17452F` embaixo |
+| Símbolo sobre o degradê | branco `#FFFFFF`, sem borda verde |
+| Símbolo sobre fundo claro | verde-mata escuro `#0A2318`, sem borda verde |
+| Verde vivo | `#00C96B`, apenas acento de interface, não borda do logo |
 
 ## Regras de aplicação
 
@@ -116,7 +114,7 @@ estão em `GUIA-DE-MARCA.md`.
 - No adaptive icon, use foreground/background separados; o símbolo já está na
   zona segura e não pode cortar ponta do check, asa, bico ou base.
 - Não coloque o símbolo branco sobre fundo claro; use a versão de fundo claro.
-- Não aplique sombra, contorno, brilho, chanfro, rotação ou nova borda.
+- Não aplique sombra, contorno, brilho, chanfro, rotação ou borda verde.
 - Não separe a asa do corpo nem feche o respiro preto/transparente entre eles.
 - Não use o pombo origami antigo em superfície nova depois da troca.
 - Preview e teste de redução: `preview.svg` e
