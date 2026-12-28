@@ -11,7 +11,8 @@ python3 projeto-muse/logo-verificados/check-pombo-2026-12-28/decode_assets.py
 ```
 
 Atualize o logo do aplicativo em todas as superfícies, o ícone e o feature
-graphic da Play Store e o favicon/PWA usando somente os arquivos do pacote.
+graphic da Play Store e o favicon/PWA usando somente os arquivos do pacote,
+na versão oficial de borda verde 50% mais fina. Não use a borda grossa anterior.
 Não redesenhe nem gere outra versão. Ao terminar, carimbe a tarefa 081 com
 exatamente o que foi feito, arquivos alterados, build/commit e as provas
 exigidas. Se alguma parte depender de acesso que você não tem, marque essa

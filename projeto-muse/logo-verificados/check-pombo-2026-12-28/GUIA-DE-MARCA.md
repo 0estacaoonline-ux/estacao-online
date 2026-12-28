@@ -5,7 +5,9 @@
 O símbolo une um check de verificação ao perfil de um pássaro. A asa forma a
 haste curta do check; o corpo e a cabeça formam a curva inferior; a haste
 longa sobe em diagonal. A borda verde acompanha a asa e o lado externo do
-check. O respiro entre asa e corpo é parte do desenho e deve permanecer aberto.
+check. A borda oficial é a versão fina aprovada por Mauro em 28/12/2026,
+50% mais fina que a primeira versão do pacote; não volte para a borda grossa.
+O respiro entre asa e corpo é parte do desenho e deve permanecer aberto.
 
 ## Cores
 

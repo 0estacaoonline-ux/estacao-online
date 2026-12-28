@@ -2,8 +2,9 @@
 
 Este é o pacote oficial aprovado por Mauro em 28/12/2026 para substituir o
 logo do aplicativo, da Play Store e do favicon. O símbolo é o check-pombo
-lateral: o check comunica verificação de imediato e o pássaro entra como
-segunda leitura.
+lateral com a borda verde 50% mais fina aprovada por Mauro depois do teste
+comparativo: o check comunica verificação de imediato e o pássaro entra como
+segunda leitura. Não use a versão anterior de borda verde mais grossa.
 
 **Precedência:** este README e a tarefa 081 vencem qualquer instrução antiga
 de logo. O pombo origami frontal anterior fica apenas como emblema/histórico

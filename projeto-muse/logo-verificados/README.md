@@ -2,8 +2,9 @@
 
 ## Logo atual aprovado em 28/12/2026: check-pombo
 
-Mauro aprovou o check-pombo lateral como logo do aplicativo, da Play Store e
-do favicon. O pacote completo e oficial está em:
+Mauro aprovou o check-pombo lateral, na versão de borda verde 50% mais fina,
+como logo do aplicativo, da Play Store e do favicon. Não use a primeira
+versão de borda verde mais grossa. O pacote completo e oficial está em:
 
 `projeto-muse/logo-verificados/check-pombo-2026-12-28/`
 
